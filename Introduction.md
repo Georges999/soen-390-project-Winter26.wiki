@@ -1,0 +1,1 @@
+The Campus Guide app helps students, faculty, and visitors navigate Concordia’s SGW and Loyola campuses. It provides real-time location tracking, outdoor and indoor directions, class-based navigation, and nearby services such as washrooms and elevators.
