@@ -20,7 +20,7 @@ The diagrams and architectural decisions will be collaboratively developed by th
 
 # External Libraries
 
-Our stack is **React Native (Expo)** + **Node/Express** + **Supabase (Postgres)** with **Google Maps**, **Google Calendar (OAuth)**, and **Concordia Open Data**. Below are useful libraries/frameworks we considered.
+Our stack is React Native (Expo) + Node/Express + Supabase (Postgres) with Google Maps, Google Calendar (OAuth), and Concordia Open Data. Below are useful libraries/frameworks we considered.
 
 #### Mobile
 
