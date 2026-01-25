@@ -19,4 +19,54 @@ The diagrams and architectural decisions will be collaboratively developed by th
 --insert here--
 
 # External Libraries
---insert here--
+### Explore External Libraries/Frameworks (Pros & Cons)
+
+Our stack is **React Native (Expo)** + **Node/Express** + **Supabase (Postgres)** with **Google Maps**, **Google Calendar (OAuth)**, and **Concordia Open Data**. Below are useful libraries/frameworks we considered.
+
+#### Mobile
+
+* **Expo**
+
+  * **Pros:** fast setup, great dev tools, easy permissions/device APIs.
+  * **Cons:** some advanced native features require extra configuration/custom dev client.
+
+* **React Navigation**
+
+  * **Pros:** flexible stacks/tabs.
+  * **Cons:** complex flows can be harder to manage.
+
+* **TanStack Query (React Query)** *(alternative to plain Axios fetching)*
+
+  * **Pros:** caching, retries, background refetch → fewer repeated API calls.
+  * **Cons:** extra dependency + learning query keys/invalidation.
+
+#### Backend
+
+* **Express (current)**
+
+  * **Pros:** lightweight, simple, quick to build APIs.
+  * **Cons:** less structure; needs team conventions to avoid messy code.
+
+* **NestJS (alternative)**
+
+  * **Pros:** strong architecture patterns, scalable for larger codebases.
+  * **Cons:** heavier learning curve and more boilerplate.
+
+
+#### Database / Platform
+
+* **Supabase**
+
+  * **Pros:** Postgres + Auth + policies in one platform. fast to integrate.
+  * **Cons:** must design security rules carefully.
+
+#### Maps/Calendar
+
+* **Google Maps Platform**
+
+  * **Pros:** strong route coverage.
+  * **Cons:** API key must be restricted.
+* **Google Calendar API**
+
+  * **Pros:** lets “next class navigation” using user schedule.
+  * **Cons:** requires **OAuth 2.0** token handling and secure storage.
