@@ -4,7 +4,8 @@ Sprint 1 focused on project setup, planning, and documentation rather than featu
 The team organized the GitHub repository and workflows, structured the GitHub Wiki according to the SOEN390 template, created the complete product backlog with user stories and acceptance criteria, defined personas and accessibility considerations, and produced initial UI mockups.
 
 No functional stories were completed this sprint
-** user stories table with status **
+
+--add user stories table with status --
 
 Project velocity after 1 sprint: 0
 
