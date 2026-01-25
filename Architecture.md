@@ -34,7 +34,7 @@ Our stack is React Native (Expo) + Node/Express + Supabase (Postgres) with Googl
   * **Pros:** flexible stacks.
   * **Cons:** complex flows can be harder to manage.
 
-* **TanStack Query (React Query)** *(alternative to plain Axios fetching)*
+* **TanStack Query (React Query)** 
 
   * **Pros:** fewer repeated API calls.
   * **Cons:** learning query keys/invalidation.
