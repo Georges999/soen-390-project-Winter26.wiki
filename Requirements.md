@@ -5,7 +5,7 @@ User stories are tracked as GitHub Issues and grouped into EPICs.
 
 Each story follows the format: As a [user], I want [feature], so that [benefit]. 
 
-Link to user Stories: [User Stories](paste link here)
+--Link to user Stories: [User Stories](paste link here)--
 
 ### EPIC Overview
 | EPIC ID | Name |
