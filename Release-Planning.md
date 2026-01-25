@@ -10,7 +10,8 @@ No functional stories were completed this sprint
 Project velocity after 1 sprint: 0
 
 
-**Sprint 1 Retrospective**
+
+**Sprint 1 Retrospective:**
 
 Keep doing:
 * Daily standups 
