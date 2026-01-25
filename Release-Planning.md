@@ -1,1 +1,4 @@
 # Sprint 1 Summary
+
+Sprint 1 focused on project setup, planning, and documentation rather than feature implementation.
+The team organized the GitHub repository and workflows, structured the GitHub Wiki according to the SOEN390 template, created the complete product backlog with user stories and acceptance criteria, defined personas and accessibility considerations, and produced initial UI mockups.
