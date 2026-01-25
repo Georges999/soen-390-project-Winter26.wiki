@@ -19,7 +19,6 @@ The diagrams and architectural decisions will be collaboratively developed by th
 --insert here--
 
 # External Libraries
-### Explore External Libraries/Frameworks (Pros & Cons)
 
 Our stack is **React Native (Expo)** + **Node/Express** + **Supabase (Postgres)** with **Google Maps**, **Google Calendar (OAuth)**, and **Concordia Open Data**. Below are useful libraries/frameworks we considered.
 
@@ -28,28 +27,28 @@ Our stack is **React Native (Expo)** + **Node/Express** + **Supabase (Postgres)*
 * **Expo**
 
   * **Pros:** fast setup, great dev tools, easy permissions/device APIs.
-  * **Cons:** some advanced native features require extra configuration/custom dev client.
+  * **Cons:** some advanced native features require extra configuration.
 
 * **React Navigation**
 
-  * **Pros:** flexible stacks/tabs.
+  * **Pros:** flexible stacks.
   * **Cons:** complex flows can be harder to manage.
 
 * **TanStack Query (React Query)** *(alternative to plain Axios fetching)*
 
-  * **Pros:** caching, retries, background refetch → fewer repeated API calls.
-  * **Cons:** extra dependency + learning query keys/invalidation.
+  * **Pros:** fewer repeated API calls.
+  * **Cons:** learning query keys/invalidation.
 
 #### Backend
 
 * **Express (current)**
 
-  * **Pros:** lightweight, simple, quick to build APIs.
-  * **Cons:** less structure; needs team conventions to avoid messy code.
+  * **Pros:** simple and quick to build APIs.
+  * **Cons:** less structure.
 
 * **NestJS (alternative)**
 
-  * **Pros:** strong architecture patterns, scalable for larger codebases.
+  * **Pros:** strong architecture patterns, good for larger codebases.
   * **Cons:** heavier learning curve and more boilerplate.
 
 
@@ -57,7 +56,7 @@ Our stack is **React Native (Expo)** + **Node/Express** + **Supabase (Postgres)*
 
 * **Supabase**
 
-  * **Pros:** Postgres + Auth + policies in one platform. fast to integrate.
+  * **Pros:** Postgres + Auth + policies in one platform. 
   * **Cons:** must design security rules carefully.
 
 #### Maps/Calendar
@@ -69,4 +68,4 @@ Our stack is **React Native (Expo)** + **Node/Express** + **Supabase (Postgres)*
 * **Google Calendar API**
 
   * **Pros:** lets “next class navigation” using user schedule.
-  * **Cons:** requires **OAuth 2.0** token handling and secure storage.
+  * **Cons:** requires OAuth2 token handling and secure storage.
