@@ -1,3 +1,5 @@
+This section describes the testing strategy and reports for the Campus Guide application, including unit testing, integration testing, acceptance testing, and usability testing.
+
 # Unit Testing
 
 
@@ -7,7 +9,7 @@
 # Acceptance Testing
 
 
-# System/End-2End Tests
+# System/End-2-End Tests
 
 
 # Usability Testing
