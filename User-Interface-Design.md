@@ -2,7 +2,8 @@ This section documents the user-centered design of the Campus Guide application,
 
 # Personas
 ## Persona 1
-[Persona1-Maya Chen.pdf](https://github.com/user-attachments/files/24851033/Black.and.White.Simple.User.Persona.Brainstorm.pdf)
+[Persona1-Maya Chen.pdf](https://github.com/user-attachments/files/24851910/Black.and.White.Simple.User.Persona.Brainstorm.pdf)
+
 ## Persona 2
 [Persona2-Eric May.pdf](https://github.com/user-attachments/files/24851051/Black.and.White.Simple.User.Persona.Brainstorm-1.pdf)
 
