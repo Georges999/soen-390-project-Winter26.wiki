@@ -4,4 +4,4 @@ _**Team convention: refactoring commits should use the prefix [Refactoring] in t
 
 ***
 
-For **Sprint 1**, no refactoring activity recorded (Sprint 1 focused on setup, planning, and documentation).
+For **Sprint 1**, no refactoring activity recorded.
