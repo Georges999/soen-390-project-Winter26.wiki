@@ -12,6 +12,5 @@ The following metrics will be measured:
 ***
 
 
-**Sprint 1** focused on repository setup, planning, and documentation.
-No production code was implemented; therefore, no quality metrics are available for this sprint.
+For **Sprint 1** , no production code was implemented; therefore, no quality metrics are available for this sprint.
 
