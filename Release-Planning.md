@@ -14,7 +14,6 @@ Project velocity after 1 sprint: 0
 **Sprint 1 Retrospective:**
 
 Keep doing:
-* Daily standups 
 * Early communication with PO
 
 Start doing:
