@@ -2,14 +2,14 @@ This section documents the user-centered design of the Campus Guide application,
 
 # Personas
 ## Persona 1
-[Black and White Simple User Persona Brainstorm.pdf](https://github.com/user-attachments/files/24851033/Black.and.White.Simple.User.Persona.Brainstorm.pdf)
+[Persona1-Maya Chen.pdf](https://github.com/user-attachments/files/24851033/Black.and.White.Simple.User.Persona.Brainstorm.pdf)
 ## Persona 2
-[Black and White Simple User Persona Brainstorm-1.pdf](https://github.com/user-attachments/files/24851051/Black.and.White.Simple.User.Persona.Brainstorm-1.pdf)
+[Persona2-Eric May.pdf](https://github.com/user-attachments/files/24851051/Black.and.White.Simple.User.Persona.Brainstorm-1.pdf)
 
 ## Persona 3
-[Black and White Simple User Persona Brainstorm-2.pdf](https://github.com/user-attachments/files/24851050/Black.and.White.Simple.User.Persona.Brainstorm-2.pdf)
+[Persona3-Roger Hampton.pdf](https://github.com/user-attachments/files/24851050/Black.and.White.Simple.User.Persona.Brainstorm-2.pdf)
 ## Persona 4
-[Black and White Simple User Persona Brainstorm-3.pdf](https://github.com/user-attachments/files/24851054/Black.and.White.Simple.User.Persona.Brainstorm-3.pdf)
+[Persona4-Nadia Mendez.pdf](https://github.com/user-attachments/files/24851054/Black.and.White.Simple.User.Persona.Brainstorm-3.pdf)
 
 
 
