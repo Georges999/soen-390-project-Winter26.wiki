@@ -11,21 +11,3 @@ Project velocity after 1 sprint: 0
 
 
 
-**Sprint 1 Retrospective:**
-
-Keep doing:
-* Early communication with PO
-
-Start doing:
-* Breaking stories into smaller tasks
-* Estimating story points together
-
-Stop doing:
-* Overcomplicating initial designs
-
-Do more of:
-* Updating GitHub issues regularly
-* Documenting decisions in the Wiki
-
-Do less of:
-* Last-minute changes without discussion
