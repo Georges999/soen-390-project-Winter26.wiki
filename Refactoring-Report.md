@@ -2,4 +2,6 @@ This section tracks refactoring work performed each sprint. Refactoring commits 
 
 _**Team convention: refactoring commits should use the prefix [Refactoring] in the commit message and include a short description of the refactoring type and intent. + When linking a commit, use the GitHub URL that includes the #diff-...R### suffix so it opens directly on the refactored lines.**_
 
+***
+
 For **Sprint 1**, no refactoring activity recorded (Sprint 1 focused on setup, planning, and documentation).
