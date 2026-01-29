@@ -12,6 +12,8 @@ This section documents the user-centered design of the Campus Guide application,
 
 ### Persona 4
 [Persona4-Nadia Mendez.pdf](https://github.com/user-attachments/files/24851054/Black.and.White.Simple.User.Persona.Brainstorm-3.pdf)
+### Persona 5
+[Persona5-Daniel Moreau.pdf](https://github.com/user-attachments/files/24927566/Black.and.White.Simple.User.Persona.Brainstorm.pdf)
 
 
 
