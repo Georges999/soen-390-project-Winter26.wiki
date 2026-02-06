@@ -195,3 +195,9 @@ The project has **passed the quality gate**, indicating acceptable code quality 
 4. **Ongoing:** Reduce code smells through refactoring during development
 
 All issues will be tracked in GitHub Issues and addressed in upcoming sprints according to the priority matrix above.
+
+
+
+# SonarQube Screenshot
+<img width="1496" height="713" alt="Screenshot 2026-02-05 at 9 35 39 PM" src="https://github.com/user-attachments/assets/64c3dad4-e425-4108-a947-6445204906aa" />
+
