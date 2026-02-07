@@ -1,30 +1,34 @@
 This section describes the testing strategy and reports for the Campus Guide application, including unit testing, integration testing, acceptance testing, and usability testing.
 
 # Unit Testing
-### Overview
+**Overview**
+
 Unit tests verify that individual components and functions work correctly in isolation. We use Jest and React Testing Library for unit testing our React Native components.
 
-### Test Framework
+**Test Framework**
+
 - **Jest v29.7.0** - JavaScript testing framework
 - **React Testing Library v13.3.3** - Testing utilities for React components
 
-### Current Unit Tests
+**Current Unit Tests**
 
 | Test File | Component Tested | Test Description | Status |
 |-----------|------------------|------------------|--------|
 | `MapScreen.test.js` | MapScreen | Campus toggle switches map to Loyola coordinates | ✅ Pass |
 | `Routing-Integration.test.js` | MapScreen | Walking route polyline renders when coordinates available | ✅ Pass |
 
-### Test Results (Sprint 2)
+**Test Results (Sprint 2)**
+
 Test Suites: 2 passed, 2 total
 Tests: 2 passed, 2 total
 Time: 1.013 s
 
+***
 
 # Acceptance Testing
-### User Stories Tested (Sprint 2)
+**User Stories Tested for Sprint 2 are the following:**
 
-#### US-01: Explore Campus Map
+**US-01: Explore Campus Map**
 | Criteria | Test | Status |
 |----------|------|--------|
 | User can view the campus map | Manual verification on iOS Simulator | ✅ Pass |
@@ -32,7 +36,7 @@ Time: 1.013 s
 | Map displays building markers | Visual inspection | ✅ Pass |
 | User can toggle between SGW and Loyola | CampusToggle unit test + manual | ✅ Pass |
 
-#### US-02: Get Outdoor Walking Directions
+**US-02: Get Outdoor Walking Directions**
 | Criteria | Test | Status |
 |----------|------|--------|
 | User can select a destination building | Manual testing | ✅ Pass |
@@ -40,23 +44,31 @@ Time: 1.013 s
 | Route shows estimated time and distance | Manual verification | ✅ Pass |
 | Route polyline is visible on map | Automated test | ✅ Pass |
 
-### Acceptance Test Procedure
+**Acceptance Test Procedure**
+
 1. Launch the app on iOS Simulator via `npm start`
 2. Verify map loads with campus buildings visible
 3. Test campus toggle between SGW and Loyola
 4. Select a destination and verify route appears
 5. Confirm route information panel displays correctly
 
-### Acceptance Criteria Summary
+**Acceptance Criteria Summary**
+
 - **Total Acceptance Criteria:** 8
 - **Passed:** 8
 - **Failed:** 0
 - **Pass Rate:** 100%
 
+***
 
+# System/End-2-End Tests
+
+***
+
+THESE ARE A PART OF USABILITY TESTINGGGG ..
 # Metrics
 
-### Code Quality Metrics (Sprint 2)
+**Code Quality Metrics (Sprint 2)**
 
 | Metric | Current Value | Target | Status |
 |--------|--------------|--------|--------|
@@ -67,32 +79,34 @@ Time: 1.013 s
 | Test Coverage | 0% | 60% | ❌ |
 | Code Duplication | 0% | <5% | ✅ |
 
-### Lines of Code (Sprint 2)
+**Lines of Code (Sprint 2)**
 - **Total Lines:** ~2,500
 - **Lines to Cover:** 501
 - **Files Analyzed:** 45
 
 # Tools
-#### Static Code Analysis
+**Static Code Analysis**
+
 - **SonarQube Community Build v26.2.0** - Used for continuous code quality inspection
   - Detects bugs, vulnerabilities, and code smells
   - Tracks code coverage and duplications
   - Provides quality gate pass/fail status
 
-#### Testing Frameworks
+**Testing Frameworks**
+
 - **Jest v29.7.0** - JavaScript testing framework for unit tests
 - **React Testing Library v13.3.3** - Testing utilities for React Native components
 
-#### Development Tools
+**Development Tools**
+
 - **Expo CLI** - Development server and build tools
 - **ESLint v8.50.0** - JavaScript linting for code quality
 - **Prettier v3.0.0** - Code formatting
 
-### User group characteristics/Load characteristics
-
 # Test Results
 
-#### SonarQube Analysis Results (Sprint 2)
+**SonarQube Analysis Results (Sprint 2)**
+
 **Analysis Date:** February 5, 2026  
 **Quality Gate Status:**  Passed
 
@@ -115,7 +129,7 @@ Time: 1.013 s
 
 # Analysis and actions
 
-### Issues Summary
+### **Issues Summary**
 
 #### 1. Reliability Issues (16 Bugs) - Rating: C
 These are coding errors that may lead to unexpected behavior at runtime.
