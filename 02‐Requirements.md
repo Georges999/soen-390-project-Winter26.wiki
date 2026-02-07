@@ -1,5 +1,3 @@
-Not sure if we have to write epics and user stories here again or just links
-
 # Backlog
 User stories are tracked as GitHub Issues and grouped into EPICs. 
 
