@@ -121,7 +121,8 @@ THESE ARE A PART OF USABILITY TESTINGGGG ..
 | Lines of Code Analyzed | 2,500+ | - |
 | Files Analyzed | 45 | - |
 
-##### Summary
+**Summary**
+
 - **Total Issues Found:** 56 (16 bugs + 37 code smells + 3 security hotspots)
 - **No Security Vulnerabilities** detected
 - **No Code Duplications** found
@@ -129,7 +130,7 @@ THESE ARE A PART OF USABILITY TESTINGGGG ..
 
 # Analysis and actions
 
-### **Issues Summary**
+**Issues Summary**
 
 #### 1. Reliability Issues (16 Bugs) - Rating: C
 These are coding errors that may lead to unexpected behavior at runtime.
