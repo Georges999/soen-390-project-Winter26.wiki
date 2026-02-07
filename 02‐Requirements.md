@@ -5,7 +5,7 @@ User stories are tracked as GitHub Issues and grouped into EPICs.
 
 Each story follows the format: As a [user], I want [feature], so that [benefit]. 
 
---Link to user Stories: [User Stories](paste link here)--
+Link to user Stories: [User Stories](https://github.com/Georges999/soen-390-project-Winter26/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22USER%20STORY%22)
 
 ### EPIC Overview
 | EPIC ID | Name |
