@@ -18,7 +18,33 @@ This section documents the user-centered design of the Campus Guide application,
 
 
 # Equity
---insert here--
+Campus Guide is designed to be inclusive and accessible to a diverse range of users, including people with disabilities, first-time visitors, and individuals with varying technological familiarity. To ensure equitable access, we developed multiple personas representing real-world challenges and used them to guide our design decisions.
 
-# Mockups
-[Mockups](https://www.figma.com/design/jUVuNAmnA7WTrEQr0a10d3/soen-390-mockups?node-id=0-1&t=2itN4K0Ex5l1peXJ-1)
+
+**User groups considered based on our personas:**
+* Visually impaired users who rely on audio cues
+* Wheelchair users who require accessible routes
+* Older adults who prefer simple interfaces with minimal interaction
+* New students and visitors unfamiliar with campus layouts
+* Users under time pressure or cognitive stress
+
+
+**Key challenges identified:**
+* Difficulty navigating unfamiliar buildings
+* Lack of accessible path information
+* Complex instructions that increase cognitive load
+* Small text or low-contrast UI elements
+* Time wasted searching for services or entrances
+
+
+**Design solutions implemented:**
+* High-contrast map visuals and clear labels for readability
+* Audio navigation guidance for visually impaired users
+* Wheelchair-accessible routing that prioritizes elevators
+* Simple, uncluttered interface with large tap targets
+* Campus switch toggle and search tools to help new visitors quickly orient themselves
+* Points of interest (washrooms, elevators, services)
+
+
+# Mockups 
+Figma link to view designed mockups: [Mockups](https://www.figma.com/design/jUVuNAmnA7WTrEQr0a10d3/soen-390-mockups?node-id=0-1&t=2itN4K0Ex5l1peXJ-1)
