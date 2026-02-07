@@ -132,7 +132,7 @@ THESE ARE A PART OF USABILITY TESTINGGGG ..
 
 **Issues Summary**
 
-#### 1. Reliability Issues (16 Bugs) - Rating: C
+**1. Reliability Issues (16 Bugs) - Rating: C**
 These are coding errors that may lead to unexpected behavior at runtime.
 
 **Common Issues Identified:**
@@ -147,7 +147,7 @@ These are coding errors that may lead to unexpected behavior at runtime.
 
 ---
 
-#### 2. Maintainability Issues (37 Code Smells) - Rating: A
+**2. Maintainability Issues (37 Code Smells) - Rating: A**
 These are issues that make the code harder to understand and maintain.
 
 **Common Issues Identified:**
@@ -163,7 +163,7 @@ These are issues that make the code harder to understand and maintain.
 
 ---
 
-#### 3. Security Hotspots (3) - Rating: E
+**3. Security Hotspots (3) - Rating: E**
 These are security-sensitive code areas that require manual review.
 
 **Potential Areas:**
@@ -178,7 +178,7 @@ These are security-sensitive code areas that require manual review.
 
 ---
 
-#### 4. Test Coverage (0.0%)
+**4. Test Coverage (0.0%)**
 No test coverage data was collected during this analysis.
 
 **Action Plan:**
@@ -189,7 +189,7 @@ No test coverage data was collected during this analysis.
 
 ---
 
-### Priority Matrix
+**Priority Matrix**
 
 | Priority | Issue Type | Count | Target Sprint |
 |----------|-----------|-------|---------------|
@@ -201,7 +201,7 @@ No test coverage data was collected during this analysis.
 
 ---
 
-### Conclusion
+# Conclusion
 The project has **passed the quality gate**, indicating acceptable code quality for the current sprint. However, the following improvements are prioritized:
 
 1. **Immediate:** Review and address 3 security hotspots
@@ -211,8 +211,9 @@ The project has **passed the quality gate**, indicating acceptable code quality 
 
 All issues will be tracked in GitHub Issues and addressed in upcoming sprints according to the priority matrix above.
 
+***
 
-
-# SonarQube Screenshot
+# SonarQube 
+SonarQube screenshot
 <img width="1496" height="713" alt="Screenshot 2026-02-05 at 9 35 39 PM" src="https://github.com/user-attachments/assets/64c3dad4-e425-4108-a947-6445204906aa" />
 
