@@ -33,7 +33,7 @@ Observer (Behavioral) | Event-driven updates (location/time changes → current 
 
 Our stack is React Native (Expo) + Node/Express + Supabase (Postgres) with Google Maps, Google Calendar (OAuth), and Concordia Open Data. Below are useful libraries/frameworks we considered.
 
-#### Mobile
+**Mobile**
 
 * **Expo**
 
@@ -50,7 +50,7 @@ Our stack is React Native (Expo) + Node/Express + Supabase (Postgres) with Googl
   * **Pros:** fewer repeated API calls.
   * **Cons:** learning query keys/invalidation.
 
-#### Backend
+**Backend**
 
 * **Express (current)**
 
@@ -63,14 +63,14 @@ Our stack is React Native (Expo) + Node/Express + Supabase (Postgres) with Googl
   * **Cons:** heavier learning curve and more boilerplate.
 
 
-#### Database / Platform
+**Database / Platform**
 
 * **Supabase**
 
   * **Pros:** Postgres + Auth + policies in one platform. 
   * **Cons:** must design security rules carefully.
 
-#### Maps/Calendar
+**Maps/Calendar**
 
 * **Google Maps Platform**
 
