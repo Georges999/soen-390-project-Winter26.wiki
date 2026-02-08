@@ -83,21 +83,21 @@ Our stack is React Native (Expo) + Node/Express + Supabase (Postgres) with Googl
 
 # API Specification (Draft)
 
-## Endpoints
+**Endpoints**
 
-### 1. Buildings Resource
+**1. Buildings Resource**
 * **GET** `/api/buildings`
     * *Description:* Retrieves a list of all buildings with their coordinates for the map.
     * *Query Params:* `campus` (SGW | Loyola)
     * *Response:* `200 OK` - Array of Building Objects.
 
-### 2. Shuttle Resource
+**2. Shuttle Resource**
 * **GET** `/api/shuttle/next`
     * *Description:* Calculates the next shuttle departure based on server time.
     * *Query Params:* `from` (SGW | Loyola)
     * *Response:* JSON with `next_departure` and `eta_minutes`.
 
-### 3. Directions Resource
+**3. Directions Resource**
 * **POST** `/api/directions/indoor`
     * *Description:* Calculates the shortest indoor path between rooms.
     * *Body:* `{ "start_room": "H-937", "end_room": "H-820" }`
