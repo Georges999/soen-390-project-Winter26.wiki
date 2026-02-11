@@ -9,7 +9,7 @@ No functional stories were completed this sprint
 
 Project velocity after 1 sprint: 0
 
-#Sprint 2 Summary
+# Sprint 2 Summary
 
 
 
