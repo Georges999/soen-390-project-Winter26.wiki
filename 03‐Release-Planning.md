@@ -10,7 +10,6 @@ No functional stories were completed this sprint
 Project velocity after 1 sprint: 0
 
 # Sprint 2 Summary
-
 -Sprint duration: Jan 26-feb 8
 -Goal: Implement interactive campus exploration and outdoor navigation features
 
