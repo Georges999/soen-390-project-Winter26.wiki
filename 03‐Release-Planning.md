@@ -1,9 +1,34 @@
 # Sprint 1 Summary
+- Sprint Duration: Jan 12- 25
+- Goal: establish project foundation, documentation structure, backlog and system design for future feature implementation 
 
-Sprint 1 focused on project setup, planning, and documentation rather than feature implementation.
-The team organized the GitHub repository and workflows, structured the GitHub Wiki according to the SOEN390 template, created the complete product backlog with user stories and acceptance criteria, defined personas and accessibility considerations, and produced initial UI mockups.
+## Repository and Workflow Setup
+- Created and configured GitHub repository 
+- Setup Github workflows using .yml scripts
 
-No functional stories were completed this sprint
+## Wiki organization
+- Structured the Wiki according to the SOEN 390 documentation template 
+
+## Product Backlog
+- Completed a product backlog in Github Projects including: user stories, acceptance criteria for each user story.
+
+## Personas
+- Multiple personas representing potential users of the campus navigation app were created 
+- Accessibility considerations were included 
+
+## UI Mockups 
+- mockups created for the first 2 features implemented in sprint 2 including: campus map exploration, Building Selection, Directions generation, campus toggle
+
+## Architecture and System Design
+- documented the initial design of the application including: domain model, component diagram
+- Researched and evaluated external technologies 
+
+## Sprint 2 Planning 
+- We discussed achievable user stories from the backlog
+-Focus Areas for Sprint 2: campus exploration, outdoor routing, transportation mode, shuttle integration, current location
+
+
+Note: No functional stories were completed this sprint
 
 --add user stories table with status --
 
