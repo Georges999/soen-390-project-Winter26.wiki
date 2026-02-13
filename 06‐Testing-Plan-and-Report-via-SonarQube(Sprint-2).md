@@ -64,8 +64,8 @@ Time: 1.013 s
 # System/End-2-End Tests
 
 ***
+END-to-END tests will be added in sprint 3, as we couldn't get the Maestro emulator to work during this sprint. User stories were tested using Jest for this sprint, with each unit tests covering a part of each acceptance criteria.
 
-THESE ARE A PART OF USABILITY TESTINGGGG ..
 # Metrics
 
 **Code Quality Metrics (Sprint 2)**
