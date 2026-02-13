@@ -58,7 +58,7 @@ Project velocity after 1 sprint: 0
 - Created mockups for sprint 3 such as : next class detection, google calendar integration, profile page, automatic route to next class
 
 ## Automated testing 
---Fill in----
+Used Jest to create a Testing Pyramid where we used bottom unit tests to test pure functions, data validation, and isolated components, then Middle integration tests for hooks and testing component interactions, used react native testing library for that, which made us achieve around 43% test coverage, with 100% success rate, the coverage is low since the UI component, MapScreen.js, is large and complex, and will need E2E testing, which will bring us to a coverage rate close to 100%.
 
 ## SonarQube Analysis
 ----Fill in-----
