@@ -38,7 +38,7 @@ For **Sprint 1** , no production code was implemented; therefore, no quality met
 * code convention violations: We observed 12 convention violations, mostly due to some HTML operations that were mishandled. These issues will be addressed in sprint to reduce most violations where possible.
 
 A link to a SonarCloud report completed at the end of sprint 2, can be found here: 
-https://sonarcloud.io/component_measures?metric=Security&view=list&id=Peter7168_soen-390-project-Winter26
+[Report](https://sonarcloud.io/component_measures?metric=Security&view=list&id=Peter7168_soen-390-project-Winter26)
 
 
 
