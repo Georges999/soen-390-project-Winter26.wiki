@@ -1,4 +1,4 @@
-# Release 1 — Planned Story Points & Velocity (Sprint 1 & Sprint 2)
+# Release 1 — Planned Story Points & Velocity (Sprint 1 & 2)
 
 ## Estimation method
 We used Fibonacci story points (1, 2, 3, 5, 8). Points reflect relative effort (complexity + integration + testing + uncertainty), not time.
