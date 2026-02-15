@@ -54,10 +54,24 @@ Sprint 1 focused on setting up the project foundation: repository structure, CI,
 | Write Sprint 1 retrospective notes | 1 |
 | **User Story Total** | **2** |
 
+## User Story S1.6 — Define Personas & Accessibility (5 SP)
+| Task | SP |
+|---|---:|
+| Create 4 detailed personas | 3 |
+| Document accessibility considerations (motor impairment, visual impairment) | 2 |
+| **User Story Total** | **5** |
+
+## User Story S1.7 — External Libraries & Framework Research (3 SP)
+| Task | SP |
+|---|---:|
+| Identify relevant external libraries/frameworks | 2 |
+| Document pros/cons comparison and justification | 1 |
+| **User Story Total** | **2** |
+
 ### Sprint 1 totals
-- **Planned SP**: 10 + 8 + 7 + 5 + 2 = **32 SP**
-- **Completed SP**: **32 SP**
-- **Sprint 1 Velocity**: **32 SP**
+- **Planned SP**: 10 + 8 + 7 + 5 + 2 + 5 + 3 = **40 SP**
+- **Completed SP**: **40 SP**
+- **Sprint 1 Velocity**: **40 SP**
 
 ---
 
