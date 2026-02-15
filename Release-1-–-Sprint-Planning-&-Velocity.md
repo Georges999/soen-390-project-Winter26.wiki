@@ -162,6 +162,41 @@ Sprint 2 focused on implementing the first functional outdoor navigation experie
 **Epic subtotal**: 8 + 8 + 5 + 5 + 8 = **34 SP**
 
 ---
+## Testing
+### User Story 2.6 — Unit Testing (8 SP)
+| Task | SP |
+|---|---:|
+| Set up testing framework | 2 |
+| Write unit tests for campus map features | 2 |
+| Write unit tests for navigation features | 2 |
+| Integrate tests into CI workflow | 2 |
+| **User Story Total** | **8** |
+
+### User Story 2.7 — Automated System/ E2E Testing (5 SP)
+| Task | SP |
+|---|---:|
+| Research E2E testing approach | 2 |
+| Implement one E2E test for completed feature | 2 |
+| Document test setup | 1 |
+| **User Story Total** | **5** |
+
+### User Story 2.8 — SonarQube Analysis (3 SP)
+| Task | SP |
+|---|---:|
+| Install & configure SonarQube | 2 |
+| Summarize issues and improvement plan | 1 |
+| **User Story Total** | **3** |
+---
+## Pull Requests & Code Review Process
+
+### User Story 2.9 — Code Review & PR (3 SP)
+| Task | SP |
+|---|---:|
+| Submit structured PRs for implemented features | 1 |
+| Conduct peer code reviews | 1 |
+| Address review feedback | 1 |
+| **User Story Total** | **3** |
+---
 
 ## Sprint 2 infrastructure / documentation
 
@@ -203,20 +238,24 @@ The following acceptance testing items are still open and therefore not included
 **Planned SP**
 - Campus map epic: 23
 - Outdoor navigation epic: 34
+- Testing: 16
+- PR & Review: 3
 - Infra completed: 12
 - Infra still open: 4
 - Acceptance testing open: 9
 
-Total planned = 23 + 34 + 12 + 4 + 9 = **82 SP**
+Total planned = 23 + 34 + 16 + 3 + 12 + 4 + 9 = **101 SP**
 
 **Completed SP (Velocity)**
 - Campus map epic completed: 23
 - Outdoor navigation epic completed: 34
+- Testing Completed: 11
+- PR & Review Completed: 3
 - Infra completed: 12
 
-Total completed = 23 + 34 + 12 = **69 SP**
+Total completed = 23 + 34 + 11 + 3 + 12 = **83 SP**
 
-**Sprint 2 Velocity**: **69 SP**
+**Sprint 2 Velocity**: **83 SP**
 
 ---
 
@@ -224,7 +263,7 @@ Total completed = 23 + 34 + 12 = **69 SP**
 | Sprint | Planned SP | Completed SP | Velocity |
 |---|---:|---:|---:|
 | Sprint 1 | 32 | 32 | 32 |
-| Sprint 2 | 82 | 69 | 69 |
+| Sprint 2 | 101 | 83 | 83 |
 
 ## What is still missing after Sprint 2
 - Sprint retrospective documentation (planned in Sprint 2, still open)
