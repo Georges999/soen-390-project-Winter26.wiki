@@ -66,7 +66,7 @@ Sprint 1 focused on setting up the project foundation: repository structure, CI,
 |---|---:|
 | Identify relevant external libraries/frameworks | 2 |
 | Document pros/cons comparison and justification | 1 |
-| **User Story Total** | **2** |
+| **User Story Total** | **3** |
 
 ### Sprint 1 totals
 - **Planned SP**: 10 + 8 + 7 + 5 + 2 + 5 + 3 = **40 SP**
