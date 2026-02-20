@@ -1,6 +1,6 @@
 This Section contain all the retrospectives results collected from retro meetings.
 
-**# Sprint 1 Retrospective**
+****# Sprint 1 Retrospective****
 
 Keep doing: Effective peer reviews
 Peer reviews worked well during this sprint and helped us catch mistakes early before things were finalized. They also helped everyone understand each other’s work better, which made collaboration easier and reduced last-minute fixes.
