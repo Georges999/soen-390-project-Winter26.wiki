@@ -31,11 +31,19 @@ We selected a Layered Client-Server architecture to strictly separate the mobile
 
 # External Libraries
 
-| Tool / API | What we’re using (Pros / Cons) | Alternatives (Pros / Cons) |
-|---|---|---|
-| **Mobile runtime: Expo** | **Pros:** fastest setup, great dev tools, easy device permissions/APIs. <br> **Cons:** some advanced native features need extra config (or Dev Client/bare). | **React Native CLI (Bare)**<br>**Pros:** full native control, easier for custom native modules. <br>**Cons:** slower setup, more build/config work. <br><br> **Flutter**<br>**Pros:** strong performance + consistent UI across devices. <br> **Cons:** new language/ecosystem ) + higher learning time. |
-| **Maps: Google Maps Platform** | <br>**Pros:** strong routing + Places/POIs coverage, reliable directions. <br>**Cons:** can become costly with heavy usage | **Mapbox**<br>**Pros:** great map styling + customization. **Cons:** pricing/limits differ; routing/POIs may need extra services. <br><br> **OpenStreetMap (OSM + routing service)**<br>**Pros:** open data, more cost control. <br>**Cons:** more setup/maintenance for routing/search. |
-| **Calendar: Google Calendar API (OAuth)** | **Pros:** enables “next class navigation” by reading user schedule, widely used.<br>**Cons:** extra complexity to handle access + errors (expired sessions, denied access). | **Device Calendar (Expo Calendar / native calendars)**<br>**Pros:** no external account needed, can work with whatever calendar is on the phone.<br>**Cons:** permissions vary; event data can be inconsistent. <br><br> **Microsoft Graph (Outlook Calendar)**<br>**Pros:** great for users with Outlook/Office accounts. <br>**Cons:** extra provider + OAuth complexity. |
+| Tool / API | What we’re using (Pros / Cons) | Alternatives (Pros / Cons)
+-- | -- | --
+Mobile runtime: Expo | Pros: Fast setup, excellent developer tooling, unified APIs for location, speech, assets, and permissions.Cons: Advanced native features may require Dev Client or Bare workflow. | **React Native CLI (Bare)** Pros: Full native control, easier custom native modules. Cons: Slower setup, higher maintenance cost. **Flutter** Pros: Strong performance, consistent UI. Cons: New language/ecosystem, higher learning curve.
+Maps & Routing: Google Maps Platform | Pros: Reliable directions, strong POI coverage, multi-modal routing (walk, drive, transit). Cons: Usage-based pricing at scale. | **Mapbox** Pros: Advanced map styling, good performance. Cons: Routing and POIs may require additional services. **OpenStreetMap + routing engine** Pros: Open data, cost control. Cons: More setup and maintenance.
+Maps rendering: react-native-maps | Pros: Mature map component for React Native; supports polygons, markers, polylines, and user location. Cons: Performance depends on platform and map provider. | **Mapbox GL** Pros: Highly customizable visuals. Cons: More complex setup and API surface.
+Location: expo-location | Pros: Simple, cross-platform access to GPS coordinates and permissions; integrates cleanly with Expo. Cons: Limited low-level control compared to native APIs. | **Native location APIs** Pros: Maximum control and optimization. Cons: Platform-specific code and higher complexity.
+Speech: expo-speech | Pros: Text-to-speech support for navigation instructions; improves accessibility and hands-free usage. Cons: Voice quality and language support depend on device. | **Native TTS APIs** Pros: More customization options. Cons: Platform-specific implementations.
+Polyline decoding: @mapbox/polyline | Pros: Lightweight, reliable decoding of encoded polyline strings from the Google Directions API into drawable coordinates. Cons: Limited to polyline decoding only. | **Custom polyline decoding** Pros: Full control over implementation.Cons: Reinventing a well-tested solution.
+Assets: expo-asset | Pros: Efficient management and preloading of local assets (icons, logos). Cons: Tied to Expo ecosystem. | **Manual asset handling** Pros: No dependency. Cons: More boilerplate and error-prone.
+Icons: @expo/vector-icons | Pros: Standardized icon library with easy integration in React Native UI components. Cons: Limited to available icon packs. | **Custom SVG icons** Pros: Full design control. Cons: More setup and maintenance.
+Testing: Jest | Pros: Industry-standard testing framework for unit and integration testing of JavaScript logic and hooks. Cons: UI and map interactions require additional tooling for full end-to-end coverage. | **Mocha / Vitest** Pros: Flexible test runners. Cons: Less common in React Native projects.
+Formatting: Prettier | Pros: Automatic code formatting; enforces consistent style across the team. Cons: Formatting only (no linting rules). | **ESLint formatting rules** Pros: Linting + formatting in one tool. Cons: More configuration overhead.
+
 
 
 # API Specification (Draft)
