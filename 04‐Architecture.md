@@ -31,7 +31,7 @@ We selected a Layered Client-Server architecture to strictly separate the mobile
 
 # External Libraries
 
-| Tool / API | What we’re using (Pros / Cons) | Alternatives (Pros / Cons)
+| Tool / API | What we’re using & Why (Pros / Cons) | Alternatives (Pros / Cons)
 -- | -- | --
 Mobile runtime: Expo | Pros: Fast setup, excellent developer tooling, unified APIs for location, speech, assets, and permissions.Cons: Advanced native features may require Dev Client or Bare workflow. | **React Native CLI (Bare)** Pros: Full native control, easier custom native modules. Cons: Slower setup, higher maintenance cost. **Flutter** Pros: Strong performance, consistent UI. Cons: New language/ecosystem, higher learning curve.
 Maps & Routing: Google Maps Platform | Pros: Reliable directions, strong POI coverage, multi-modal routing (walk, drive, transit). Cons: Usage-based pricing at scale. | **Mapbox** Pros: Advanced map styling, good performance. Cons: Routing and POIs may require additional services. **OpenStreetMap + routing engine** Pros: Open data, cost control. Cons: More setup and maintenance.
