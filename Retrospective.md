@@ -1,6 +1,6 @@
 This Section contain all the retrospectives results collected from retro meetings.
 
-****# Sprint 1 Retrospective****
+# Sprint 1 Retrospective
 
 Keep doing: Effective peer reviews
 Peer reviews worked well during this sprint and helped us catch mistakes early before things were finalized. They also helped everyone understand each other’s work better, which made collaboration easier and reduced last-minute fixes.
@@ -18,7 +18,7 @@ Do less of: Ignoring teammates’ messages
 Not responding to messages quickly slowed things down during the sprint. We should try to reply in a reasonable time, especially when the message is related to a task or blocker.
 
 
-**# Sprint 2 Retrospective**
+# Sprint 2 Retrospective
 
 Keep doing: Clearer task breakdown
 Tasks were easier to understand this sprint, which helped everyone work more efficiently.
