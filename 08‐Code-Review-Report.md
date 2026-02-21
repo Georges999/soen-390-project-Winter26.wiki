@@ -18,6 +18,8 @@ Going forward in the next sprint, we will focus on making our PRs smaller in siz
 
 ### Sprint 3
 
+[PR for the Google Calendar Authentication Integration](https://github.com/Georges999/soen-390-project-Winter26/pull/112)
+
 
 
 
