@@ -15,9 +15,7 @@ For **Sprint 2**, no refactoring activity was recorded.
 
 # Sprint 3 Refactoring Report - MapScreen Refactoring
 
-**Overview**
-
-The MapScreen component was refactored from a large, multi-responsibility screen into a modular and maintainable architecture composed of utility modules, UI components, custom hooks, and routing strategies.
+**Overview** : The MapScreen component was refactored from a large, multi-responsibility screen into a modular and maintainable architecture composed of utility modules, UI components, custom hooks, and routing strategies.
 
 **Goals**
 * Improve readability and separation of concerns
@@ -25,20 +23,14 @@ The MapScreen component was refactored from a large, multi-responsibility screen
 * Enable easier testing and future extensions
 * Explicitly apply software design patterns
 
-**Result**
-
-The refactor achieved clearer responsibilities, improved testability, and reduced risk when evolving routing and navigation features.
+**Result**: The refactor achieved clearer responsibilities, improved testability, and reduced risk when evolving routing and navigation features.
 
 
-1. **_Phase 1 — Extract Pure Utilities_**
+### **_Phase 1 — Extract Pure Utilities_**
 
-**Description**
+**Description**: Non-React, computation-only logic was extracted into standalone utility modules.
 
- Non-React, computation-only logic was extracted into standalone utility modules.
-
-**Extracted Modules** : 
-
-_geoUtils.js, getPolygonCenter, distanceMeters, buildDotCoords, textUtils.js, normalizeText, stripHtml, shuttleUtils.js, Shuttle schedule normalization, Departure time calculation_
+**Extracted Modules** : _geoUtils.js, getPolygonCenter, distanceMeters, buildDotCoords, textUtils.js, normalizeText, stripHtml, shuttleUtils.js, Shuttle schedule normalization, Departure time calculation_
 
 **Refactoring Types**
 * Extract Method
@@ -51,15 +43,11 @@ _geoUtils.js, getPolygonCenter, distanceMeters, buildDotCoords, textUtils.js, no
 * Improved readability and reuse across the codebase
 
 
-2. _**Phase 2 — Split UI into Components**_
+### _**Phase 2 — Split UI into Components**_
 
-**Description**
+**Description**: Presentational UI was separated from state management and orchestration logic.
 
-Presentational UI was separated from state management and orchestration logic.
-
-**Extracted Components: **
-
-_SearchBox, BuildingBottomSheet, DirectionsPanel, ShuttleModal_
+**Extracted Components:** _SearchBox, BuildingBottomSheet, DirectionsPanel, ShuttleModal_
 
 -> MapScreen now acts primarily as a container component, passing state and callbacks.
 
@@ -73,15 +61,11 @@ _SearchBox, BuildingBottomSheet, DirectionsPanel, ShuttleModal_
 * No intentional behaviour changes
 
 
-3. _**Phase 3 — Extract SideEffects into Hooks**_
+### _**Phase 3 — Extract SideEffects into Hooks**_
 
-**Description**
+**Description**: Side-effect-heavy logic previously embedded in MapScreen was moved into custom hooks.
 
-Side-effect-heavy logic previously embedded in MapScreen was moved into custom hooks.
-
-**Extracted Hooks** 
-
-_useUserLocation, useCurrentBuilding, useNavigationSteps, useSimulation_
+**Extracted Hooks** : _useUserLocation, useCurrentBuilding, useNavigationSteps, useSimulation_
 
 -> MapScreen now orchestrates behaviour instead of directly managing all side effects.
 
@@ -94,13 +78,11 @@ _useUserLocation, useCurrentBuilding, useNavigationSteps, useSimulation_
 * Improved debuggability
 
 
-4. _**Phase 4 — Routing Strategy Pattern**_
+### _**Phase 4 — Routing Strategy Pattern**_
 
-**Description**
+**Description**: Routing logic was refactored to explicitly apply the Strategy Pattern, replacing large conditional blocks.
 
-Routing logic was refactored to explicitly apply the Strategy Pattern, replacing large conditional blocks.
-
-**Implementation**
+**Implementation:**
 
 _routeStrategy.js_
 
