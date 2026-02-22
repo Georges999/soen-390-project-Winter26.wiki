@@ -55,7 +55,7 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 
 
 <img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/4578bdea-2cc6-4f05-966f-704266babbbf" />
-
+Security hotspot: we need to refactor the regex to prevent a DOS
 A link to a SonarCloud report completed at the end of sprint 2, can be found here: 
 https://sonarcloud.io/project/overview?id=Georges999_soen-390-project-Winter26
 
