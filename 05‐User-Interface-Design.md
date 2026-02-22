@@ -55,5 +55,14 @@ Campus Guide is designed to be inclusive and accessible to a diverse range of us
 # Mockups 
 Figma link to view designed mockups: [Mockups](https://www.figma.com/design/jUVuNAmnA7WTrEQr0a10d3/soen-390-mockups?node-id=0-1&t=2itN4K0Ex5l1peXJ-1)
 
-**Sprint4 mockups
+**Sprint4 mockups**
+Indoor Map page
 ![Image 2026-02-22 at 2 22 PM](https://github.com/user-attachments/assets/ee5d2473-dd1a-4a8b-b787-80387bb5d47c)
+Shortest Directions page
+![Image 2026-02-22 at 2 22 PM (1)](https://github.com/user-attachments/assets/eb0819a7-ea29-43f3-a36c-f823a8cee1c4)
+Directions for disabilities
+![Image 2026-02-22 at 2 28 PM](https://github.com/user-attachments/assets/ca276fad-bdd5-4843-80ce-9360dddd8ebd)
+Directions from building to building
+![Image 2026-02-22 at 2 29 PM](https://github.com/user-attachments/assets/f3102638-5d20-43a0-a59e-2877f61aff76)
+
+
