@@ -46,6 +46,11 @@ Links to [AT1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/
 
 ![AT1 1-ezgif com-video-to-gif-converter(1)](https://github.com/user-attachments/assets/7758e231-7660-4edb-8045-4b5a3b855143)
 
+Links to [AT1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/99)       
+
+![AT1 2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/0f19cac7-b389-492e-a3e8-09bfd219c483)
+
+
 Links to [AT3.1](https://github.com/Georges999/soen-390-project-Winter26/issues/166)
 
 ![3 1 1-ezgif com-optimize](https://github.com/user-attachments/assets/9130f06a-9bfc-49cc-9d62-107ac049b30f)
