@@ -46,21 +46,25 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 
 ## Sprint 3:
 •	code size: 4.2k lines of code total.
+
 •	duplication: 0.6%
+
 •	documentation coverage: 2.5% comments
-•	complexity: Average Cyclomatic Complexity  
-<img width="325" height="67" alt="image" src="https://github.com/user-attachments/assets/6e5853a5-7d74-4ea2-b7ae-53f6fe623c8a" />
 
-•	  file with the highest CC 
-<img width="975" height="49" alt="image" src="https://github.com/user-attachments/assets/c9d5a483-db71-4114-bd48-3bf46432a2aa" />
+•	complexity: Average Cyclomatic Complexity : Majority of files had a CC between 5 and 15, some files like MapScreen.js had a much higher CC due to the complex calculations inside.
 
+
+
+•       technical debt: Our debt is measured around 5h 47min according to the SonarCloud report.
 
 <img width="295" height="269" alt="image" src="https://github.com/user-attachments/assets/31bf09f4-b082-4068-be29-27ef0a92be36" />
 
 
-<img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/4578bdea-2cc6-4f05-966f-704266babbbf" />
-
 * Security hotspot: we need to refactor the regex to prevent a DOS
+
+
+
+<img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/4578bdea-2cc6-4f05-966f-704266babbbf" />
 
 * code convention violations: We observed 4 convention violations, mostly due to the use of outdated global JavaScript functions and unnamed arrow functions instead of modern ES2015 standards. These issues will be addressed in the upcoming sprint to reduce most violations where possible.
 
