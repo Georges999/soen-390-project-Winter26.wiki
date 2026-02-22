@@ -40,5 +40,22 @@ For **Sprint 1** , no production code was implemented; therefore, no quality met
 A link to a SonarCloud report completed at the end of sprint 2, can be found here: 
 [Report](https://sonarcloud.io/component_measures?metric=Security&view=list&id=Peter7168_soen-390-project-Winter26)
 
+## Sprint 2:
+•	code size: 4.2k lines of code total.
+•	duplication: 0.6%
+•	documentation coverage: 2.5% comments
+•	complexity: Average Cyclomatic Complexity  
+<img width="325" height="67" alt="image" src="https://github.com/user-attachments/assets/6e5853a5-7d74-4ea2-b7ae-53f6fe623c8a" />
 
+•	  file with the highest CC 
+<img width="975" height="49" alt="image" src="https://github.com/user-attachments/assets/c9d5a483-db71-4114-bd48-3bf46432a2aa" />
+
+
+<img width="295" height="269" alt="image" src="https://github.com/user-attachments/assets/31bf09f4-b082-4068-be29-27ef0a92be36" />
+
+
+<img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/4578bdea-2cc6-4f05-966f-704266babbbf" />
+
+A link to a SonarCloud report completed at the end of sprint 2, can be found here: 
+https://sonarcloud.io/project/overview?id=Georges999_soen-390-project-Winter26
 
