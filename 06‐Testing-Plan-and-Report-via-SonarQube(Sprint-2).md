@@ -40,6 +40,13 @@ Time: 1.013 s
 * [US 3.2 – Select Calendar & Detect Next Class](https://github.com/Georges999/soen-390-project-Winter26/issues/37)
 * [US 3.3 – Extract Classroom & Generate Directions](https://github.com/Georges999/soen-390-project-Winter26/issues/38)
 
+# US1.1
+Links to [AT3.1](https://github.com/Georges999/soen-390-project-Winter26/issues/166)
+
+![3 1 1-ezgif com-optimize](https://github.com/user-attachments/assets/9130f06a-9bfc-49cc-9d62-107ac049b30f)
+![3 1 2-ezgif com-optimize](https://github.com/user-attachments/assets/207ebc54-3967-4db3-a051-d9c19901185f)
+![3 1 3-ezgif com-optimize](https://github.com/user-attachments/assets/9a75f07b-40e8-43bd-9460-4096c6b11119)
+
 
 **US-01: Explore Campus Map**
 | Criteria | Test | Status |
