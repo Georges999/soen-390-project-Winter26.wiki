@@ -1,8 +1,6 @@
-| Pattern    | Why we need it |
-|------------|-----------------|
-| MVC        | Keeps the backend organized so 13 devs can work without conflicts |
-| Observer   | Makes the UI update automatically when things change |
-| Strategy   | Lets us swap travel modes without rewriting direction logic |
-| Singleton  | One shared database/API connection instead of making new ones every time |
-| Composite  | Build the UI from small pieces so people can work in parallel |
-| Facade     | Hides complex API stuff behind simple function calls |
+
+| Pattern (Type) | Where we’d use it | Why it helps |
+|---|---|---|
+| **Adapter (Structural)** | Wrap external services (Google Maps/Directions, Places/POIs, Calendar, Open Data, GPS/location). | Keeps core app code independent from APIs, so changes/swaps are isolated; also easier to mock/test. |
+| **Strategy (Behavioral)** | Routing logic choices (Outdoor vs Indoor vs Shuttle; Walk/Transit; Accessible vs Standard indoor). | Avoids if/else logic; add new routing modes by adding a new strategy, not rewriting existing code. |
+| **Observer (Behavioral)** | Auto-updates from events (location/time → current building + next-class; start/destination → refresh directions). | Makes the UI reactive and keeps features loosely coupled so updates happen automatically without tight dependencies. |
