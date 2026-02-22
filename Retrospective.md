@@ -34,3 +34,20 @@ Quick check-ins can help catch blockers early.
 
 Do less of: Overcommitting
 We should plan more realistically to avoid rushing at the end.
+
+**Sprint 3 Retrospective**
+
+Keep doing: Checking our work early
+Reviewing our progress regularly helped us catch small mistakes before they became bigger problems.
+
+Start doing: Following team guidelines 
+We need to stick to our agreed-upon standards to keep our work consistent and avoid simple, easily preventable errors.
+
+Stop doing: Rushing through tasks 
+Moving too fast caused some careless mistakes this sprint, so we need to slow down and double-check our work before finishing.
+
+Do more of: Pair programming.
+Tackling complex bugs together proved really effective this sprint, and we should leverage this approach more often to share knowledge.
+
+Do less of: Delaying documentation. 
+We've been leaving the documentation updates until the very end of the sprint, which causes bottlenecks. We should try to update documentation as the code is written.
