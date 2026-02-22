@@ -25,8 +25,21 @@ Time: 1.013 s
 
 ***
 
-# Acceptance Testing
-**User Stories Tested for Sprint 2 are the following:**
+# Acceptance Testing Gifs
+
+* [US 1.1 - View Campus maps](https://github.com/Georges999/soen-390-project-Winter26/issues/98)
+* [US 1.2 -Distinguish campus buildings](https://github.com/Georges999/soen-390-project-Winter26/issues/47)
+* [US 1.3 - See my current location](https://github.com/Georges999/soen-390-project-Winter26/issues/48)
+* [US 1.4 - View building information](https://github.com/Georges999/soen-390-project-Winter26/issues/49)
+* [US 2.1 - Select start & end destination](https://github.com/Georges999/soen-390-project-Winter26/issues/50)
+* [US 2.2 - View route on map](https://github.com/Georges999/soen-390-project-Winter26/issues/51)
+* [US 2.3 - Choose transportation method](https://github.com/Georges999/soen-390-project-Winter26/issues/52)
+* [US 2.4 - Navigate between campuses](https://github.com/Georges999/soen-390-project-Winter26/issues/53)
+* [Us 2.5 - Support for Concordia shuttle service](https://github.com/Georges999/soen-390-project-Winter26/issues/54)
+* [US 3.1 – Connect to Google Calendar](https://github.com/Georges999/soen-390-project-Winter26/issues/36)
+* [US 3.2 – Select Calendar & Detect Next Class](https://github.com/Georges999/soen-390-project-Winter26/issues/37)
+* [US 3.3 – Extract Classroom & Generate Directions](https://github.com/Georges999/soen-390-project-Winter26/issues/38)
+
 
 **US-01: Explore Campus Map**
 | Criteria | Test | Status |
