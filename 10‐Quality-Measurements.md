@@ -58,6 +58,8 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 
 Security hotspot: we need to refactor the regex to prevent a DOS
 
+code convention violations: We observed 4 convention violations, mostly due to the use of outdated global JavaScript functions and unnamed arrow functions instead of modern ES2015 standards. These issues will be addressed in the upcoming sprint to reduce most violations where possible.
+
 A link to a SonarCloud report completed at the end of sprint 3, can be found here: 
 https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
 
