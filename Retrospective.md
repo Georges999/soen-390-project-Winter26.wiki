@@ -35,7 +35,7 @@ Quick check-ins can help catch blockers early.
 Do less of: Overcommitting
 We should plan more realistically to avoid rushing at the end.
 
-**Sprint 3 Retrospective**
+ # Sprint 3 Retrospective
 
 Keep doing: Checking our work early
 Reviewing our progress regularly helped us catch small mistakes before they became bigger problems.
