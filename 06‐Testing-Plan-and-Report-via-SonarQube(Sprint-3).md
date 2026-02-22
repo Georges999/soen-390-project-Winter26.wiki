@@ -263,7 +263,7 @@ All issues will be tracked in GitHub Issues and addressed in upcoming sprints ac
 
 ***
 
-# SonarQube 
-SonarQube screenshot
-<img width="1496" height="713" alt="Screenshot 2026-02-05 at 9 35 39 PM" src="https://github.com/user-attachments/assets/64c3dad4-e425-4108-a947-6445204906aa" />
+# SonarCloud
+The SonarCloud report can be found [here](https://sonarcloud.io/project/overview?id=Georges999_soen-390-project-Winter26).
+
 
