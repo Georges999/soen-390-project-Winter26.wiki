@@ -73,10 +73,7 @@ Links to [AT2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/
 
 
 Links to [AT3.1](https://github.com/Georges999/soen-390-project-Winter26/issues/166)
-
-![3 1 1-ezgif com-optimize](https://github.com/user-attachments/assets/9130f06a-9bfc-49cc-9d62-107ac049b30f)
-![3 1 2-ezgif com-optimize](https://github.com/user-attachments/assets/207ebc54-3967-4db3-a051-d9c19901185f)
-![3 1 3-ezgif com-optimize](https://github.com/user-attachments/assets/9a75f07b-40e8-43bd-9460-4096c6b11119)
+![ScreenRecording2026-02-21at11 29 17PM-ezgif com-optimize (1)](https://github.com/user-attachments/assets/88e4771b-ae09-44ea-bd52-9db98080d965)
 
 
 **US-01: Explore Campus Map**
