@@ -40,7 +40,7 @@ For **Sprint 1** , no production code was implemented; therefore, no quality met
 A link to a SonarCloud report completed at the end of sprint 2, can be found here: 
 [Report](https://sonarcloud.io/component_measures?metric=Security&view=list&id=Peter7168_soen-390-project-Winter26)
 
-## Sprint 2:
+## Sprint 3:
 •	code size: 4.2k lines of code total.
 •	duplication: 0.6%
 •	documentation coverage: 2.5% comments
@@ -58,6 +58,6 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 
 Security hotspot: we need to refactor the regex to prevent a DOS
 
-A link to a SonarCloud report completed at the end of sprint 2, can be found here: 
-https://sonarcloud.io/project/overview?id=Georges999_soen-390-project-Winter26
+A link to a SonarCloud report completed at the end of sprint 3, can be found here: 
+https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
 
