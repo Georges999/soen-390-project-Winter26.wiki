@@ -1,114 +1,14 @@
 This section documents the high-level system design of the Campus Guide application.
 
-# Overview of the Architecture 
-
-**Selected Style:** Client-Centric / API-Driven Architecture
+# Overview of the Architecture 
+**Selected Style:** Layered Client-Server Architecture
 
 **Justification:**
-We selected a Client-Centric architecture where the mobile application handles all core business logic, pathfinding algorithms, and presentation directly on the device. Instead of maintaining a custom middle-tier server or database, the app acts as a hub that communicates directly with reliable external APIs.
+We selected a Layered Client-Server architecture to strictly separate the mobile user interface (Presentation Layer) from the data processing logic (Business Logic Layer).
+* **Separation of Concerns:** The Frontend (React Native) focuses solely on presentation and map rendering, while the Backend (Express.js) handles complex tasks like pathfinding algorithms and data aggregation.
+* **Scalability:** Using Supabase (Postgres) allows the database to scale independently of the application server.
+* **Maintainability:** The frontend team can work on Expo UI while the backend team works on API logic simultaneously.
 
-* **Internal Separation of Concerns:** While there is no custom backend, the Frontend (React Native/Expo) is strictly organized into distinct layers: Presentation (UI components and screens), Logic (custom React hooks and routing strategies), and Services (external API fetchers).
-* **External Integrations:** The app relies on robust, third-party services rather than a custom server. It directly queries the Google Maps Platform for outdoor routing, the Google Calendar API for schedule extraction, and static JSON data configurations for Concordia-specific features (shuttle schedules and building coordinates).
-* **Local Data Management:** User preferences, location states, and cached data are managed locally on the device (using tools like local state and Async Storage). This ensures faster performance and reduces latency, as the app does not need to constantly sync with a remote database.
-* **Rapid Development:** Removing the overhead of developing, securing, and hosting a custom backend allows the team to focus entirely on the mobile user experience, complex navigation features (like the Strategy pattern for multi-modal routing), and device sensor integration (GPS location).
-
-# Domain Model
-
-```mermaid
-erDiagram
-    %% User & External Integrations
-    User ||--o{ CalendarEvent : "syncs"
-    User ||--o{ RoutePreference : "saves"
-    
-    %% Campus & Building Hierarchy (Indoor/Outdoor Map Data)
-    Campus ||--|{ Building : "contains"
-    Building ||--|{ Floor : "has"
-    Floor ||--|{ Room : "contains"
-    Floor ||--|{ PointOfInterest : "features"
-    Building ||--|{ BuildingEntrance : "has"
-    
-    %% Transportation & Routing
-    Campus ||--|{ ShuttleDeparture : "originates_from"
-    Campus ||--|{ ShuttleDeparture : "destined_for"
-    
-    %% Event to Location Resolution
-    CalendarEvent }|--|| Room : "located_in (resolved)"
-
-    User {
-        string device_id
-        string current_location
-        boolean location_permissions_granted
-        string google_calendar_token
-    }
-
-    RoutePreference {
-        string travel_mode
-        boolean prioritize_accessible_routes
-        boolean avoid_stairs
-    }
-
-    CalendarEvent {
-        string event_id
-        string summary
-        string start_time
-        string end_time
-        string raw_location_string
-    }
-
-    Campus {
-        string campus_id
-        string name
-        string center_bounds
-    }
-
-    Building {
-        string building_id
-        string campus_id
-        string name
-        string code
-        string center_location
-        string boundary_coordinates
-    }
-
-    BuildingEntrance {
-        string entrance_id
-        string building_id
-        boolean is_accessible
-        string location
-    }
-
-    Floor {
-        string floor_id
-        string building_id
-        string level_name
-        string floor_plan_image_url
-    }
-
-    Room {
-        string room_id
-        string floor_id
-        string room_number
-        string department
-        boolean is_accessible
-        string node_location
-    }
-
-    PointOfInterest {
-        string poi_id
-        string floor_id
-        string category
-        string name
-        string location
-    }
-
-    ShuttleDeparture {
-        string departure_id
-        string origin_campus_id
-        string destination_campus_id
-        string departure_time
-        string day_of_week
-        boolean is_active
-    }
 
 # Domain Model
 <img width="1025" height="775" alt="Screenshot 2026-02-22 at 10 50 24 PM" src="https://github.com/user-attachments/assets/30572f15-f3eb-4255-8cd8-41c3193e9b5a" />
