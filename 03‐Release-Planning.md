@@ -174,3 +174,50 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 ### Risks / Notes
 - Calendar event location formats vary a lot → need robust parsing + fallback flow.
 - Indoor routing integration may be too large → treat TASK 3.3.4 as stretch / optional.
+
+## Sprint 4 Planning
+
+### Sprint Duration
+Feb 23 – Mar 7
+
+### Sprint Goal
+Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routing) and **Nearest POIs** feature near campus, plus finalize remaining testing/quality work.
+
+### Focus Areas
+- Indoor maps: building + floor selection
+- Room search + highlight
+- Indoor shortest-path MVP (same floor)
+- Accessibility/POIs indoors (stretch)
+- Nearest outdoor POIs (category + range) + directions to POI
+- Improve coverage + stabilize CI
+
+### Planned User Stories / Tasks
+- Indoor: room locator, shortest path, multi-floor (stretch), accessibility (stretch)
+- POIs: nearest category/range + directions to selected POI
+
+### Summary Table - Sprint4
+
+| Story ID | Description | SP | Status |
+|---|---|---:|---|
+| US 4.1 | Indoor Maps & Room Locator (building + floor) | 8 | Planned |
+| US 4.2 | Indoor Shortest Path Directions (same floor MVP) | 8 | Planned |
+| US 4.3 | Accessible Indoor Routing + Indoor POIs | 5 | Planned (stretch) |
+| US 4.4 | Multi-floor Indoor Routing | 8 | Planned (stretch) |
+| US 5.1 | Nearest Outdoor POIs (category + range) | 5 | Planned |
+| US 5.2 | Directions to a Selected Outdoor POI | 5 | Planned |
+| TASK 4.1.1 | Define indoor floor map data format + storage | 3 | Planned |
+| TASK 4.1.2 | Build indoor map viewer (render + pan/zoom) | 3 | Planned |
+| TASK 4.1.3 | Implement building/floor selector UI | 2 | Planned |
+| TASK 4.1.4 | Implement room search + suggestion list | 2 | Planned |
+| TASK 4.1.5 | Highlight selected rooms on indoor map | 2 | Planned |
+| TASK 4.2.1 | Create indoor graph model (nodes/edges) | 3 | Planned |
+| TASK 4.2.2 | Implement shortest path algorithm (Dijkstra/A*) | 3 | Planned |
+| TASK 4.2.3 | Render indoor route overlay | 3 | Planned |
+| TASK 4.3.1 | Add accessibility mode toggle | 2 | Planned |
+| TASK 4.3.2 | Tag stairs/elevator edges for accessibility | 3 | Planned |
+| TASK 4.3.3 | Accessible routing constraints | 3 | Planned |
+| TASK 5.1.1 | Choose POI data source + define categories | 2 | Planned |
+| TASK 5.1.2 | Implement POI search by category + range | 3 | Planned |
+| TASK 5.1.3 | Render POI markers + POI info card | 2 | Planned |
+| TASK 5.2.1 | Add "Get Directions" to POI card | 2 | Planned |
+| TASK 5.2.2 | Generate route to selected POI (reuse routing) | 3 | Planned |
