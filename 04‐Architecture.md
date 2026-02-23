@@ -33,7 +33,10 @@ We selected a Layered Client-Server architecture to strictly separate the mobile
 | **Adapter (Structural)** | Wrap external services (Google Maps/Directions, Places/POIs, Calendar, Open Data, GPS/location). | Keeps core app code independent from APIs, so changes/swaps are isolated; also easier to mock/test. |
 | **Strategy (Behavioral)** | Routing logic choices (Outdoor vs Indoor vs Shuttle; Walk/Transit; Accessible vs Standard indoor). | Avoids if/else logic; add new routing modes by adding a new strategy, not rewriting existing code. |
 | **Observer (Behavioral)** | Auto-updates from events (location/time → current building + next-class; start/destination → refresh directions). | Makes the UI reactive and keeps features loosely coupled so updates happen automatically without tight dependencies. |
-
+| **MVC (Architectural)** | Global application structure and data flow. | Keeps the backend organized so 13 devs can work without conflicts. |
+| **Singleton (Creational)** | Database or API connection management. | One shared database/API connection instead of making new ones every time. |
+| **Composite (Structural)** | Building UI component trees and nested layouts. | Build the UI from small pieces so people can work in parallel. |
+| **Facade (Structural)** | Simplified interfaces for complex subsystems or third-party SDKs. | Hides complex API stuff behind simple function calls. |
 
 
 # External Libraries
