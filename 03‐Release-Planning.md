@@ -139,37 +139,36 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 - Carry-over: US 2.6 Unit Testing, US 2.7 Automated System/E2E Testing
 - Carry-over: AT 1.1.1 → AT 2.5.1 (acceptance tests)
 
-### Summary Table - Sprint3
+## Summary Table - Sprint3
 
 | Story ID | Description | SP | Status |
 |---|---|---:|---|
-| US 3.1 | Google OAuth2 Authentication (Calendar Access) | 8 | Planned |
-| US 3.2 | Select Calendar & Detect Next Class | 5 | Planned |
-| US 3.3 | Extract Classroom & Generate Directions | 8 | Planned |
-| US 2.6 | Unit Testing (carry-over) | 8 | Planned (carry-over from Sprint2) |
-| US 2.7 | Automated System / E2E Testing (carry-over) | 5 | Planned (carry-over from Sprint2) |
-| AT 1.1.1 | Campus map view | 1 | Planned (carry-over) |
-| AT 1.2.1 | Distinguish campus buildings | 1 | Planned (carry-over) |
-| AT 1.3.1 | See current location | 1 | Planned (carry-over) |
-| AT 1.4.1 | View building information | 1 | Planned (carry-over) |
-| AT 2.1.1 | Start & end destination inputs | 1 | Planned (carry-over) |
-| AT 2.2.1 | View route on map | 1 | Planned (carry-over) |
-| AT 2.3.1 | Transportation methods | 1 | Planned (carry-over) |
-| AT 2.4.1 | Navigation between campuses | 1 | Planned (carry-over) |
-| AT 2.5.1 | Concordia shuttle services | 1 | Planned (carry-over) |
-| TASK 3.1.1 | Implement Google OAuth2 Authentication | 3 | Planned |
-| TASK 3.1.2 | Handle Access Token Storage & Refresh Logic | 3 | Planned |
-| TASK 3.1.3 | Implement Calendar Event Retrieval Service | 3 | Planned |
-| TASK 3.1.4 | Add Error Handling for Authentication Failures | 2 | Planned |
-| TASK 3.2.1 | Fetch and List User Calendars | 2 | Planned |
-| TASK 3.2.2 | Implement Calendar Selection UI | 2 | Planned |
-| TASK 3.2.3 | Implement Next Upcoming Event Detection Logic | 3 | Planned |
-| TASK 3.2.4 | Handle Empty or Invalid Calendar Cases | 2 | Planned |
-| TASK 3.3.1 | Parse Classroom Location from Calendar Event | 3 | Planned |
-| TASK 3.3.2 | Map Classroom to Building Coordinates | 3 | Planned |
-| TASK 3.3.3 | Trigger Outdoor Route Generation Automatically | 3 | Planned |
-| TASK 3.3.4 | Integrate Indoor Routing if Classroom Known | 3 | Planned (wontfix if out of scope) |
-| TASK 3.3.5 | Handle Invalid or Missing Location Formats | 2 | Planned |
+| US 3.1 | Google OAuth2 Authentication (Calendar Access) | 8 | Done |
+| US 3.2 | Select Calendar & Detect Next Class | 5 | Done |
+| US 3.3 | Extract Classroom & Generate Directions | 8 | Done |
+| AT 1.1.1 | Campus map view | 1 | Done |
+| AT 1.2.1 | Distinguish campus buildings | 1 | Done |
+| AT 1.3.1 | See current location | 1 | Done |
+| AT 1.4.1 | View building information | 1 | Done |
+| AT 2.1.1 | Start & end destination inputs | 1 | Done |
+| AT 2.2.1 | View route on map | 1 | Done |
+| AT 2.3.1 | Transportation methods | 1 | Done |
+| AT 2.4.1 | Navigation between campuses | 1 | Done |
+| AT 2.5.1 | Concordia shuttle services | 1 | Done |
+| TASK 3.1.1 | Implement Google OAuth2 Authentication | 3 | Done |
+| TASK 3.1.2 | Handle Access Token Storage & Refresh Logic | 3 | Done |
+| TASK 3.1.3 | Implement Calendar Event Retrieval Service | 3 | Done |
+| TASK 3.1.4 | Add Error Handling for Authentication Failures | 2 | Done |
+| TASK 3.2.1 | Fetch and List User Calendars | 2 | Done |
+| TASK 3.2.2 | Implement Calendar Selection UI | 2 | Done |
+| TASK 3.2.3 | Implement Next Upcoming Event Detection Logic | 3 | Done |
+| TASK 3.2.4 | Handle Empty or Invalid Calendar Cases | 2 | Done |
+| TASK 3.3.1 | Parse Classroom Location from Calendar Event | 3 | Done |
+| TASK 3.3.2 | Map Classroom to Building Coordinates | 3 | Done |
+| TASK 3.3.3 | Trigger Outdoor Route Generation Automatically | 3 | Done |
+| TASK 3.3.4 | Integrate Indoor Routing if Classroom Known | 3 | Closed (wontfix) |
+| TASK 3.3.5 | Handle Invalid or Missing Location Formats | 2 | Done |
+
 
 ### Risks / Notes
 - Calendar event location formats vary a lot → need robust parsing + fallback flow.
