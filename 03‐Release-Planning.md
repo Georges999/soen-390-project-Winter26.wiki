@@ -139,6 +139,11 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 - Carry-over: US 2.6 Unit Testing, US 2.7 Automated System/E2E Testing
 - Carry-over: AT 1.1.1 → AT 2.5.1 (acceptance tests)
 
+### Sprint 3 - Burndown Chart
+
+<img width="2000" height="1000" alt="sprint3_burndown_template" src="https://github.com/user-attachments/assets/d0b38fee-8adc-4bf8-9bdb-b68c8b41573c" />
+
+
 ## Summary Table - Sprint3
 
 | Story ID | Description | SP | Status |
