@@ -55,7 +55,7 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 
 
 
-•       technical debt: Our debt is measured around 5h 47min according to the SonarCloud report.
+•       technical debt: Our debt is measured around 3d 1h according to the SonarCloud report.
 
 <img width="295" height="269" alt="image" src="https://github.com/user-attachments/assets/31bf09f4-b082-4068-be29-27ef0a92be36" />
 
