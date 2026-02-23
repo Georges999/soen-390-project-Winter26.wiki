@@ -13,3 +13,6 @@ For **Sprint 1**, there are no reported bugs since it focused on project setup a
 For **Sprint 2**, only one bug was reported directly during the PR review (map route not showing the correct route) , and this bug was addressed directly before merging the code. 
 
 
+***
+
+For **Sprint 3**, there wasn't any reported bugs. We mainly had issues with CI pipelines and SonarCloud that were addressed under a few PRs (eg. under [UI test](https://github.com/Georges999/soen-390-project-Winter26/pull/116), [Adding SonarCloud to PRs](https://github.com/Georges999/soen-390-project-Winter26/pull/185)), and were resolved before closing snd merging. 
