@@ -87,10 +87,11 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![OpenCalendar](https://github.com/user-attachments/assets/5b9bd170-44ae-4f62-a28d-ec432920ed75)
 ![OpenCalendar+Route](https://github.com/user-attachments/assets/12afa7e2-2135-419b-b299-bc6d33787bd9)
 ![DirectionsToClass](https://github.com/user-attachments/assets/f596f4b5-6e1c-4f2b-a607-8b424f4422d6)
-
+![InvalidInput](https://github.com/user-attachments/assets/68bd5c33-3ffa-4e66-9b67-856cc96061ce)
 
 
 **US-01: Explore Campus Map**
+
 | Criteria | Test | Status |
 |----------|------|--------|
 | User can view the campus map | Manual verification on iOS Simulator | ✅ Pass |
