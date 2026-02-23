@@ -1,13 +1,16 @@
 This section documents the high-level system design of the Campus Guide application.
 
-# Overview of the Architecture 
-**Selected Style:** Layered Client-Server Architecture
+# Overview of the Architecture 
+
+**Selected Style:** Client-Centric / API-Driven Architecture
 
 **Justification:**
-We selected a Layered Client-Server architecture to strictly separate the mobile user interface (Presentation Layer) from the data processing logic (Business Logic Layer).
-* **Separation of Concerns:** The Frontend (React Native) focuses solely on presentation and map rendering, while the Backend (Express.js) handles complex tasks like pathfinding algorithms and data aggregation.
-* **Scalability:** Using Supabase (Postgres) allows the database to scale independently of the application server.
-* **Maintainability:** The frontend team can work on Expo UI while the backend team works on API logic simultaneously.
+We selected a Client-Centric architecture where the mobile application handles all core business logic, pathfinding algorithms, and presentation directly on the device. Instead of maintaining a custom middle-tier server or database, the app acts as a hub that communicates directly with reliable external APIs.
+
+* **Internal Separation of Concerns:** While there is no custom backend, the Frontend (React Native/Expo) is strictly organized into distinct layers: Presentation (UI components and screens), Logic (custom React hooks and routing strategies), and Services (external API fetchers).
+* **External Integrations:** The app relies on robust, third-party services rather than a custom server. It directly queries the Google Maps Platform for outdoor routing, the Google Calendar API for schedule extraction, and static JSON data configurations for Concordia-specific features (shuttle schedules and building coordinates).
+* **Local Data Management:** User preferences, location states, and cached data are managed locally on the device (using tools like local state and Async Storage). This ensures faster performance and reduces latency, as the app does not need to constantly sync with a remote database.
+* **Rapid Development:** Removing the overhead of developing, securing, and hosting a custom backend allows the team to focus entirely on the mobile user experience, complex navigation features (like the Strategy pattern for multi-modal routing), and device sensor integration (GPS location).
 
 
 # Domain Model
