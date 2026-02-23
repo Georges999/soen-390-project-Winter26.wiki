@@ -47,7 +47,7 @@ Stop doing: Rushing through tasks
 Moving too fast caused some careless mistakes this sprint, so we need to slow down and double-check our work before finishing.
 
 Do more of: Pair programming.
-Tackling complex bugs together proved really effective this sprint, and we should leverage this approach more often to share knowledge.
+Tackling complex tasks together proved really effective this sprint, and we should leverage this approach more often to share knowledge.
 
 Do less of: Delaying documentation. 
 We've been leaving the documentation updates until the very end of the sprint, which causes bottlenecks. We should try to update documentation as the code is written.
