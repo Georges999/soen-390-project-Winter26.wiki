@@ -37,13 +37,13 @@ We should plan more realistically to avoid rushing at the end.
 
  # Sprint 3 Retrospective
 
-Keep doing: Checking our work early
+Keep doing: Checking our work early.
 Reviewing our progress regularly helped us catch small mistakes before they became bigger problems.
 
-Start doing: Following team guidelines 
+Start doing: Following team guidelines. 
 We need to stick to our agreed-upon standards to keep our work consistent and avoid simple, easily preventable errors.
 
-Stop doing: Rushing through tasks 
+Stop doing: Rushing through tasks. 
 Moving too fast caused some careless mistakes this sprint, so we need to slow down and double-check our work before finishing.
 
 Do more of: Pair programming.
