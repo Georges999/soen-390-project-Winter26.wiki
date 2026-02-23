@@ -123,27 +123,23 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 
 ***
 
-# System/End-2-End Tests
-
-***
-END-to-END tests will be added in sprint 3, as we couldn't get the Maestro emulator to work during this sprint. User stories were tested using Jest for this sprint, with each unit tests covering a part of each acceptance criteria.
 
 # Metrics
 
-**Code Quality Metrics (Sprint 2)**
+**Code Quality Metrics (Sprint 3)**
 
 | Metric | Current Value | Target | Status |
 |--------|--------------|--------|--------|
 | Quality Gate | Passed | Pass | ✅ |
 | Security Rating | A | A | ✅ |
-| Reliability Rating | C | B | ⚠️ |
+| Reliability Rating | A | B | ✅ |
 | Maintainability Rating | A | A | ✅ |
-| Test Coverage | 0% | 60% | ❌ |
-| Code Duplication | 0% | <5% | ✅ |
+| Test Coverage | 76.8% | 60% | ✅ |
+| Code Duplication | 0.5% | <5% | ✅ |
 
-**Lines of Code (Sprint 2)**
-- **Total Lines:** ~2,500
-- **Lines to Cover:** 501
+**Lines of Code (Sprint 3)**
+- **Total Lines:** ~8,000
+- **Lines to Cover:** 1,100
 - **Files Analyzed:** 45
 
 # Tools
@@ -167,34 +163,33 @@ END-to-END tests will be added in sprint 3, as we couldn't get the Maestro emula
 
 # Test Results
 
-**SonarQube Analysis Results (Sprint 2)**
+**SonarQube Analysis Results (Sprint 3)**
 
-**Analysis Date:** February 5, 2026  
+**Analysis Date:** February 22, 2026  
 **Quality Gate Status:**  Passed
 
 | Metric | Value | Rating |
 |--------|-------|--------|
 | Security Issues | 0 | A |
-| Reliability Issues (Bugs) | 16 | C |
-| Maintainability Issues (Code Smells) | 37 | A |
-| Security Hotspots | 3 | E |
-| Test Coverage | 0.0% | - |
-| Code Duplications | 0.0% | ● |
-| Lines of Code Analyzed | 2,500+ | - |
-| Files Analyzed | 45 | - |
+| Reliability Issues (Bugs) | 228 | A |
+| Maintainability Issues (Code Smells) | 270 | A |
+| Security Hotspots | 0 | A |
+| Test Coverage | 76.8 % | - |
+| Code Duplications | 0.5% | A |
+| Lines of Code Analyzed | 8,000+ | - |
+| Files Analyzed | 21 | - |
 
 **Summary**
 
-- **Total Issues Found:** 56 (16 bugs + 37 code smells + 3 security hotspots)
+- **Total Issues Found:** 498 (228 bugs + 270 code smells)
 - **No Security Vulnerabilities** detected
-- **No Code Duplications** found
-- **Test Coverage** needs improvement (currently at 0%)
+- **Test Coverage** improved drastically from sprevious sprint up to 76.8% from 33%.
 
 # Analysis and actions
 
 **Issues Summary**
 
-**1. Reliability Issues (16 Bugs) - Rating: C**
+**1. Reliability Issues - Rating: A**
 These are coding errors that may lead to unexpected behavior at runtime.
 
 **Common Issues Identified:**
@@ -204,12 +199,11 @@ These are coding errors that may lead to unexpected behavior at runtime.
 - Potential race conditions in state updates
 
 **Action Plan:**
-- **Sprint 3:** Address critical bugs affecting core navigation features
 - **Sprint 4:** Fix remaining reliability issues in secondary components
 
 ---
 
-**2. Maintainability Issues (37 Code Smells) - Rating: A**
+**2. Maintainability Issues (Code Smells) - Rating: A**
 These are issues that make the code harder to understand and maintain.
 
 **Common Issues Identified:**
@@ -220,34 +214,16 @@ These are issues that make the code harder to understand and maintain.
 
 **Action Plan:**
 - **Ongoing:** Address code smells during regular code reviews
-- **Sprint 3-4:** Refactor complex functions identified by SonarQube
-- Add documentation to public functions and components
+- **Sprint 4:** Refactor complex functions identified by SonarQube
+- Add documentation to public functions and components.
 
 ---
 
-**3. Security Hotspots (3) - Rating: E**
-These are security-sensitive code areas that require manual review.
-
-**Potential Areas:**
-- API key handling in configuration files
-- Location data permissions and storage
-- External API communication security
+**4. Test Coverage (76.8%)**
 
 **Action Plan:**
-- **Immediate:** Review all 3 security hotspots manually
-- Ensure API keys are properly secured using environment variables
-- Validate all user inputs before processing
-
----
-
-**4. Test Coverage (0.0%)**
-No test coverage data was collected during this analysis.
-
-**Action Plan:**
-- **Sprint 3:** Implement unit tests for critical utility functions (`geo.js`, `locationService.js`)
-- **Sprint 3:** Add component tests for `MapScreen` and `CampusToggle`
-- **Sprint 4:** Achieve minimum 40% test coverage
-- **Sprint 5:** Target 60%+ test coverage for quality gate compliance
+- **Sprint 4:** Kepp our test coverage above 70%.
+- **Sprint 5:** Target 80%+ test coverage for quality gate compliance
 
 ---
 
@@ -255,21 +231,15 @@ No test coverage data was collected during this analysis.
 
 | Priority | Issue Type | Count | Target Sprint |
 |----------|-----------|-------|---------------|
-| High | Security Hotspots | 3 | Sprint 3 |
-| High | Critical Bugs | ~5 | Sprint 3 |
-| Medium | Other Bugs | ~11 | Sprint 3-4 |
-| Medium | Test Coverage | 0% → 40% | Sprint 3-4 |
-| Low | Code Smells | 37 | Ongoing |
+| Medium | Test Coverage | 76.8% → 80%+ | Sprint 4 |
+| Low | Code Smells | 270 | Ongoing |
 
 ---
 
 # Conclusion
 The project has **passed the quality gate**, indicating acceptable code quality for the current sprint. However, the following improvements are prioritized:
-
-1. **Immediate:** Review and address 3 security hotspots
-2. **Short-term:** Fix 16 reliability bugs to improve rating from C to B
-3. **Medium-term:** Implement test coverage (target: 60%)
-4. **Ongoing:** Reduce code smells through refactoring during development
+1) Lower the number of code smells by refactoring.
+2) Lower the number of bugs by testing the logic that we missed.
 
 All issues will be tracked in GitHub Issues and addressed in upcoming sprints according to the priority matrix above.
 
