@@ -82,6 +82,12 @@ Links to [AT3.2](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![Calendar](https://github.com/user-attachments/assets/9579f5be-5d38-4ea2-9140-738755679b39)
 ![Next-Class](https://github.com/user-attachments/assets/7d937a0b-0ac5-4ed3-a89e-b676ce97aba2)
 
+Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/168)
+![OpenCalendar](https://github.com/user-attachments/assets/5b9bd170-44ae-4f62-a28d-ec432920ed75)
+![OpenCalendar+Route](https://github.com/user-attachments/assets/12afa7e2-2135-419b-b299-bc6d33787bd9)
+![DirectionsToClass](https://github.com/user-attachments/assets/f596f4b5-6e1c-4f2b-a607-8b424f4422d6)
+
+
 
 **US-01: Explore Campus Map**
 | Criteria | Test | Status |
