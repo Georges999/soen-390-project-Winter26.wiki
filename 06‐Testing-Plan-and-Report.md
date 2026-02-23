@@ -40,7 +40,6 @@ Time: 1.013 s
 * [US 3.2 – Select Calendar & Detect Next Class](https://github.com/Georges999/soen-390-project-Winter26/issues/37)
 * [US 3.3 – Extract Classroom & Generate Directions](https://github.com/Georges999/soen-390-project-Winter26/issues/38)
 
-# US1.1
 Links to [AT1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)     
 
 
