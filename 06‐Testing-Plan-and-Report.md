@@ -1,27 +1,37 @@
 This section describes the testing strategy and reports for the Campus Guide application, including unit testing, integration testing, acceptance testing, and usability testing.
 
 # Unit Testing
-**Overview**
+---
+
+## Overview
 
 Unit tests verify that individual components and functions work correctly in isolation. We use Jest and React Testing Library for unit testing our React Native components.
 
-**Test Framework**
+### Test Framework
 
-- **Jest v29.7.0** - JavaScript testing framework
-- **React Testing Library v13.3.3** - Testing utilities for React components
+- **Jest v29.7.0** – JavaScript testing framework
+- **React Testing Library v13.3.3** – Testing utilities for React components
 
-**Current Unit Tests**
+### Test Coverage
 
-| Test File | Component Tested | Test Description | Status |
-|-----------|------------------|------------------|--------|
-| `MapScreen.test.js` | MapScreen | Campus toggle switches map to Loyola coordinates | ✅ Pass |
-| `Routing-Integration.test.js` | MapScreen | Walking route polyline renders when coordinates available | ✅ Pass |
+| Metric | Sprint 2 | Sprint 3 |
+|--------|----------|----------|
+| Test Suites | 2 passed | 26 passed |
+| Tests | 2 passed | 319 passed |
+| Line Coverage | 29% (276/930) | 83% (778/930) |
 
-**Test Results (Sprint 2)**
+### Current Unit Tests
 
-Test Suites: 2 passed, 2 total
-Tests: 2 passed, 2 total
-Time: 1.013 s
+
+### Test Results (Sprint 3)
+
+Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
+
+### Changes Made
+
+- **18 new test files** added across components, screens, hooks, services, utils, and navigation
+- **Updated jest.setup.js** with proper virtual mocks for expo-auth-session, expo-web-browser, expo-secure-store, @expo/vector-icons, and added `fitToCoordinates` to the MapView mock
+- **No application code was modified** — all changes are test-only
 
 ***
 
