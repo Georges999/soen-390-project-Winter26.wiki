@@ -114,3 +114,63 @@ Used Jest to create a Testing Pyramid where we used bottom unit tests to test pu
 | AT 2.3.1 | Transportation methods  | 1 | Pushed to Sprint3 | 
 | AT 2.4.1 | Navigation between campuses | 1 | Pushed to Sprint3 |
 | AT 2.5.1 | Concordia shuttle services | 1 | Pushed to Sprint3 |
+
+
+## Sprint 3 Planning
+
+### Sprint Duration
+Feb 9 – Feb 22
+
+### Sprint Goal
+Deliver the **Next Class** feature (Google Calendar integration + next class detection + automatic routing), and finish quality work pushed from Sprint 2 (acceptance testing + remaining test work).
+
+### Focus Areas
+- Google Calendar OAuth + calendar listing/selection
+- Detect next upcoming class (time-based)
+- Parse classroom location and map to building coordinates
+- Auto-generate route to next class
+- Handle invalid/missing location formats
+- Finish carry-over testing work (ATs / unit / E2E)
+
+### Planned User Stories / Tasks
+- US 3.1 – Google OAuth2 Authentication (Calendar Access)
+- US 3.2 – Select Calendar & Detect Next Class
+- US 3.3 – Extract Classroom & Generate Directions
+- Carry-over: US 2.6 Unit Testing, US 2.7 Automated System/E2E Testing
+- Carry-over: AT 1.1.1 → AT 2.5.1 (acceptance tests)
+
+### Summary Table - Sprint3
+
+| Story ID | Description | SP | Status |
+|---|---|---:|---|
+| US 3.1 | Google OAuth2 Authentication (Calendar Access) | 8 | Planned |
+| US 3.2 | Select Calendar & Detect Next Class | 5 | Planned |
+| US 3.3 | Extract Classroom & Generate Directions | 8 | Planned |
+| US 2.6 | Unit Testing (carry-over) | 8 | Planned (carry-over from Sprint2) |
+| US 2.7 | Automated System / E2E Testing (carry-over) | 5 | Planned (carry-over from Sprint2) |
+| AT 1.1.1 | Campus map view | 1 | Planned (carry-over) |
+| AT 1.2.1 | Distinguish campus buildings | 1 | Planned (carry-over) |
+| AT 1.3.1 | See current location | 1 | Planned (carry-over) |
+| AT 1.4.1 | View building information | 1 | Planned (carry-over) |
+| AT 2.1.1 | Start & end destination inputs | 1 | Planned (carry-over) |
+| AT 2.2.1 | View route on map | 1 | Planned (carry-over) |
+| AT 2.3.1 | Transportation methods | 1 | Planned (carry-over) |
+| AT 2.4.1 | Navigation between campuses | 1 | Planned (carry-over) |
+| AT 2.5.1 | Concordia shuttle services | 1 | Planned (carry-over) |
+| TASK 3.1.1 | Implement Google OAuth2 Authentication | 3 | Planned |
+| TASK 3.1.2 | Handle Access Token Storage & Refresh Logic | 3 | Planned |
+| TASK 3.1.3 | Implement Calendar Event Retrieval Service | 3 | Planned |
+| TASK 3.1.4 | Add Error Handling for Authentication Failures | 2 | Planned |
+| TASK 3.2.1 | Fetch and List User Calendars | 2 | Planned |
+| TASK 3.2.2 | Implement Calendar Selection UI | 2 | Planned |
+| TASK 3.2.3 | Implement Next Upcoming Event Detection Logic | 3 | Planned |
+| TASK 3.2.4 | Handle Empty or Invalid Calendar Cases | 2 | Planned |
+| TASK 3.3.1 | Parse Classroom Location from Calendar Event | 3 | Planned |
+| TASK 3.3.2 | Map Classroom to Building Coordinates | 3 | Planned |
+| TASK 3.3.3 | Trigger Outdoor Route Generation Automatically | 3 | Planned |
+| TASK 3.3.4 | Integrate Indoor Routing if Classroom Known | 3 | Planned (wontfix if out of scope) |
+| TASK 3.3.5 | Handle Invalid or Missing Location Formats | 2 | Planned |
+
+### Risks / Notes
+- Calendar event location formats vary a lot → need robust parsing + fallback flow.
+- Indoor routing integration may be too large → treat TASK 3.3.4 as stretch / optional.
