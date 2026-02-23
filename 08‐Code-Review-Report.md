@@ -18,6 +18,15 @@ Going forward in the next sprint, we will focus on making our PRs smaller in siz
 
 ### Sprint 3
 
+[Fix: Map shows route when opening directions from Calendar or Next Class](https://github.com/Georges999/soen-390-project-Winter26/pull/184)
+
+[extracted useEffects and design pattern from MapScreen
+](https://github.com/Georges999/soen-390-project-Winter26/pull/115)
+
+[Ci pipeline changes](https://github.com/Georges999/soen-390-project-Winter26/pull/110)
+
+[UI tests](https://github.com/Georges999/soen-390-project-Winter26/pull/116)
+
 [PR for the Google Calendar Authentication Integration](https://github.com/Georges999/soen-390-project-Winter26/pull/112)
 
 
