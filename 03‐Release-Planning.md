@@ -141,7 +141,7 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 
 ### Sprint 3 - Burndown Chart
 
-<img width="2000" height="1000" alt="sprint3_burndown_template" src="https://github.com/user-attachments/assets/d0b38fee-8adc-4bf8-9bdb-b68c8b41573c" />
+<img width="600" height="1000" alt="sprint3_burndown_template" src="https://github.com/user-attachments/assets/d0b38fee-8adc-4bf8-9bdb-b68c8b41573c" />
 
 
 ## Summary Table - Sprint3
