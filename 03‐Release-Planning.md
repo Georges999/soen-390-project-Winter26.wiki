@@ -31,11 +31,11 @@
 | -------- | ----------- | -- | ------ |
 | [US 0.1](https://github.com/Georges999/soen-390-project-Winter26/issues/189)   | Repository & CI setup | 10 | Done |
 | [US 0.2](https://github.com/Georges999/soen-390-project-Winter26/issues/190)   | Architecture diagrams | 8 | Done |
-| US 1.3   | Backlog & planning setup | 7 | Done |
-| US 1.4   | Initial UI mockups | 5 | Done |
-| US 1.5   | Sprint documentation | 2 | Done |
-| US 1.6   | Define Personas & Accessibility | 5 | Done |
-| US 1.7   | External Libraries & Framework Research | 3 | Done |
+| [US 0.3](https://github.com/Georges999/soen-390-project-Winter26/issues/191)   | Backlog & planning setup | 7 | Done |
+| [US 0.4](https://github.com/Georges999/soen-390-project-Winter26/issues/192)   | Initial UI mockups | 5 | Done |
+| [US 0.5](https://github.com/Georges999/soen-390-project-Winter26/issues/194)   | Sprint documentation | 2 | Done |
+| [US 0.6](https://github.com/Georges999/soen-390-project-Winter26/issues/193)   | Define Personas & Accessibility | 5 | Done |
+| [US 0.6](https://github.com/Georges999/soen-390-project-Winter26/issues/195)   | External Libraries & Framework Research | 3 | Done |
 
 ## Sprint 2 Planning 
 - We discussed achievable user stories from the backlog
