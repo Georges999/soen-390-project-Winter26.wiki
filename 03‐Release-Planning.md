@@ -30,7 +30,7 @@
 | Story ID | Description | SP | Status |
 | -------- | ----------- | -- | ------ |
 | [US 0.1](https://github.com/Georges999/soen-390-project-Winter26/issues/189)   | Repository & CI setup | 10 | Done |
-| US 1.2   | Architecture diagrams | 8 | Done |
+| [US 0.2](https://github.com/Georges999/soen-390-project-Winter26/issues/190)   | Architecture diagrams | 8 | Done |
 | US 1.3   | Backlog & planning setup | 7 | Done |
 | US 1.4   | Initial UI mockups | 5 | Done |
 | US 1.5   | Sprint documentation | 2 | Done |
