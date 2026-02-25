@@ -29,7 +29,7 @@
 ### Summary Table - Sprint1
 | Story ID | Description | SP | Status |
 | -------- | ----------- | -- | ------ |
-| [US 0.1](https://github.com/Georges999/soen-390-project-Winter26/issues/189)   | Repository & CI setup | 10 | Done |
+| [INF 1](https://github.com/Georges999/soen-390-project-Winter26/issues/189)   | Repository & CI setup | 10 | Done |
 | [US 0.2](https://github.com/Georges999/soen-390-project-Winter26/issues/190)   | Architecture diagrams | 8 | Done |
 | [US 0.3](https://github.com/Georges999/soen-390-project-Winter26/issues/191)   | Backlog & planning setup | 7 | Done |
 | [US 0.4](https://github.com/Georges999/soen-390-project-Winter26/issues/192)   | Initial UI mockups | 5 | Done |
