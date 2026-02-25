@@ -85,35 +85,35 @@ Used Jest to create a Testing Pyramid where we used bottom unit tests to test pu
 ### Summary Table - Sprint2
 | Story ID | Description | SP | Status |
 | -------- | ----------- | -- | ------ |
-| US 1.1   | View campus maps | 5 | Done |
-| US 1.2   | Distinguish campus buildings | 5 | Done |
-| US 1.3   | See my current location | 8 | Done |
-| US 1.4   | View building information | 5 | Done |
-| US 2.1   | Select start & end destination | 8 | Done |
-| US 2.2   | View route on map | 8 | Done |
-| US 2.3   | Choose transportation method | 5 | Done |
-| US 2.4   | Navigate between campuses | 5 | Done |
-| US 2.5   | Support Concordia shuttle service | 8 | Done |
+| [US 1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/8?issue=Georges999%7Csoen-390-project-Winter26%7C46)   | View campus maps | 5 | Done |
+| [US 1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/8?issue=Georges999%7Csoen-390-project-Winter26%7C47)   | Distinguish campus buildings | 5 | Done |
+| [US 1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/8?issue=Georges999%7Csoen-390-project-Winter26%7C48)   | See my current location | 8 | Done |
+| [US 1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/8?issue=Georges999%7Csoen-390-project-Winter26%7C49)   | View building information | 5 | Done |
+| [US 2.1](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C50)   | Select start & end destination | 8 | Done |
+| [US 2.2](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C51)   | View route on map | 8 | Done |
+| [US 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C52)   | Choose transportation method | 5 | Done |
+| [US 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C53)   | Navigate between campuses | 5 | Done |
+| [US 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C54)   | Support Concordia shuttle service | 8 | Done |
 | US 2.6   | Unit Testing | 8 | 75% Done, 15% Pushed to Sprint3 |
 | US 2.7   | Automated System/ E2E Testing | 5 | 40% Done, 60% Pushed to Sprint3 | 
 | US 2.8   | SonarQube Analysis | 3 | Done |
 | US 2.9   | Code Review & PR | 3 | Done |
-| Task 2.1.1 | Prepare Sprint retrospective documentation | 2 | In Progress |
-| Task 2.1.2 | Class diagrams and design patterns documentation | 3 | Done |
-| Task 2.1.3 | Presentation preparation | 2 | Done | 
-| Task 2.1.4 | Structure Wiki pages | 2 | Done |
-| Task 2.1.5 | Redesign mockups based on feedback | 3 | Done |
-| Task 2.1.6 | Update personas | 2 | Done |
-| Task 2.1.7 | Plan Sprint3 | 2 | In Progress | 
-| AT 1.1.1   | Campus map view  | 1 | Pushed to Sprint3 |
-| AT 1.2.1   | Distinguish campus buildings | 1 | Pushed to Sprint3 |
-| AT 1.3.1   | See current location | 1 | Pushed to Sprint3 | 
-| AT 1.4.1   | View building information | 1 | Pushed to Sprint3 |
-| AT 2.1.1   | Start & end destination inputs | 1 | Pushed to Sprint3 |
-| AT 2.2.1 | View route on map | 1 | Pushed to Sprint3 |
-| AT 2.3.1 | Transportation methods  | 1 | Pushed to Sprint3 | 
-| AT 2.4.1 | Navigation between campuses | 1 | Pushed to Sprint3 |
-| AT 2.5.1 | Concordia shuttle services | 1 | Pushed to Sprint3 |
+| [IF 2.1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/74) | Prepare Sprint retrospective documentation | 2 | In Progress |
+| [IF 2.1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/75) | Class diagrams and design patterns documentation | 3 | Done |
+| [IF 2.1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/76) | Presentation preparation | 2 | Done | 
+| [IF 2.1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/77) | Structure Wiki pages | 2 | Done |
+| [IF 2.1.5](https://github.com/Georges999/soen-390-project-Winter26/issues/78) | Redesign mockups based on feedback | 3 | Done |
+| [IF 2.1.6](https://github.com/Georges999/soen-390-project-Winter26/issues/80) | Update personas | 2 | Done |
+| [IF 2.1.7](https://github.com/Georges999/soen-390-project-Winter26/issues/79) | Plan Sprint3 | 2 | In Progress | 
+| [AT 1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)   | Campus map view  | 1 | Pushed to Sprint3 |
+| [AT 1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/99)   | Distinguish campus buildings | 1 | Pushed to Sprint3 |
+| [AT 1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/100)   | See current location | 1 | Pushed to Sprint3 | 
+| [AT 1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/101)   | View building information | 1 | Pushed to Sprint3 |
+| [AT 2.1](https://github.com/Georges999/soen-390-project-Winter26/issues/102)   | Start & end destination inputs | 1 | Pushed to Sprint3 |
+| [AT 2.2](https://github.com/Georges999/soen-390-project-Winter26/issues/103) | View route on map | 1 | Pushed to Sprint3 |
+| [AT 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/104) | Transportation methods  | 1 | Pushed to Sprint3 | 
+| [AT 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/105) | Navigation between campuses | 1 | Pushed to Sprint3 |
+| [AT 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/106) | Concordia shuttle services | 1 | Pushed to Sprint3 |
 
 
 ## Sprint 3 Planning
