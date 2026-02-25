@@ -195,15 +195,15 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 | US 3.1 | Google OAuth2 Authentication (Calendar Access) | 8 | Done |
 | US 3.2 | Select Calendar & Detect Next Class | 5 | Done |
 | US 3.3 | Extract Classroom & Generate Directions | 8 | Done |
-| AT 1.1.1 | Campus map view | 1 | Done |
-| AT 1.2.1 | Distinguish campus buildings | 1 | Done |
-| AT 1.3.1 | See current location | 1 | Done |
-| AT 1.4.1 | View building information | 1 | Done |
-| AT 2.1.1 | Start & end destination inputs | 1 | Done |
-| AT 2.2.1 | View route on map | 1 | Done |
-| AT 2.3.1 | Transportation methods | 1 | Done |
-| AT 2.4.1 | Navigation between campuses | 1 | Done |
-| AT 2.5.1 | Concordia shuttle services | 1 | Done |
+| [AT 1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)   | Campus map view  | 1 | Done |
+| [AT 1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/99)   | Distinguish campus buildings | 1 | Done |
+| [AT 1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/100)   | See current location | 1 | Done | 
+| [AT 1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/101)   | View building information | 1 | Done |
+| [AT 2.1](https://github.com/Georges999/soen-390-project-Winter26/issues/102)   | Start & end destination inputs | 1 | Done |
+| [AT 2.2](https://github.com/Georges999/soen-390-project-Winter26/issues/103) | View route on map | 1 | Done |
+| [AT 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/104) | Transportation methods  | 1 | Done | 
+| [AT 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/105) | Navigation between campuses | 1 | Done |
+| [AT 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/106) | Concordia shuttle services | 1 | Done|
 | TASK 3.1.1 | Implement Google OAuth2 Authentication | 3 | Done |
 | TASK 3.1.2 | Handle Access Token Storage & Refresh Logic | 3 | Done |
 | TASK 3.1.3 | Implement Calendar Event Retrieval Service | 3 | Done |
