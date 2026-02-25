@@ -234,25 +234,7 @@ Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routi
 
 | Story ID | Description | SP | Status |
 |---|---|---:|---|
-| US 4.1 | Indoor Maps & Room Locator (building + floor) | 8 | Planned |
-| US 4.2 | Indoor Shortest Path Directions (same floor MVP) | 8 | Planned |
-| US 4.3 | Accessible Indoor Routing + Indoor POIs | 5 | Planned (stretch) |
-| US 4.4 | Multi-floor Indoor Routing | 8 | Planned (stretch) |
-| US 5.1 | Nearest Outdoor POIs (category + range) | 5 | Planned |
-| US 5.2 | Directions to a Selected Outdoor POI | 5 | Planned |
-| TASK 4.1.1 | Define indoor floor map data format + storage | 3 | Planned |
-| TASK 4.1.2 | Build indoor map viewer (render + pan/zoom) | 3 | Planned |
-| TASK 4.1.3 | Implement building/floor selector UI | 2 | Planned |
-| TASK 4.1.4 | Implement room search + suggestion list | 2 | Planned |
-| TASK 4.1.5 | Highlight selected rooms on indoor map | 2 | Planned |
-| TASK 4.2.1 | Create indoor graph model (nodes/edges) | 3 | Planned |
-| TASK 4.2.2 | Implement shortest path algorithm (Dijkstra/A*) | 3 | Planned |
-| TASK 4.2.3 | Render indoor route overlay | 3 | Planned |
-| TASK 4.3.1 | Add accessibility mode toggle | 2 | Planned |
-| TASK 4.3.2 | Tag stairs/elevator edges for accessibility | 3 | Planned |
-| TASK 4.3.3 | Accessible routing constraints | 3 | Planned |
-| TASK 5.1.1 | Choose POI data source + define categories | 2 | Planned |
-| TASK 5.1.2 | Implement POI search by category + range | 3 | Planned |
-| TASK 5.1.3 | Render POI markers + POI info card | 2 | Planned |
-| TASK 5.2.1 | Add "Get Directions" to POI card | 2 | Planned |
-| TASK 5.2.2 | Generate route to selected POI (reuse routing) | 3 | Planned |
+| [US 4.1](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3929731186&issue=Georges999%7Csoen-390-project-Winter26%7C95) | Indoor Maps & Room Locator (building + floor) | 8 | Planned |
+| [US 4.2](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3929732263&issue=Georges999%7Csoen-390-project-Winter26%7C96) | Indoor Shortest Path Directions (same floor MVP) | 8 | Planned |
+| [US 4.3](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3929733666&issue=Georges999%7Csoen-390-project-Winter26%7C97) | Accessible Indoor Routing + Indoor POIs | 5 | Planned (stretch) |
+| [US 4.4](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
