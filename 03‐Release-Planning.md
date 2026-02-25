@@ -35,7 +35,7 @@
 | [US 0.4](https://github.com/Georges999/soen-390-project-Winter26/issues/192)   | Initial UI mockups | 5 | Done |
 | [US 0.5](https://github.com/Georges999/soen-390-project-Winter26/issues/194)   | Sprint documentation | 2 | Done |
 | [US 0.6](https://github.com/Georges999/soen-390-project-Winter26/issues/193)   | Define Personas & Accessibility | 5 | Done |
-| [US 0.6](https://github.com/Georges999/soen-390-project-Winter26/issues/195)   | External Libraries & Framework Research | 3 | Done |
+| [US 0.7](https://github.com/Georges999/soen-390-project-Winter26/issues/195)   | External Libraries & Framework Research | 3 | Done |
 
 ## Sprint 2 Planning 
 - We discussed achievable user stories from the backlog
