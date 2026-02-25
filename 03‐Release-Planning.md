@@ -238,11 +238,11 @@ Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routi
 | [US 4.2](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3929732263&issue=Georges999%7Csoen-390-project-Winter26%7C96) | Indoor Shortest Path Directions (same floor MVP) | 8 | Planned |
 | [US 4.3](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3929733666&issue=Georges999%7Csoen-390-project-Winter26%7C97) | Accessible Indoor Routing + Indoor POIs | 5 | Planned (stretch) |
 | [US 4.4](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
-| [US 4.5](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
-| [US 4.6](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
-| [US 4.7](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
-| [US 4.8](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
-| [US 4.9](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C21) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
+| [US 4.5](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858487033&issue=Georges999%7Csoen-390-project-Winter26%7C22) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
+| [US 4.6](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C23) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
+| [US 4.7](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C24) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
+| [US 4.8](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C25) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
+| [US 4.9](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C26) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
 
 
 
