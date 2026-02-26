@@ -169,16 +169,10 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 | [US 3.1](https://github.com/Georges999/soen-390-project-Winter26/issues/36) | Google OAuth2 Authentication (Calendar Access) | 8 | Done |
 | [US 3.2](https://github.com/Georges999/soen-390-project-Winter26/issues/37) | Select Calendar & Detect Next Class | 5 | Done |
 | [US 3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/38) | Extract Classroom & Generate Directions | 8 | Done |
-| [AT 1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)   | Campus map view  | 1 | Done |
-| [AT 1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/99)   | Distinguish campus buildings | 1 | Done |
-| [AT 1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/100)   | See current location | 1 | Done | 
-| [AT 1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/101)   | View building information | 1 | Done |
-| [AT 2.1](https://github.com/Georges999/soen-390-project-Winter26/issues/102)   | Start & end destination inputs | 1 | Done |
-| [AT 2.2](https://github.com/Georges999/soen-390-project-Winter26/issues/103) | View route on map | 1 | Done |
-| [AT 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/104) | Transportation methods  | 1 | Done | 
-| [AT 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/105) | Navigation between campuses | 1 | Done |
-| [AT 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/106) | Concordia shuttle services | 1 | Done|
-| [TECH 3.1](https://github.com/Georges999/soen-390-project-Winter26/issues/199)   | Code Refactoring | 5 | Done |
+
+
+### Sprint 3- Infra summary
+In addition to implementing calendar integration and automated classroom detection features, Sprint 3 included technical improvements such as code refactoring and acceptance test coverage. These tasks improved system stability, maintainability, and verification of previously implemented features. A total of 14 story points were allocated to infrastructure and technical improvements during this sprint.
 
 
 ### Risks / Notes
