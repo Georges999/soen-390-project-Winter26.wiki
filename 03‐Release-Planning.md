@@ -86,26 +86,9 @@ Used Jest to create a Testing Pyramid where we used bottom unit tests to test pu
 | [US 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C52)   | Choose transportation method | 5 | Done |
 | [US 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C53)   | Navigate between campuses | 5 | Done |
 | [US 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C54)   | Support Concordia shuttle service | 8 | Done |
-| [QA 2.1](https://github.com/Georges999/soen-390-project-Winter26/issues/196)   | Unit Testing | 8 | 75% Done, 15% Pushed to Sprint3 |
-| [QA 2.2](https://github.com/Georges999/soen-390-project-Winter26/issues/197)   | Automated System/ E2E Testing | 5 | 40% Done, 60% Pushed to Sprint3 | 
-| [QA 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/198)   | SonarQube Analysis | 3 | Done |
-| [IF 2.1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/74) | Prepare Sprint retrospective documentation | 2 | In Progress |
-| [IF 2.1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/75) | Class diagrams and design patterns documentation | 3 | Done |
-| [IF 2.1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/76) | Presentation preparation | 2 | Done | 
-| [IF 2.1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/77) | Structure Wiki pages | 2 | Done |
-| [IF 2.1.5](https://github.com/Georges999/soen-390-project-Winter26/issues/78) | Redesign mockups based on feedback | 3 | Done |
-| [IF 2.1.6](https://github.com/Georges999/soen-390-project-Winter26/issues/80) | Update personas | 2 | Done |
-| [IF 2.1.7](https://github.com/Georges999/soen-390-project-Winter26/issues/79) | Plan Sprint3 | 2 | In Progress | 
-| [AT 1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)   | Campus map view  | 1 | Pushed to Sprint3 |
-| [AT 1.2](https://github.com/Georges999/soen-390-project-Winter26/issues/99)   | Distinguish campus buildings | 1 | Pushed to Sprint3 |
-| [AT 1.3](https://github.com/Georges999/soen-390-project-Winter26/issues/100)   | See current location | 1 | Pushed to Sprint3 | 
-| [AT 1.4](https://github.com/Georges999/soen-390-project-Winter26/issues/101)   | View building information | 1 | Pushed to Sprint3 |
-| [AT 2.1](https://github.com/Georges999/soen-390-project-Winter26/issues/102)   | Start & end destination inputs | 1 | Pushed to Sprint3 |
-| [AT 2.2](https://github.com/Georges999/soen-390-project-Winter26/issues/103) | View route on map | 1 | Pushed to Sprint3 |
-| [AT 2.3](https://github.com/Georges999/soen-390-project-Winter26/issues/104) | Transportation methods  | 1 | Pushed to Sprint3 | 
-| [AT 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/105) | Navigation between campuses | 1 | Pushed to Sprint3 |
-| [AT 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/106) | Concordia shuttle services | 1 | Pushed to Sprint3 |
 
+### Sprint 2- Infra summary
+In addition to implementing core navigation and campus exploration features, Sprint 2 included infrastructure and quality assurance work such as unit testing, automated system/E2E testing setup, SonarQube analysis, documentation updates, and wiki restructuring. These tasks supported code quality, maintainability, and delivery preparation. A total of 32 story points were allocated to infrastructure and QA activities during this sprint.
 
 ## Sprint 3 Planning
 
