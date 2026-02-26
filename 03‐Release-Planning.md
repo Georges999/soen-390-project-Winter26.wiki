@@ -26,16 +26,8 @@
 ### Sprint1 - Burndown Chart 
 <img width="600" height="371" alt="Sprint1 - Burndown Chart" src="https://github.com/user-attachments/assets/3f69c5a1-c146-4fca-be8b-75d5b5dbef3a" />
 
-### Summary Table - Sprint1
-| Story ID | Description | SP | Status |
-| -------- | ----------- | -- | ------ |
-| [IF 1](https://github.com/Georges999/soen-390-project-Winter26/issues/189)   | Repository & CI setup | 10 | Done |
-| [IF 2](https://github.com/Georges999/soen-390-project-Winter26/issues/190)   | Architecture diagrams | 8 | Done |
-| [IF 3](https://github.com/Georges999/soen-390-project-Winter26/issues/191)   | Backlog & planning setup | 7 | Done |
-| [IF 4](https://github.com/Georges999/soen-390-project-Winter26/issues/192)   | Initial UI mockups | 5 | Done |
-| [IF 5](https://github.com/Georges999/soen-390-project-Winter26/issues/194)   | Sprint documentation | 2 | Done |
-| [IF 6](https://github.com/Georges999/soen-390-project-Winter26/issues/193)   | Define Personas & Accessibility | 5 | Done |
-| [IF 7](https://github.com/Georges999/soen-390-project-Winter26/issues/195)   | External Libraries & Framework Research | 3 | Done |
+### Summary Sprint1
+Sprint 1 focused on foundational and infrastructure work required to prepare the project for development. This included repository and CI setup, architectural design, backlog planning, initial UI mockups, persona definition, accessibility considerations, and framework research. These tasks established the technical and organizational foundation for future feature implementation and accounted for 40 story points in total.
 
 ## Sprint 2 Planning 
 - We discussed achievable user stories from the backlog
