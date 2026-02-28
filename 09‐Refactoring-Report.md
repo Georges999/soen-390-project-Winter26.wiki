@@ -28,6 +28,10 @@ For **Sprint 2**, no refactoring activity was recorded.
 
 ### **_Phase 1 — Extract Pure Utilities_**
 
+- Commit: [Utility extraction](https://github.com/Georges999/soen-390-project-Winter26/pull/111/changes/f486d5029cf8ecea34ddb527e69a303d36e3e97a) 
+
+- Related Pull Request: [Refactor 1-2: Extract utilities & components from MapScreen #111](https://github.com/Georges999/soen-390-project-Winter26/pull/111)
+
 **Description**: Non-React, computation-only logic was extracted into standalone utility modules.
 
 **Extracted Modules** : _geoUtils.js, getPolygonCenter, distanceMeters, buildDotCoords, textUtils.js, normalizeText, stripHtml, shuttleUtils.js, Shuttle schedule normalization, Departure time calculation_
@@ -44,6 +48,10 @@ For **Sprint 2**, no refactoring activity was recorded.
 
 
 ### _**Phase 2 — Split UI into Components**_
+
+- Commit: [UI components extraction](https://github.com/Georges999/soen-390-project-Winter26/pull/111/changes/05d36bb2a9794a5f96625b4f63308d023ac9c6a9) 
+
+- Related Pull Request: [Refactor 1-2: Extract utilities & components from MapScreen #111](https://github.com/Georges999/soen-390-project-Winter26/pull/111)
 
 **Description**: Presentational UI was separated from state management and orchestration logic.
 
@@ -63,6 +71,10 @@ For **Sprint 2**, no refactoring activity was recorded.
 
 ### _**Phase 3 — Extract SideEffects into Hooks**_
 
+- Commit: [Side-effects into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/115/changes/de5df073502780198b3cc81426c50b3d6f666d09) 
+
+- Related Pull Request: [Refactor 3-4: extracted useEffects and design pattern from MapScreen #115](https://github.com/Georges999/soen-390-project-Winter26/pull/115)
+
 **Description**: Side-effect-heavy logic previously embedded in MapScreen was moved into custom hooks.
 
 **Extracted Hooks** : _useUserLocation, useCurrentBuilding, useNavigationSteps, useSimulation_
@@ -79,6 +91,10 @@ For **Sprint 2**, no refactoring activity was recorded.
 
 
 ### _**Phase 4 — Routing Strategy Pattern**_
+
+- Commit: [Route strategy patterns](https://github.com/Georges999/soen-390-project-Winter26/pull/115/changes/8743b096537107d26afecb78ce6bb2f001383fc1) 
+
+- Related Pull Request: [Refactor 3-4: extracted useEffects and design pattern from MapScreen #115](https://github.com/Georges999/soen-390-project-Winter26/pull/115)
 
 **Description**: Routing logic was refactored to explicitly apply the Strategy Pattern, replacing large conditional blocks.
 
