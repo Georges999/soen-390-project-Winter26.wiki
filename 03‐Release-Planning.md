@@ -26,7 +26,7 @@
 ### Sprint1 - Burndown Chart 
 <img width="600" height="371" alt="Sprint1 - Burndown Chart" src="https://github.com/user-attachments/assets/3f69c5a1-c146-4fca-be8b-75d5b5dbef3a" />
 
-### Summary Sprint1
+**Summary**
 Sprint 1 focused on foundational and infrastructure work required to prepare the project for development. This included repository and CI setup, architectural design, backlog planning, initial UI mockups, persona definition, accessibility considerations, and framework research. These tasks established the technical and organizational foundation for future feature implementation and accounted for 40 story points in total.
 
 ## Sprint 2 Planning 
@@ -74,7 +74,7 @@ Used Jest to create a Testing Pyramid where we used bottom unit tests to test pu
 
 <img width="600" height="371" alt="Sprint2 - Burndown Chart" src="https://github.com/user-attachments/assets/212bc84f-0a6a-4f8c-bc1d-4f0eb3e8624e" />
 
-### Summary Table - Sprint2
+**Summary Table - Sprint2**
 | Story ID | Description | SP | Status |
 | -------- | ----------- | -- | ------ |
 | [US 1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/8?issue=Georges999%7Csoen-390-project-Winter26%7C46)   | View campus maps | 5 | Done |
@@ -87,18 +87,18 @@ Used Jest to create a Testing Pyramid where we used bottom unit tests to test pu
 | [US 2.4](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C53)   | Navigate between campuses | 5 | Done |
 | [US 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C54)   | Support Concordia shuttle service | 8 | Done |
 
-### Sprint 2- Infra summary
+**Sprint 2- Infra summary**
 In addition to implementing core navigation and campus exploration features, Sprint 2 included infrastructure and quality assurance work such as unit testing, automated system/E2E testing setup, SonarQube analysis, documentation updates, and wiki restructuring. These tasks supported code quality, maintainability, and delivery preparation. A total of 32 story points were allocated to infrastructure and QA activities during this sprint.
 
 ## Sprint 3 Planning
 
-### Sprint Duration
+**Sprint Duration**
 Feb 9 – Feb 22
 
-### Sprint Goal
+**Sprint Goal**
 Deliver the **Next Class** feature (Google Calendar integration + next class detection + automatic routing), and finish quality work pushed from Sprint 2 (acceptance testing + remaining test work).
 
-### Focus Areas
+**Focus Areas**
 - Google Calendar OAuth + calendar listing/selection
 - Detect next upcoming class (time-based)
 - Parse classroom location and map to building coordinates
@@ -106,7 +106,7 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 - Handle invalid/missing location formats
 - Finish carry-over testing work (ATs / unit / E2E)
 
-### Planned User Stories / Tasks
+**Planned User Stories / Tasks**
 - US 3.1 – Google OAuth2 Authentication (Calendar Access)
 - US 3.2 – Select Calendar & Detect Next Class
 - US 3.3 – Extract Classroom & Generate Directions
@@ -118,7 +118,7 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 - **Sprint duration:** Feb 9 – Feb 22  
 - **Goal:** Implement the **Next Class** feature (Google Calendar integration + next class detection + automatic routing) and complete carry-over quality work (Acceptance Testing + remaining testing tasks).
 
-### Features Implemented
+**Features Implemented**
 - **Google Calendar integration (OAuth2)**
   - Implemented Google OAuth2 authentication
   - Token storage/refresh handling + authentication failure handling
@@ -134,25 +134,25 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 - **Acceptance Testing (carry-over from Sprint 2)**
   - Completed acceptance tests for: campus map view, distinguish campus buildings, see current location, view building information, start/end destination inputs, view route on map, transportation methods, navigation between campuses, Concordia shuttle services
 
-### Pull Requests and Code Reviews
+**Pull Requests and Code Reviews**
 - Team members were assigned for code reviews and provided actionable feedback.
 - CI checks and SonarCloud quality gate were used to validate merges.
 - Some changes were grouped into larger PRs; next sprint we will continue improving by splitting PRs by feature when possible.
 
-### Architecture
+**Architecture**
 - Refactoring improved separation of concerns (reduced complexity in large screens by extracting logic where applicable).
 - Transport mode routing logic follows a clearer structure (strategy/factory approach), making it easier to extend.
 
-### UI Mockups
+**UI Mockups**
 - Sprint 3 implementation aligned with Sprint 3 mockups (next class detection, Google Calendar integration, and automatic routing flow).
 - Any UI improvements discovered during implementation were noted for Sprint 4 refinement.
 
-### Automated Testing
+**Automated Testing**
 - Continued automated testing using **Jest** and **React Native Testing Library**.
 - Added/extended tests around next class detection and classroom location parsing.
 - Remaining work: expand E2E coverage for complex UI flows where unit/integration tests are limited.
 
-### SonarQube Analysis
+**SonarQube Analysis**
 - SonarCloud **Quality Gate passed** during Sprint 3.
 - No blocking security hotspots were reported in the PR checks.
 - Any reported issues were reviewed and addressed where reasonable within sprint scope.
@@ -162,7 +162,7 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 <img width="600" height="371" alt="sprint3_burndown_template" src="https://github.com/user-attachments/assets/d0b38fee-8adc-4bf8-9bdb-b68c8b41573c" />
 
 
-## Summary Table - Sprint3
+**Summary Table - Sprint3**
 
 | Story ID | Description | SP | Status |
 |---|---|---:|---|
@@ -171,23 +171,23 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 | [US 3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/38) | Extract Classroom & Generate Directions | 8 | Done |
 
 
-### Sprint 3- Infra summary
+**Sprint 3- Infra summary**
 In addition to implementing calendar integration and automated classroom detection features, Sprint 3 included technical improvements such as code refactoring and acceptance test coverage. These tasks improved system stability, maintainability, and verification of previously implemented features. A total of 14 story points were allocated to infrastructure and technical improvements during this sprint.
 
 
-### Risks / Notes
+**Risks / Notes**
 - Calendar event location formats vary a lot → need robust parsing + fallback flow.
 - Indoor routing integration may be too large → treat TASK 3.3.4 as stretch / optional.
 
 ## Sprint 4 Planning
 
-### Sprint Duration
+**Sprint Duration**
 Feb 23 – Mar 7
 
-### Sprint Goal
+**Sprint Goal**
 Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routing) and **Nearest POIs** feature near campus, plus finalize remaining testing/quality work.
 
-### Focus Areas
+**Focus Areas**
 - Indoor maps: building + floor selection
 - Room search + highlight
 - Indoor shortest-path MVP (same floor)
@@ -195,11 +195,11 @@ Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routi
 - Nearest outdoor POIs (category + range) + directions to POI
 - Improve coverage + stabilize CI
 
-### Planned User Stories / Tasks
+**Planned User Stories / Tasks**
 - Indoor: room locator, shortest path, multi-floor (stretch), accessibility (stretch)
 - POIs: nearest category/range + directions to selected POI
 
-### Summary Table - Sprint4
+**Summary Table - Sprint4**
 
 | Story ID | Description | SP | Status |
 |---|---|---:|---|
