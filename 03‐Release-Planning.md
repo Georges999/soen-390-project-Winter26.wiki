@@ -27,6 +27,7 @@
 <img width="600" height="371" alt="Sprint1 - Burndown Chart" src="https://github.com/user-attachments/assets/3f69c5a1-c146-4fca-be8b-75d5b5dbef3a" />
 
 **Summary**
+
 Sprint 1 focused on foundational and infrastructure work required to prepare the project for development. This included repository and CI setup, architectural design, backlog planning, initial UI mockups, persona definition, accessibility considerations, and framework research. These tasks established the technical and organizational foundation for future feature implementation and accounted for 40 story points in total.
 
 ## Sprint 2 Planning 
@@ -64,6 +65,7 @@ Project velocity after 1 sprint: 0
 - Created mockups for sprint 3 such as : next class detection, google calendar integration, profile page, automatic route to next class
 
 **Automated testing** 
+
 Used Jest to create a Testing Pyramid where we used bottom unit tests to test pure functions, data validation, and isolated components, then Middle integration tests for hooks and testing component interactions, used react native testing library for that, which made us achieve around 43% test coverage, with 100% success rate, the coverage is low since the UI component, MapScreen.js, is large and complex, and will need E2E testing, which will bring us to a coverage rate close to 100%.
 
 **SonarQube Analysis**
@@ -88,6 +90,7 @@ Used Jest to create a Testing Pyramid where we used bottom unit tests to test pu
 | [US 2.5](https://github.com/Georges999/soen-390-project-Winter26/issues/6?issue=Georges999%7Csoen-390-project-Winter26%7C54)   | Support Concordia shuttle service | 8 | Done |
 
 **Sprint 2- Infra summary**
+
 In addition to implementing core navigation and campus exploration features, Sprint 2 included infrastructure and quality assurance work such as unit testing, automated system/E2E testing setup, SonarQube analysis, documentation updates, and wiki restructuring. These tasks supported code quality, maintainability, and delivery preparation. A total of 32 story points were allocated to infrastructure and QA activities during this sprint.
 
 ## Sprint 3 Planning
@@ -96,6 +99,7 @@ In addition to implementing core navigation and campus exploration features, Spr
 Feb 9 – Feb 22
 
 **Sprint Goal**
+
 Deliver the **Next Class** feature (Google Calendar integration + next class detection + automatic routing), and finish quality work pushed from Sprint 2 (acceptance testing + remaining test work).
 
 **Focus Areas**
@@ -172,6 +176,7 @@ Deliver the **Next Class** feature (Google Calendar integration + next class det
 
 
 **Sprint 3- Infra summary**
+
 In addition to implementing calendar integration and automated classroom detection features, Sprint 3 included technical improvements such as code refactoring and acceptance test coverage. These tasks improved system stability, maintainability, and verification of previously implemented features. A total of 14 story points were allocated to infrastructure and technical improvements during this sprint.
 
 
@@ -185,6 +190,7 @@ In addition to implementing calendar integration and automated classroom detecti
 Feb 23 – Mar 7
 
 **Sprint Goal**
+
 Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routing) and **Nearest POIs** feature near campus, plus finalize remaining testing/quality work.
 
 **Focus Areas**
