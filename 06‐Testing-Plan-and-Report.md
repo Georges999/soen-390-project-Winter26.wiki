@@ -132,7 +132,33 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 - **Pass Rate:** 100%
 
 ***
+# Usability Testing    
+## Metrics
+The objective of this usability testing is to evaluate:
+- **Learnability**: Can new users complete tasks easily?
+- **Efficiency**: How long does it take a user to complete a task?
+- **Error frequency**: Which tasks do users struggle with?
+- **Help requests**: How many times a user asks for help while doing a task?
+- **User satisfaction**: How satisfied are the users with the overall experience?
 
+The testing focuses on core features of the Campus Guide application:
+1. Explore the campus map
+2. Outdoor directions
+3. Directions to the next class
+4. Directions to the next class 
+5. Indoor directions 
+6. Outdoor Points of interest 
+
+## Tools
+| Tool | Primary Research Type | Data Collected | Mobile Support (iOS/Android) | In-Person Testing Suitability | Subscription | Setup & Technical Effort | Strengths for Campus Guide | Limitations | 
+|------|----------------------|----------------|-----------------------------------------|------------------------------|-------------------|-------------------------|----------------------------|----------------|
+| **Maze** | Unmoderated task-based usability testing | Task success rate, time-on-task, misclicks, navigation paths, drop-off points | iOS & Android | ⭐⭐ Moderate (users follow shared tasks while observed) | Free Tier (1 active study at a time, limited responses) | Low | Provides quantitative task metrics for search and navigation flows | No audio/video capture, limited qualitative feedback | 
+| **Lookback** | Moderated qualitative usability testing (think-aloud) | Screen recording, audio, optional face video, observer notes, timestamps | iOS & Android | ⭐⭐⭐⭐ Excellent (think-aloud) | Free Trial (60 days) | Very Low | Best for observing user reasoning and interaction struggles | No automated tak metrics, manual analysis required | 
+| **Hotjar** | Behavioral analytics & session replay (web-focused) | Heatmaps (tap/click), scroll maps, session replay, interaction density | iOS/Android only via web/PWA; Not native | ⭐⭐ Limited (Visual replay only, no audio) | Free Plan (limited sessions/month) | Medium (script integration required | Shows interaction density for interface elements (web version) | Not suitable for native apps, limited usability insight | 
+| **Firebase Analytics** | Event-based quantitative app analytics | Custom events, screen views, funnels, retention, engagement, metrics | iOS & Android | ⭐ Low (no live session capture | Always Free | Medium (requires event instrumentation | Tracks real-world feature usage and drop-ff funnels | No session replay or qualitative capture | 
+| **Google Forms** | Structured survey & feedback collection | Task success (self-reported) satisfaction scores, open comments | iOS & Android | ⭐⭐⭐⭐ Excellent (easy to collect data post-task) | Always Free | Very Low (create and share form) | Easy structured quantitative + qualitative participant feedback | Self-reported responses only, not direct behavior capture | 
+
+***
 
 # Metrics
 
