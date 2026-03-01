@@ -96,7 +96,7 @@ Story points were assigned to individual tasks (including infrastructure and qua
 
 All planned Sprint 3 tasks, including the carried-over work from Sprint 2, were completed and documented.
 
-**Completed Story Points (Velocity) = 136 SP**
+**Completed Story Points (Velocity) = 136 SP** (+ 6 story points for refactoring after TA feedback)
 
 ---
 
@@ -106,4 +106,4 @@ All planned Sprint 3 tasks, including the carried-over work from Sprint 2, were 
 |--------|------------|--------------------------|
 | Sprint 1 | 40 | 40 |
 | Sprint 2 | 101 | 83 |
-| Sprint 3 | 136 | 136 |
+| Sprint 3 | 136 | 142 |
