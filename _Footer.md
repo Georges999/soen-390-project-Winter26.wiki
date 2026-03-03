@@ -1,0 +1,1 @@
+For **Sprint 3**, one bug was reported: searching for an invalid building produced no error message: Link: https://github.com/Georges999/soen-390-project-Winter26/issues/216
