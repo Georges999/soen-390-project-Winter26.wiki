@@ -163,6 +163,7 @@ After carefully comparing different tools we decided to use a combination of too
 Lookback is mainly to observe how users interact with the application in real time while performing key tasks such as exploring the campus map, navigating to the next class, and finding indoor or outdoor directions. And the free trial of Lookback is a perfect fit for our project. To complement these observations, the participants will complete a short questionnaire using Google Forms after finishing the tasks. This survey collects structured feedback about usability, task difficulty, and overall satisfaction with the application.
 
 This combination provides both behavioral data and subjective user feedback, and allow us to evaluate learnability, efficiency, error frequency, help requests, and user satisfaction.
+This is the Link to our Google Questionnaire: [GoogleForm-CampusGuide](https://docs.google.com/forms/d/e/1FAIpQLSc7BxlYChrg-j8rX7lD_X7hEMEpF3HwVlYQhs0FK5R3L5zlRA/viewform?usp=publish-editor)
 
 ***
 
