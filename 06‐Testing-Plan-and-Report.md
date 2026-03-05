@@ -157,6 +157,12 @@ The testing focuses on core features of the Campus Guide application:
 | **Hotjar** | Behavioral analytics & session replay (web-focused) | Heatmaps (tap/click), scroll maps, session replay, interaction density | iOS/Android only via web/PWA; Not native | ⭐⭐ Limited (Visual replay only, no audio) | Free Plan (limited sessions/month) | Medium (script integration required | Shows interaction density for interface elements (web version) | Not suitable for native apps, limited usability insight | 
 | **Firebase Analytics** | Event-based quantitative app analytics | Custom events, screen views, funnels, retention, engagement, metrics | iOS & Android | ⭐ Low (no live session capture | Always Free | Medium (requires event instrumentation | Tracks real-world feature usage and drop-ff funnels | No session replay or qualitative capture | 
 | **Google Forms** | Structured survey & feedback collection | Task success (self-reported) satisfaction scores, open comments | iOS & Android | ⭐⭐⭐⭐ Excellent (easy to collect data post-task) | Always Free | Very Low (create and share form) | Easy structured quantitative + qualitative participant feedback | Self-reported responses only, not direct behavior capture | 
+--- 
+After carefully comparing different tools we decided to use a combination of tools for better coverage of the app and the usability. We chose **Lookback** and **Google Forms**.
+
+Lookback is mainly to observe how users interact with the application in real time while performing key tasks such as exploring the campus map, navigating to the next class, and finding indoor or outdoor directions. And the free trial of Lookback is a perfect fit for our project. To complement these observations, the participants will complete a short questionnaire using Google Forms after finishing the tasks. This survey collects structured feedback about usability, task difficulty, and overall satisfaction with the application.
+
+This combination provides both behavioral data and subjective user feedback, and allow us to evaluate learnability, efficiency, error frequency, help requests, and user satisfaction.
 
 ***
 
