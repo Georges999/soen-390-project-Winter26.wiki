@@ -178,8 +178,32 @@ The participants are not necessarily from Concordia University, however their ch
 Testing sessions were conducted remotely using **Lookback participate** application to observe and record the interaction of the user with the Campus Guide App. Participants accessed the application through the **Expo Go** application on their mobile devices.     
 Screen recordings and think aloud comments were used to analyze user behavior during task completion.
 
+## Test Results
+A set of predefined tasks was given to users to perform while using the Campus Guide app. Each session was recorded using **Lookback**, allowing observation of user interactions and think-aloud comments. After completing the tasks, participants filled out a Google Forms questionnaire to provide feedback on usability and satisfaction.
 
+### Task Completion Results
 
+| Task | Description | Success Rate | Average Completion Time | Observed Issues |
+|-----|-------------|-------------|------------------------|----------------|
+| Task 1 | Explore the campus map | 5/5 | 20 seconds | No major issues |
+| Task 2 | Navigate to another building (outdoor) | 4/5 | 35 seconds | One user struggled with remembering the building name and got confused|
+| Task 3 | Find directions to the next class | 3/5 | 60 seconds | Some users struggled with connecting to their google calendar and seeing their courses |
+| Task 4 | Locate a room using indoor directions | 3/5 | 50 seconds | Some users found it difficult to find the indoor search interface |
+| Task 5 | Find nearby outdoor points of interest (Planned for sprint5)| - | - | - |
+
+### User Satisfaction Results
+
+Participants rated their experience using a google form after finishing their tasks. The results are summarized below.
+
+| Question | Average Rating (1–5) |
+|---------|---------------------|
+| Ease of learning the app | 4.4 |
+| Ease of navigation | 4.8 |
+| Clarity of the interface | 4.8 |
+| Complete tasks without confusion | 4.0 |
+| Overall satisfaction | 4.2 |
+
+Overall, the results indicate that users were able to complete most tasks successfully, but improvements can be made to increase the visibility of certain features such as the **Next Class navigation option**.
 ***
 
 # Metrics
