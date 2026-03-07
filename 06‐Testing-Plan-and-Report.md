@@ -183,6 +183,16 @@ Participants were asked to complete the following tasks:
 | Task 3 | Find directions to the next class |
 | Task 4 | Locate a room using indoor directions |
 | Task 5 | Find nearby outdoor points of interest |
+## User Group Characteristics
+The usability test for sprint 3 and 4 involved **5 participants**. We chose university students who are familiar with mobile apps and frequently use them. The participant had no prior experience with the Campus Guide App, which ensured the test measured first-time usability and learnability.
+The characteristics of the participants are:
+- **Age:** 18-25 years old
+- **Gender:** Mixed
+- **Technical Expertise:** Moderate familiarity with smartphones and mobile applications
+- **Experience with the Campus Guide app:** No prior experience with app.
+The participants are not necessarily from Concordia University, however their characteristics closely match the intended end-user of the application (Students who rely on mobile apps to navigate through campus).       
+Testing sessions were conducted remotely using **Lookback participate** application to observe and record the interaction of the user with the Campus Guide App. Participants accessed the application through the **Expo Go** application on their mobile devices.     
+Screen recordings and think aloud comments were used to analyze user behavior during task completion.
 
 
 
