@@ -204,6 +204,9 @@ Participants rated their experience using a google form after finishing their ta
 | Overall satisfaction | 4.2 |
 
 Overall, the results indicate that users were able to complete most tasks successfully, but improvements can be made to increase the visibility of certain features such as the **Next Class navigation option**.
+
+## Analysis and actions
+To be Implemented in Sprint 5,6
 ***
 
 # Metrics
