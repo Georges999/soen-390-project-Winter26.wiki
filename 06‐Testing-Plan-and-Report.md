@@ -166,23 +166,6 @@ This combination provides both behavioral data and subjective user feedback, and
 
 This is the Link to our Google Questionnaire: [GoogleForm-CampusGuide](https://docs.google.com/forms/d/e/1FAIpQLSc7BxlYChrg-j8rX7lD_X7hEMEpF3HwVlYQhs0FK5R3L5zlRA/viewform?usp=publish-editor)    
 
-## Participants   
-The usability test for Sprint3 and 4 involved **5 participants**. We chose university students who are familiar with mobile apps and frequently use them. The participant had no prior experience with the Campus Guide App, which ensured the test measured first-time usability and learnability.
-
-## Testing Environment
-Testing sessions were conducted remotely using **Lookback participate** application to observe and record the interaction of the user with the Campus Guide App. Participants accessed the application through the **Expo Go** application on their mobile devices.     
-Screen recordings and think aloud comments were used to analyze user behavior during task completion.
-
-## Task Scenarios
-Participants were asked to complete the following tasks:
-
-| Task | Description |
-|-----|-------------|
-| Task 1 | Explore the campus map |
-| Task 2 | Navigate to another building using outdoor directions |
-| Task 3 | Find directions to the next class |
-| Task 4 | Locate a room using indoor directions |
-| Task 5 | Find nearby outdoor points of interest |
 ## User Group Characteristics
 The usability test for sprint 3 and 4 involved **5 participants**. We chose university students who are familiar with mobile apps and frequently use them. The participant had no prior experience with the Campus Guide App, which ensured the test measured first-time usability and learnability.
 The characteristics of the participants are:
@@ -190,7 +173,11 @@ The characteristics of the participants are:
 - **Gender:** Mixed
 - **Technical Expertise:** Moderate familiarity with smartphones and mobile applications
 - **Experience with the Campus Guide app:** No prior experience with app.
-The participants are not necessarily from Concordia University, however their characteristics closely match the intended end-user of the application (Students who rely on mobile apps to navigate through campus).       
+The participants are not necessarily from Concordia University, however their characteristics closely match the intended end-user of the application (Students who rely on mobile apps to navigate through campus).            
+
+
+
+     
 Testing sessions were conducted remotely using **Lookback participate** application to observe and record the interaction of the user with the Campus Guide App. Participants accessed the application through the **Expo Go** application on their mobile devices.     
 Screen recordings and think aloud comments were used to analyze user behavior during task completion.
 
