@@ -161,6 +161,7 @@ Lookback is mainly to observe how users interact with the application in real ti
 
 This combination provides both behavioral data and subjective user feedback, and allow us to evaluate learnability, efficiency, error frequency, help requests, and user satisfaction.            
 
+For using Lookback this link is required for participants to start the session [Lookback-participate-Link](https://participate.lookback.io/Vpj6MC)          
 This is the Link to our Google Questionnaire: [GoogleForm-CampusGuide](https://docs.google.com/forms/d/e/1FAIpQLSc7BxlYChrg-j8rX7lD_X7hEMEpF3HwVlYQhs0FK5R3L5zlRA/viewform?usp=publish-editor)    
 
 ## User Group Characteristics
