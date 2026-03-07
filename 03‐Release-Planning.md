@@ -219,6 +219,48 @@ Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routi
 | [US 4.8](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C25) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
 | [US 4.9](https://github.com/users/Georges999/projects/2/views/3?pane=issue&itemId=3858485342&issue=Georges999%7Csoen-390-project-Winter26%7C26) | Multi-floor Indoor Routing | 8 | Planned (stretch) |
 
+# Sprint 4 Summary
+- **Sprint Duration:** Feb 23 – Mar 7
+- **Goal:** Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routing) and finalize core shortest-path algorithms for indoor use.
 
+**Features Implemented**
+- **Indoor Map & Room Locator**
+  - Interactive building and floor selection for SGW and Loyola campuses.
+  - Search functionality for room numbers and labels across multiple buildings.
+  - Real-time room highlighting on floor plan images.
+  - Points of Interest (POI) legend for washrooms, elevators, and stairs.
+- **Indoor Pathfinding (MVP)**
+  - Implemented **Dijkstra** and **A*** algorithms for indoor shortest-path calculations.
+  - Developed a multi-floor graph builder to handle building layout data.
+  - Support for same-floor routing with coordinate-based path generation.
+
+**Architecture**
+- Logic for indoor navigation was separated into dedicated pathfinding and graph-building modules to ensure maintainability.
+- Used a strategy-ready approach in `findShortestPath` to allow switching between Dijkstra and A* algorithms.
+
+**Automated Testing**
+- Unit tests were developed for the core pathfinding logic, including heap-based priority queue operations.
+- Integration tests cover room selection and floor switching logic within the `IndoorMapScreen`.
+
+**SonarQube Analysis**
+- SonarCloud analysis was integrated into the CI pipeline to track technical debt and security hotspots for newly added indoor navigation logic.
+
+### Sprint 4 - Burndown Chart
+Based on the project's tracking data, the sprint started with 150 story points. Activity accelerated significantly in the final days, with remaining points dropping to 116 by March 6.
+
+<img width="600" height="371" alt="Sprint 4 Burndown Chart" src="https://github.com/georges999/soen-390-project-winter26/soen-390-project-Winter26-8873c4acfe4c82b0a97bfcbdf79d2ca41121f27b/data/burndown_sprint4.png" />
+
+**Summary Table - Sprint 4**
+
+| Story ID | Description | SP | Status |
+| :--- | :--- | :--- | :--- |
+| [US 4.1](https://github.com/Georges999/soen-390-project-Winter26/issues/95) | Indoor Maps & Room Locator (building + floor) | 8 | Done |
+| [US 4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/96) | Indoor Shortest Path Directions (same floor MVP) | 8 | Done |
+| [US 4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/97) | Accessible Indoor Routing + Indoor POIs | 5 | In Progress |
+| [US 4.4](https://github.com/Georges999/soen-390-project-Winter26/issues/21) | Multi-floor Indoor Routing | 8 | In Progress |
+
+**Sprint 4 - Infra Summary**
+
+Infrastructure work this sprint focused on building the graph data structures necessary for indoor routing and expanding the CI pipeline to include E2E UI tests for the new indoor screens. A total of 34 story points were completed during this sprint, with several complex multi-floor and accessibility tasks moving into Sprint 5 as planned.
 
 
