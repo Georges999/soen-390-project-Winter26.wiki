@@ -227,9 +227,9 @@ _**Phase 4 — Google OAuth Authentication Test Coverage**_
 * Improve Testability
 
 **Impact**
--Coverage for googleCalendarAuth.js increased to approximately:
+* Coverage for googleCalendarAuth.js increased to approximately:
 Statements: ~90.59% - Lines: ~90.59%
--No runtime logic was modified
+* No runtime logic was modified
 
 **Overall Result**
 This sprint improved both code structure and automated testing reliability. Automated test coverage across the codebase increased from approximately 83% to 90% as a result of the newly added routing strategy and OAuth authentication test suites.
