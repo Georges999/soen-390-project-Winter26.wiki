@@ -26,7 +26,7 @@ For **Sprint 2**, no refactoring activity was recorded.
 **Result**: The refactor achieved clearer responsibilities, improved testability, and reduced risk when evolving routing and navigation features.
 
 
-### **_Phase 1 — Extract Pure Utilities_**
+**_Phase 1 — Extract Pure Utilities_**
 
 - Commit: [Utility extraction](https://github.com/Georges999/soen-390-project-Winter26/pull/111/changes/f486d5029cf8ecea34ddb527e69a303d36e3e97a) 
 
@@ -47,7 +47,7 @@ For **Sprint 2**, no refactoring activity was recorded.
 * Improved readability and reuse across the codebase
 
 
-### _**Phase 2 — Split UI into Components**_
+_**Phase 2 — Split UI into Components**_
 
 - Commit: [UI components extraction](https://github.com/Georges999/soen-390-project-Winter26/pull/111/changes/05d36bb2a9794a5f96625b4f63308d023ac9c6a9) 
 
@@ -69,7 +69,7 @@ For **Sprint 2**, no refactoring activity was recorded.
 * No intentional behaviour changes
 
 
-### _**Phase 3 — Extract SideEffects into Hooks**_
+_**Phase 3 — Extract SideEffects into Hooks**_
 
 - Commit: [Side-effects into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/115/changes/de5df073502780198b3cc81426c50b3d6f666d09) 
 
@@ -90,7 +90,7 @@ For **Sprint 2**, no refactoring activity was recorded.
 * Improved debuggability
 
 
-### _**Phase 4 — Routing Strategy Pattern**_
+_**Phase 4 — Routing Strategy Pattern**_
 
 - Commit: [Route strategy patterns](https://github.com/Georges999/soen-390-project-Winter26/pull/115/changes/8743b096537107d26afecb78ce6bb2f001383fc1) 
 
