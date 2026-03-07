@@ -248,7 +248,7 @@ Deliver **Indoor Navigation MVP** (floor maps + room locating + same-floor routi
 ### Sprint 4 - Burndown Chart
 Based on the project's tracking data, the sprint started with 150 story points. Activity accelerated significantly in the final days, with remaining points dropping to 116 by March 6.
 
-<img width="600" height="371" alt="Sprint 4 Burndown Chart" src="https://github.com/georges999/soen-390-project-winter26/soen-390-project-Winter26-8873c4acfe4c82b0a97bfcbdf79d2ca41121f27b/data/burndown_sprint4.png" />
+
 
 **Summary Table - Sprint 4**
 
