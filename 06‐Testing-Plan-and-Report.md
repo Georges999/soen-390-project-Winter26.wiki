@@ -13,11 +13,75 @@ Unit tests verify that individual components and functions work correctly in iso
 
 **Test Coverage**
 
-| Metric | Sprint 2 | Sprint 3 |
-|--------|----------|----------|
-| Test Suites | 2 passed | 26 passed |
-| Tests | 2 passed | 319 passed |
-| Line Coverage | 29% (276/930) | 83% (778/930) |
+## Test Coverage Report — Sprint 4
+
+## Summary
+
+| Metric | Sprint 2 | Sprint 3 | Sprint 4 |
+|--------|----------|----------|----------|
+| Test Suites | 2 passed | 26 passed | **38 passed** |
+| Tests | 2 passed | 319 passed | **529 passed** |
+| Line Coverage | 29% (276/930) | 83% (778/930) | **91.77% (1484/1617)** |
+
+## Test Results (Sprint 4)
+
+- **Test Suites:** 38 passed, 38 total
+- **Tests:** 529 passed, 529 total
+- **Time:** ~4.5s
+
+## Coverage by Module
+
+| Module | Statements | Branch | Functions | Lines |
+|--------|-----------|--------|-----------|-------|
+| components | 96.61% | 90% | 90.47% | 97.32% |
+| config | 100% | 100% | 100% | 100% |
+| data | 90.95% | 68.6% | 91.66% | 97.68% |
+| hooks | 88.88% | 65.73% | 95.12% | 90.95% |
+| navigation | 40% | 100% | 14.28% | 40% |
+| routing | 98.46% | 83.07% | 100% | 100% |
+| screens | 88.77% | 73.28% | 88.33% | 90.28% |
+| services | 84.8% | 67.16% | 95.83% | 85.27% |
+| utils | 100% | 95.55% | 100% | 100% |
+| utils/pathfinding | 98.91% | 92.15% | 100% | 100% |
+
+## Changes Made
+
+### 12 new test files added
+
+- `RouteOverlay.test.js` — Route overlay component tests
+- `indoorFloorData.test.js` — Indoor floor data module tests
+- `indoorRoomHighlightData.test.js` — Room highlight data tests
+- `routeStrategy.test.js` — Route strategy pattern tests
+- `IndoorDirectionsScreen.test.js` — Indoor directions screen tests (39 tests)
+- `IndoorMapScreen.test.js` — Indoor map screen tests (33 tests)
+- `googleCalendarAuth.oauthFlow.test.js` — OAuth flow tests
+- `geoUtils.test.js` — Geo utility tests
+- `graphBuilder.test.js` — Graph builder tests
+- `pathfinding.test.js` — A*/Dijkstra pathfinding tests
+- `priorityQueue.test.js` — MinHeap priority queue tests
+- `textUtils.test.js` — Text utility tests
+
+6 existing test files updated with additional assertions and alignment fixes.
+
+### 13 new source files added
+
+- `IndoorMapScreen.js` — Full indoor map viewer with search, campus toggle, building/floor selectors, room highlight
+- `IndoorDirectionsScreen.js` — Walking directions with A* pathfinding, SVG route overlay, step-by-step navigation
+- `indoorFloorData.js` — JSON-driven floor data loader (rooms, nodes, edges, POIs)
+- `indoorRoomHighlightData.js` — Room coordinate mapping and label formatting
+- `graphBuilder.js` — Adjacency graph builder from floor JSON
+- `pathfinding.js` — Dijkstra & A* shortest path algorithms
+- `priorityQueue.js` — MinHeap priority queue for pathfinding
+- `RouteOverlay.js` — Extracted route drawing component
+- `MapScreen.styles.js` — Extracted MapScreen styles
+
+## Key improvements and test coverage over Sprint 3
+
+- **+12 test suites** (26 → 38)
+- **+210 tests** (319 → 529)
+- **+8.77% line coverage** (83% → 91.77%)
+- **+687 total lines covered** (778 → 1484)
+- No application code regressions — all 529 tests pass
 
 
 **Test Results (Sprint 3)**
