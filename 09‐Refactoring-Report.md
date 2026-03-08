@@ -239,6 +239,5 @@ This sprint improved both code structure and automated testing reliability. Auto
 |----------------|------|
 |Style Extraction|[Commit 1](https://github.com/Georges999/soen-390-project-Winter26/pull/215/changes/32333aaa3d4205d64dfcbd121779fad28a99516f)|
 |Component Extraction|[Commit 2](https://github.com/Georges999/soen-390-project-Winter26/pull/215/changes/dd2f64f9bd7105df7a0ce85c0482508388c23ffe)|
-|Remove Duplicate Conditional (Code Smell Cleanup)
-|[Commit 3](https://github.com/Georges999/soen-390-project-Winter26/pull/221/changes/9950911e5ed68aead8086aa9b010e8f9f98bc6a5)|
+|Remove Duplicate Conditional (Code Smell Cleanup)|[Commit 3](https://github.com/Georges999/soen-390-project-Winter26/pull/221/changes/9950911e5ed68aead8086aa9b010e8f9f98bc6a5)|
 |Test Coverage Expansion|[Commit 4](https://github.com/Georges999/soen-390-project-Winter26/pull/221/changes/6b8a39c7f4a033d7353ef03296b28e25f2260d16)|
