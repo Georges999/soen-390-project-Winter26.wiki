@@ -270,7 +270,7 @@ Infrastructure work this sprint focused on building the graph data structures ne
 
 **Sprint Goal**
 
-Deliver the **Full Indoor Routing** and **Nearest POIs** — covering building-to-building navigation, multi-floor navigation, accessibility routing, outdoor POI discovery, and directions to a selected POI.
+Deliver the **Full Indoor Routing** and **Nearest POIs**, covering building-to-building navigation, multi-floor navigation, accessibility routing, outdoor POI discovery, and directions to a selected POI.
 
 **Focus Areas**
 - Building-to-building routing in same campus
