@@ -123,40 +123,6 @@ Links to [AT4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/
 Links to [AT4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/179)
 ![AT4 8](https://github.com/user-attachments/assets/f62cd2d7-14f2-449f-be3f-0e7cede1c397)
 
-
-
-**US-01: Explore Campus Map**
-
-| Criteria | Test | Status |
-|----------|------|--------|
-| User can view the campus map | Manual verification on iOS Simulator | ✅ Pass |
-| Map displays SGW campus by default | Visual inspection | ✅ Pass |
-| Map displays building markers | Visual inspection | ✅ Pass |
-| User can toggle between SGW and Loyola | CampusToggle unit test + manual | ✅ Pass |
-
-**US-02: Get Outdoor Walking Directions**
-| Criteria | Test | Status |
-|----------|------|--------|
-| User can select a destination building | Manual testing | ✅ Pass |
-| Walking route is displayed on map | Integration test + manual | ✅ Pass |
-| Route shows estimated time and distance | Manual verification | ✅ Pass |
-| Route polyline is visible on map | Automated test | ✅ Pass |
-
-**Acceptance Test Procedure**
-
-1. Launch the app on iOS Simulator via `npm start`
-2. Verify map loads with campus buildings visible
-3. Test campus toggle between SGW and Loyola
-4. Select a destination and verify route appears
-5. Confirm route information panel displays correctly
-
-**Acceptance Criteria Summary**
-
-- **Total Acceptance Criteria:** 8
-- **Passed:** 8
-- **Failed:** 0
-- **Pass Rate:** 100%
-
 ***
 # Usability Testing    
 ## Metrics
