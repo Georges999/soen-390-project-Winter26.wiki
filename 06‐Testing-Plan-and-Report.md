@@ -223,6 +223,26 @@ To be Implemented in Sprint 5,6
 - **Lines to Cover:** 1,100
 - **Files Analyzed:** 45
 
+
+***
+**Code Quality Metrics (Sprint 4)**
+
+| Metric | Current Value | Target | Status |
+|--------|--------------|--------|--------|
+| Quality Gate | Passed | Pass | ✅ |
+| Security Rating | A | A | ✅ |
+| Reliability Rating | A | B | ✅ |
+| Maintainability Rating | A | A | ✅ |
+| Test Coverage | 85.2% | 80% | ✅ |
+| Code Duplication | 1.0% | <5% | ✅ |
+
+
+
+**Lines of Code (Sprint 4)**
+- **Total Lines:** ~8,560
+- **Lines to Cover:** 1,800
+- **Files Analyzed:** 40
+
 # Tools
 **Static Code Analysis**
 
@@ -266,6 +286,26 @@ To be Implemented in Sprint 5,6
 - **No Security Vulnerabilities** detected
 - **Test Coverage** improved drastically from sprevious sprint up to 76.8% from 33%.
 
+
+***
+
+**SonarQube Analysis Results (Sprint 4)**
+
+
+**Analysis Date:** March 08, 2026  
+**Quality Gate Status:**  Passed
+
+| Metric | Value | Rating |
+|--------|-------|--------|
+| Security Issues | 0 | A |
+| Reliability Issues (Bugs) | 17| A |
+| Maintainability Issues (Code Smells) | 59| A |
+| Security Hotspots | 1 | A |
+| Test Coverage | 85.2.8 % | - |
+| Code Duplications | 1.0% | A |
+| Lines of Code Analyzed | 8,500+ | - |
+| Files Analyzed | 40 | - |
+
 # Analysis and actions
 
 **Issues Summary**
@@ -280,7 +320,7 @@ These are coding errors that may lead to unexpected behavior at runtime.
 - Potential race conditions in state updates
 
 **Action Plan:**
-- **Sprint 4:** Fix remaining reliability issues in secondary components
+- **Sprint 5:** Fix remaining reliability issues in secondary components, most issues were prop validation issues, which are simple to fix.
 
 ---
 
@@ -295,16 +335,15 @@ These are issues that make the code harder to understand and maintain.
 
 **Action Plan:**
 - **Ongoing:** Address code smells during regular code reviews
-- **Sprint 4:** Refactor complex functions identified by SonarQube
+- **Sprint 5:** Refactor complex functions identified by SonarQube
 - Add documentation to public functions and components.
 
 ---
 
-**4. Test Coverage (76.8%)**
+**4. Test Coverage **
 
 **Action Plan:**
-- **Sprint 4:** Kepp our test coverage above 70%.
-- **Sprint 5:** Target 80%+ test coverage for quality gate compliance
+- **Sprint 5:** Keep 80%+ test coverage for quality gate compliance
 
 ---
 
@@ -312,8 +351,8 @@ These are issues that make the code harder to understand and maintain.
 
 | Priority | Issue Type | Count | Target Sprint |
 |----------|-----------|-------|---------------|
-| Medium | Test Coverage | 76.8% → 80%+ | Sprint 4 |
-| Low | Code Smells | 270 | Ongoing |
+| High | Test Coverage | 90%+ | Sprint 5 |
+| Medium| Code Smells | 59| Ongoing |
 
 ---
 
