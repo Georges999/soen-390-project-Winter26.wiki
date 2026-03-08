@@ -71,13 +71,3 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 A link to a SonarCloud report completed at the end of sprint 3, can be found here: 
 https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
 
-## Sprint 4
-Code quality was monitored using **SonarCloud**, this section shows the commits and pull requests in which technical debt, security vulnerabilities, and code convention violations were addressed during sprint 4.
-| Category | Pull Request / Commit | Issue Addressed | Motivation |
-|----------|----------------------|-----------------|-------------------------|
-| Technical Debt | PR [#236](https://github.com/Georges999/soen-390-project-Winter26/pull/236) | Refactored indor navigation logic to replace hardcoded floor data with JSON-based mapping files and refined the system for finding the path | Separating data from logic improves maintainability, scalability, and makes future updates to indoor maps easier to manage |
-| Technical Debt | PR [#221](https://github.com/Georges999/soen-390-project-Winter26/pull/221) | Refactored routing strategy implementation and added unit tests for multiple route strategies | Improves modularity and reduces code complexity, making the routing system easier to maintain and extend |
-| Code Quality / Maintainability | PR [#220](https://github.com/Georges999/soen-390-project-Winter26/pull/220) | Introduced structured logic to support highlighting rooms in the indoor map view and added supporting tests | Improves readability and maintainability of the indoor navigation UI by isolating room-highlight functionality into dedicated components |
-| Code Quality / Reliability | PR [#237](https://github.com/Georges999/soen-390-project-Winter26/pull/237) | Added automated maestro UI tests for key navigation features such as the map viewer and building selector | Automated tests improve reliability and reduce the risk of regressions when modifying core navigation features |
-
-**Security Monitoring:** SonarCloud security Hotspot detected 1 security hotspot requiring manial review.The hotspot is currently marked "To Review" and will be evaluated during future refactoring.
