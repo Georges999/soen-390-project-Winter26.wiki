@@ -71,3 +71,36 @@ A link to a SonarCloud report completed at the end of sprint 2, can be found her
 A link to a SonarCloud report completed at the end of sprint 3, can be found here: 
 https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
 
+
+***
+
+
+## Sprint 4:
+<img width="1378" height="508" alt="image" src="https://github.com/user-attachments/assets/0fe41dde-827b-4688-8d6d-21b4dc9350bb" />
+
+•	code size: 6.8k lines of code total.
+
+•	duplication: 1.0%
+
+•	documentation coverage: 2.5% comments
+
+•	complexity: Average Cyclomatic Complexity : Majority of files had a CC between 5 and 15, some files like MapScreen.js and Indorr floor plans files had a much higher CC due to the complex calculations inside.
+
+
+
+•       technical debt: Our debt is measured around 2h 49min according to the SonarCloud report, and we were able to reduce this debt from 3d previously by addressing the Maintainability and Reliability issues in this [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/204),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/205), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/207)
+
+<img width="297" height="305" alt="image" src="https://github.com/user-attachments/assets/1e603fac-46af-4a9d-9d8c-9649f695692f" />
+
+
+* Security hotspot: There is currently 1 outstanding security hotspot related to DOS, this issue is planned to be addressed in sprint 5.
+
+
+
+<img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/4578bdea-2cc6-4f05-966f-704266babbbf" />
+
+* code convention violations: We observed 37 convention violations, due to objects missing in props validation. These issues are simple, and will be addressed in the upcoming sprint to reduce most violations where possible.
+
+A link to a SonarCloud report completed at the end of sprint 4, can be found here: 
+https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
+
