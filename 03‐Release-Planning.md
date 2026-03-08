@@ -256,8 +256,13 @@ Based on the project's tracking data, the sprint started with 150 story points. 
 | :--- | :--- | :--- | :--- |
 | [US 4.1](https://github.com/Georges999/soen-390-project-Winter26/issues/95) | Indoor Maps & Room Locator (building + floor) | 8 | Done |
 | [US 4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/96) | Indoor Shortest Path Directions (same floor MVP) | 8 | Done |
-| [US 4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/97) | Accessible Indoor Routing + Indoor POIs | 5 | In Progress |
-| [US 4.4](https://github.com/Georges999/soen-390-project-Winter26/issues/21) | Multi-floor Indoor Routing | 8 | In Progress |
+| [US 4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/97) | Accessible Indoor Routing + Indoor POIs | 5 | Done |
+| [US 4.4](https://github.com/Georges999/soen-390-project-Winter26/issues/21) | Multi-floor Indoor Routing | 8 | Done |
+| [US 4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/22) | Multi-floor Indoor Routing | 8 | Done |
+| [US 4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/23) | Multi-floor Indoor Routing | 8 | Done |
+| [US 4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/24) | Multi-floor Indoor Routing | 8 | Done |
+| [US 4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/25) | Multi-floor Indoor Routing | 8 | Done |
+| [US 4.9](https://github.com/Georges999/soen-390-project-Winter26/issues/26) | Multi-floor Indoor Routing | 8 | Done |
 
 **Sprint 4 - Infra Summary**
 
