@@ -120,6 +120,10 @@ Links to [AT4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/
 Links to [AT4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/178)
 ![ezgif-559be9b6b47cde97](https://github.com/user-attachments/assets/42bcde01-3653-49f1-977b-190ff2be62c7)
 
+Links to [AT4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/179)
+![AT4 8](https://github.com/user-attachments/assets/f62cd2d7-14f2-449f-be3f-0e7cede1c397)
+
+
 
 **US-01: Explore Campus Map**
 
