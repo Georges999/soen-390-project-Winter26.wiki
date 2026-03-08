@@ -63,8 +63,8 @@ We should start providing more detailed feedback on pull requests. More thorough
 Stop doing: Leaving fixes for the end of the sprint.
 Some issues were noticed earlier but were postponed until the end of the sprint. This created unnecessary pressure close to the deadline. We should address small fixes as soon as they appear.
 
-Do more of: Sharing updates during development.
-Providing quick updates when a task is progressing well or when something changes helps the team stay informed and prevents duplicated work.
+Do more of: Collaborating on complex tasks.
+Working together on more difficult tasks helped us find solutions faster and reduced the chances of mistakes. Continuing to collaborate on challenging parts of the project will improve both efficiency and shared understanding.
 
 Do less of: Waiting too long to ask for clarification.
 Sometimes tasks were delayed because clarification was not requested early enough. Asking questions sooner will help avoid misunderstandings and keep work moving smoothly.
