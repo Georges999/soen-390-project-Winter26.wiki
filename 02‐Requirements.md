@@ -11,5 +11,6 @@ Link to user Stories: [User Stories](https://github.com/Georges999/soen-390-proj
 | EPIC 1  | Show location on campus |
 | EPIC 2  | Outdoor directions |
 | EPIC 3  | Directions to next class |
-| EPIC 4  | Indoor navigation |
-| EPIC 5  | Nearest xx |
+| EPIC 4  | Floor Indoor Navigation |
+| EPIC 5  | Full Indoor Navigation |
+| EPIC 6  | Nearest xx |
