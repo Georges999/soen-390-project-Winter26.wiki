@@ -301,11 +301,17 @@ To be Implemented in Sprint 5,6
 | Reliability Issues (Bugs) | 17| A |
 | Maintainability Issues (Code Smells) | 59| A |
 | Security Hotspots | 1 | A |
-| Test Coverage | 85.2.8 % | - |
+| Test Coverage | 85.2 % | - |
 | Code Duplications | 1.0% | A |
 | Lines of Code Analyzed | 8,500+ | - |
 | Files Analyzed | 40 | - |
 
+**Summary**
+
+- **Total Issues Found:** 498 (228 bugs + 270 code smells)
+- 1 **Security Hotspot** detected.
+- **Test Coverage** improved from sprevious sprint up to 85.2% from 76.8
+%.
 # Analysis and actions
 
 **Issues Summary**
@@ -353,6 +359,7 @@ These are issues that make the code harder to understand and maintain.
 |----------|-----------|-------|---------------|
 | High | Test Coverage | 90%+ | Sprint 5 |
 | Medium| Code Smells | 59| Ongoing |
+| Medium| Address Security Hotspot| 1 | Sprint 5|
 
 ---
 
