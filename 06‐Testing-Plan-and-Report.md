@@ -308,10 +308,9 @@ To be Implemented in Sprint 5,6
 
 **Summary**
 
-- **Total Issues Found:** 498 (228 bugs + 270 code smells)
+- **Total Issues Found:** 76(17 bugs + 59 code smells)
 - 1 **Security Hotspot** detected.
-- **Test Coverage** improved from sprevious sprint up to 85.2% from 76.8
-%.
+- **Test Coverage** improved from sprevious sprint up to 85.2% from 76.8%.
 # Analysis and actions
 
 **Issues Summary**
