@@ -105,6 +105,12 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![DirectionsToClass](https://github.com/user-attachments/assets/f596f4b5-6e1c-4f2b-a607-8b424f4422d6)
 ![InvalidInput](https://github.com/user-attachments/assets/68bd5c33-3ffa-4e66-9b67-856cc96061ce)
 
+Links t0 [AT4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/170)
+![AT4 2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e33fc6f1-c231-4fa3-9373-4b3b312c7acc)
+
+Links to [AT4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/174)
+![AT4 3-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7e30f7ed-e8fc-4d2f-8fe5-e17bd1c6dbf0)
+
 Links to [AT4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
 ![at4 5-ezgif com-gif-to-mp4-converter](https://github.com/user-attachments/assets/5dd85a6c-e274-4e66-952f-81da876db871)
 
