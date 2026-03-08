@@ -54,26 +54,35 @@ Action:
 - Document the issue
 - Mark the issue as **wontfix**
 
-***
+# Sprint Bug Summary
 
-For **Sprint 1**, there are no reported bugs since it focused on project setup and planning and did not include feature implementation.
+## Sprint 1
+No bugs were reported during this sprint. The work primarily focused on project setup and planning, with no feature implementations.
 
+## Sprint 2
+One bug was identified during a pull request review.
 
-***
+- **Issue:** Map route did not display the correct path.
+- **Resolution:** The issue was fixed before the pull request was merged.
 
-For **Sprint 2**, only one bug was reported directly during the PR review (map route not showing the correct route) , and this bug was addressed directly before merging the code. 
+## Sprint 3
+No functional bugs were reported. However, some issues related to CI pipelines and SonarCloud were encountered.
 
+Examples:
+- **UI Test**
+- **Add Google Calendar OAuth Integration (Tasks [82](https://github.com/Georges999/soen-390-project-Winter26/issues/82),[83](https://github.com/Georges999/soen-390-project-Winter26/issues/83), [85](https://github.com/Georges999/soen-390-project-Winter26/issues/85))**
 
-***
+These issues were addressed within their respective pull requests and resolved before merging.
 
-For **Sprint 3**, there wasn't any reported bugs. We mainly had issues with CI pipelines and SonarCloud that were addressed under a few PRs (eg. under [UI test](https://github.com/Georges999/soen-390-project-Winter26/pull/116), [Add Google Calendar OAuth integration (Tasks 82, 83, 85)](https://github.com/Georges999/soen-390-project-Winter26/pull/112)), and were resolved before closing snd merging. 
+## Sprint 4
+### Bug 1 – Invalid Building Bug
+- **Issue:** Refer to GitHub Issue [#216](https://github.com/Georges999/soen-390-project-Winter26/issues/216)
+- **Description:** The system does not validate building names, allowing users to search for buildings that do not exist without receiving any feedback.  
+- **Strategy:** Fix Later  
+- **Status:** Open
 
-***
+### Bug 2
+_TBD_
 
-For **Sprint 4**
-
-Bug 1. [Invalid Building Bug](https://github.com/Georges999/soen-390-project-Winter26/issues/216)
-
-Bug 2. 
-
-Bug 3. 
+### Bug 3
+_TBD_
