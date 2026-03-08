@@ -1,7 +1,58 @@
-This section tracks bugs identified during each sprint and release.
+# Bug Report Process
 
-Bug reports are managed as GitHub issues labeled bug.
-For each sprint, links to the corresponding closed bug reports will be added to document discovered issues and their resolutions.
+When submitting a bug, make sure the report includes all relevant details (steps to reproduce, expected behavior, actual behavior, and screenshots or logs if available).
+
+---
+
+# Bug Handling Approaches
+
+Bugs can be handled in three different ways depending on their impact and urgency.
+
+## 1. Fix now
+
+This is for bugs that significantly impact the application.
+
+Examples:
+- The application crashes or stops working
+- A critical feature cannot be used
+- The issue disrupts the user experience
+
+Action:
+- Add the bug to the current sprint
+- Assign a developer immediately
+- Prioritize fixing it as soon as possible
+- Mark the issue as **fixnow**
+
+---
+
+## 2. Fix later
+
+Use this for bugs that do not critically affect functionality.
+
+Examples:
+- Minor UI inconsistencies
+- Small usability issues
+- Issues that do not block user tasks
+
+Action:
+- Add the bug to the backlog
+- Schedule it for a future sprint
+- Mark the issue as **fixlater**
+
+---
+
+## 3. Won’t Fix
+
+Some issues may not be addressed due to low impact or project decisions.
+
+Examples:
+- The behavior is acceptable under current requirements
+- Fixing it provides little value compared to the effort
+- The related feature will be replaced or removed
+
+Action:
+- Document the issue
+- Mark the issue as **wontfix**
 
 ***
 
