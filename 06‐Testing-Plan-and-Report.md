@@ -345,7 +345,7 @@ These are issues that make the code harder to understand and maintain.
 
 ---
 
-**4.Test Coverage**
+**3.Test Coverage**
 
 **Action Plan:**
 - **Sprint 5:** Keep 80%+ test coverage for quality gate compliance, and try to increase to over 90%.
