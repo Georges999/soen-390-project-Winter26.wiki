@@ -8,7 +8,7 @@ When submitting a bug, make sure the report includes all relevant details (steps
 
 Bugs can be handled in three different ways depending on their impact and urgency.
 
-## 1. Fix now
+_**1. Fix now**_
 
 This is for bugs that significantly impact the application.
 
@@ -25,7 +25,7 @@ Action:
 
 ---
 
-## 2. Fix later
+_**2. Fix later**_
 
 Use this for bugs that do not critically affect functionality.
 
@@ -41,7 +41,7 @@ Action:
 
 ---
 
-## 3. Won’t Fix
+_**3. Won’t Fix**_
 
 Some issues may not be addressed due to low impact or project decisions.
 
