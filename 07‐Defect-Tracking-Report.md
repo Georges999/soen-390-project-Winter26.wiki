@@ -81,8 +81,11 @@ These issues were addressed within their respective pull requests and resolved b
 - **Strategy:** Fix Later  
 - **Status:** Open
 
-### Bug 2
-_TBD_
+### Bug 2 - UI overflow Bug
+- **Issue:** Refer to GitHub Issue [#260](https://github.com/Georges999/soen-390-project-Winter26/issues/260)
+- **Description:** When viewing indoor maps, the amenities bar is clipped on both sides of the screen, causing some icons and labels to be partially hidden. 
+- **Strategy:** Fix Later  
+- **Status:** Open
 
 ### Bug 3
 _TBD_
