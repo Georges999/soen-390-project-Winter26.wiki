@@ -270,7 +270,7 @@ Infrastructure work this sprint focused on building the graph data structures ne
 
 **Sprint Goal**
 
-Deliver the **Full Indoor Routing** and **Nearest POIs**, covering building-to-building navigation, multi-floor navigation, accessibility routing, outdoor POI discovery, and directions to a selected POI.
+Deliver the **Indoor Routing Engine** and **Nearest POIs**, covering building-to-building navigation, multi-floor navigation, accessibility routing, outdoor POI discovery, and directions to a selected POI.
 
 **Focus Areas**
 - Building-to-building routing in same campus
@@ -287,9 +287,8 @@ Deliver the **Full Indoor Routing** and **Nearest POIs**, covering building-to-b
 
 | Story ID | Description | SP | Status |
 |---|---|---:|---|
-| [US 5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/28) | Compute Indoor Shortest Path Between Rooms | 8 | Planned |
-| [US 5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/29) | Multi-Floor Indoor Routing | 8 | Planned |
-| [US 5.3](https://github.com/Georges999/soen-390-project-Winter26/issues/30) | Accessibility Routing Mode | 5 | Planned |
+| [US 5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/29) | Multi-Floor Indoor Routing | 8 | Planned |
+| [US 5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/250) | Indoor directions from SGW to Loyola and vice versa. | 8 | Planned |
 | [US 6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/240) | Discover Nearby Outdoor POIs | 8 | Planned |
 | [US 6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/241) | Get Directions to a POI | 5 | Planned |
 
