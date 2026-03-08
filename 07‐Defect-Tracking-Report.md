@@ -20,4 +20,5 @@ For **Sprint 3**, there wasn't any reported bugs. We mainly had issues with CI p
 ***
 
 For **Sprint 4**
+
 [Invalid Building Bug](https://github.com/Georges999/soen-390-project-Winter26/issues/216)
