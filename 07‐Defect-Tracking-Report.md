@@ -75,13 +75,13 @@ Examples:
 These issues were addressed within their respective pull requests and resolved before merging.
 
 ## Sprint 4
-### Bug 1 – Invalid Building Bug
+**Bug 1 – Invalid Building Bug**
 - **Issue:** Refer to GitHub Issue [#216](https://github.com/Georges999/soen-390-project-Winter26/issues/216)
 - **Description:** The system does not validate building names, allowing users to search for buildings that do not exist without receiving any feedback.  
 - **Strategy:** Fix Later  
 - **Status:** Open
 
-### Bug 2 - UI overflow Bug
+**Bug 2 - UI overflow Bug**
 - **Issue:** Refer to GitHub Issue [#260](https://github.com/Georges999/soen-390-project-Winter26/issues/260)
 - **Description:** When viewing indoor maps, the amenities bar is clipped on both sides of the screen, causing some icons and labels to be partially hidden. 
 - **Strategy:** Fix Later  
