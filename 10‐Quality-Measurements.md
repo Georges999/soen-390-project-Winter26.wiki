@@ -84,7 +84,7 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 
 •	documentation coverage: 2.5% comments
 
-•	complexity: Average Cyclomatic Complexity : Majority of files had a CC between 5 and 15, some files like MapScreen.js and Indorr floor plans files had a much higher CC due to the complex calculations inside.
+•	complexity: Average Cyclomatic Complexity : Majority of files had a CC between 5 and 15, some files like MapScreen.js and Indoor floor plans files had a much higher CC due to the complex calculations inside.
 
 
 
