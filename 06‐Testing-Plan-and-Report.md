@@ -46,6 +46,14 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * [US 3.1 – Connect to Google Calendar](https://github.com/Georges999/soen-390-project-Winter26/issues/36)
 * [US 3.2 – Select Calendar & Detect Next Class](https://github.com/Georges999/soen-390-project-Winter26/issues/37)
 * [US 3.3 – Extract Classroom & Generate Directions](https://github.com/Georges999/soen-390-project-Winter26/issues/38)
+* [US 4.1 – Indoor Room Locator & Floor Maps](https://github.com/Georges999/soen-390-project-Winter26/issues/95)
+* [US 4.2 – Indoor Shortest Path Routing](https://github.com/Georges999/soen-390-project-Winter26/issues/96)
+* [US 4.3 – Accessibility & Indoor POIs](https://github.com/Georges999/soen-390-project-Winter26/issues/97)
+* [US 4.4: Define indoor map data format (floor plans)](https://github.com/Georges999/soen-390-project-Winter26/issues/21)
+* [US 4.5 - Build indoor map viewer (render floor map)](https://github.com/Georges999/soen-390-project-Winter26/issues/22)
+* [US 4.6 - Implement building & floor selector UI + state](https://github.com/Georges999/soen-390-project-Winter26/issues/23)
+* [US 4.7 - Implement room search + suggestion list](https://github.com/Georges999/soen-390-project-Winter26/issues/24)
+* [US 4.8 - Highlight selected room on indoor map](https://github.com/Georges999/soen-390-project-Winter26/issues/25)
 
 Links to [AT1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)     
 
@@ -96,6 +104,13 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![OpenCalendar+Route](https://github.com/user-attachments/assets/12afa7e2-2135-419b-b299-bc6d33787bd9)
 ![DirectionsToClass](https://github.com/user-attachments/assets/f596f4b5-6e1c-4f2b-a607-8b424f4422d6)
 ![InvalidInput](https://github.com/user-attachments/assets/68bd5c33-3ffa-4e66-9b67-856cc96061ce)
+
+Links to [AT4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
+![at4 5-ezgif com-gif-to-mp4-converter](https://github.com/user-attachments/assets/5dd85a6c-e274-4e66-952f-81da876db871)
+
+Links to [AT4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/177)
+![AT4 6-ezgif com-optimize](https://github.com/user-attachments/assets/838711e9-1914-48e0-a4b6-f5c855d52f94)
+
 
 
 **US-01: Explore Campus Map**
