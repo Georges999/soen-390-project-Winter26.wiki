@@ -87,5 +87,5 @@ These issues were addressed within their respective pull requests and resolved b
 - **Strategy:** Fix Later  
 - **Status:** Open
 
-### Bug 3
+**Bug 3**
 _TBD_
