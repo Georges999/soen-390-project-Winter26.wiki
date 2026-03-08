@@ -264,3 +264,32 @@ Based on the project's tracking data, the sprint started with 150 story points. 
 Infrastructure work this sprint focused on building the graph data structures necessary for indoor routing and expanding the CI pipeline to include E2E UI tests for the new indoor screens. A total of 34 story points were completed during this sprint, with several complex multi-floor and accessibility tasks moving into Sprint 5 as planned.
 
 
+## Sprint 5 Planning
+
+**Sprint Duration** Mar 9 – Mar 22
+
+**Sprint Goal**
+
+Deliver the **Full Indoor Routing** and **Nearest POIs** — covering building-to-building navigation, multi-floor navigation, accessibility routing, outdoor POI discovery, and directions to a selected POI.
+
+**Focus Areas**
+- Building-to-building routing in same campus
+- Multi-floor routing via stairs/elevators
+- Accessibility-friendly routing mode
+- Nearby outdoor POI discovery (category + range filter)
+- Directions to a selected POI
+
+**Planned User Stories / Tasks**
+- Indoor Routing: compute shortest path, multi-floor routing, accessibility mode
+- Outdoor POIs: discover nearby POIs by category/range + get directions to POI
+
+**Summary Table - Sprint 5**
+
+| Story ID | Description | SP | Status |
+|---|---|---:|---|
+| [US 5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/28) | Compute Indoor Shortest Path Between Rooms | 8 | Planned |
+| [US 5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/29) | Multi-Floor Indoor Routing | 8 | Planned |
+| [US 5.3](https://github.com/Georges999/soen-390-project-Winter26/issues/30) | Accessibility Routing Mode | 5 | Planned |
+| [US 6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/240) | Discover Nearby Outdoor POIs | 8 | Planned |
+| [US 6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/241) | Get Directions to a POI | 5 | Planned |
+
