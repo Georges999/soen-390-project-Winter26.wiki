@@ -89,13 +89,13 @@ These issues were addressed within their respective pull requests and resolved b
 - **Status:** Open
 
 **Bug 3 – Calendar Authentication Bug**
-- **Issue:** [https://github.com/Georges999/soen-390-project-Winter26/issues/266]
+- **Issue:** Refer to GitHub issue [#266](https://github.com/Georges999/soen-390-project-Winter26/issues/266)
 - **Description:** When attempting to connect a calendar, the authentication process fails with an “Access Blocked” error when running the app through Expo Go. This prevents users from completing the calendar connection.  
 - **Strategy:** Fix Later  
 - **Status:** Open
 
 **Bug 4 – Room Highlight Persistence Bug**
-- **Issue:** [https://github.com/Georges999/soen-390-project-Winter26/issues/267]
+- **Issue:** Refer to GitHub issue[#267](https://github.com/Georges999/soen-390-project-Winter26/issues/267)
 - **Description:** When a room is selected in the Indoor Maps view, the highlight persists when switching floors within the same building. However, the highlight disappears when switching to a different building or campus, resulting in inconsistent selection behavior.  
 - **Strategy:** Fix Later  
 - **Status:** Open
