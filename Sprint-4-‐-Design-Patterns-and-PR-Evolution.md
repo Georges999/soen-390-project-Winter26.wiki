@@ -1,82 +1,127 @@
-Sprint 4 – Design Patterns in Source Code and How They Evolved
-During Sprint 4, we moved indoor navigation from a mostly static/mock setup to a JSON-driven, extensible architecture. The implementation relies on a few practical design patterns that were extended as requirements changed.
+## Sprint 4 - Design Patterns and PR Evolution
 
-1) Adapter + Normalization Pattern (Indoor Data Layer)
-Implemented in:
+## Overview
+During **Sprint 4**, we moved indoor navigation from a mostly static/mock setup to a **JSON-driven, extensible architecture**. The implementation relies on practical design patterns that were **extended as requirements evolved**.
 
-frontend/src/data/indoorFloorData.js
-What we did:
+---
 
-We created a normalization layer (normalizeNode, normalizeRoom, normalizeEdge) to convert raw floor JSON into one consistent internal format.
-This acts like an Adapter: different source files/floor exports are transformed into the same structure before the rest of the app uses them.
-We also centralized floor/building metadata and aliases to map external naming differences to internal IDs.
-How it evolved:
+## Design Patterns in Source Code
 
-Initial goal: load floor data from JSON instead of mock arrays.
-Later requirement changes (Loyola floors, room label handling, accessibility attributes) were absorbed in normalization without breaking UI/pathfinding consumers.
-This reduced coupling and made later PRs easier.
-2) Facade Pattern (Data Access API)
-Implemented in:
+### 1) Adapter + Normalization Pattern (Indoor Data Layer)
 
-frontend/src/data/indoorFloorData.js
-What we did:
+**Implemented in:**  
+`frontend/src/data/indoorFloorData.js`
 
-Exposed small, stable access functions (getFloorGraphData, getRoomsForFloor, getAllNodesForFloor).
-Screens and routing code do not need to know raw JSON structure or file-level details.
-How it evolved:
+**What we did**
+- Added normalization functions to convert raw floor JSON into a **consistent internal format**.
+- Acts as an **adapter**, allowing different source floor exports to be consumed uniformly.
+- Centralized **floor/building metadata and aliases** to safely handle naming differences.
 
-As new fields and behaviors were added (dimensions, metadata, accessibility), callers stayed mostly unchanged because the facade contract stayed stable.
-This helped us add features with minimal UI breakage.
-3) Builder Pattern (Graph Construction)
-Implemented in:
+**How it evolved**
+- Initially replaced mock arrays with **JSON loading**.
+- Later changes (Loyola handling, room labels, accessibility fields) were **absorbed in normalization** without breaking consumers.
 
-frontend/src/utils/pathfinding/graphBuilder.js
-What we did:
+---
 
-buildGraph/buildMultiFloorGraph construct adjacency graphs from normalized floor data.
-Node merging and edge construction are isolated from routing algorithms.
-How it evolved:
+### 2) Facade Pattern (Data Access API)
 
-Originally just graph connectivity and weights.
-Extended to carry accessibility on edges and infer non-accessible transitions for stairs/escalator paths.
-This allowed new routing behavior without rewriting pathfinding structure.
-4) Strategy Pattern (Routing Behavior)
-Implemented in:
+**Implemented in:**  
+`frontend/src/data/indoorFloorData.js`
 
-frontend/src/utils/pathfinding/pathfinding.js
-frontend/src/routing/routeStrategy.js (mode-level routing design)
-What we did:
+**What we did**
+- Exposed **stable access methods** used by screens and pathfinding:
+  - floor graph data
+  - rooms
+  - nodes
+- Consumers do **not need to know the raw JSON structure**.
 
-Routing algorithm selection is strategy-based (A* vs Dijkstra).
-We added accessibleOnly mode as a strategy variation (filtering inaccessible edges at runtime rather than duplicating graph models).
-How it evolved:
+**How it evolved**
+- As requirements introduced **metadata and accessibility behavior**, the facade interface remained **stable**, minimizing UI refactoring.
 
-Base pathfinding worked for normal indoor walking.
-New requirement (Task 4.3.1/4.3.2) introduced accessibility routing.
-We extended the strategy inputs/options instead of creating a second routing engine.
-5) Stateful UI Orchestration Pattern (Screen Layer)
-Implemented in:
+---
 
-frontend/src/screens/IndoorDirectionsScreen.js
-What we did:
+### 3) Builder Pattern (Graph Construction)
 
-UI state coordinates user intent (start/destination selection, map tapping mode, walking/accessibility toggle).
-Screen acts as orchestrator between data facade and routing strategy, not as data transformer.
-How it evolved:
+**Implemented in:**  
+`frontend/src/utils/pathfinding/graphBuilder.js`
 
-Added accessibility toggle near walking mode.
-Kept screen behavior backward-compatible while routing logic changed under the hood.
-PR Evolution in Sprint 4
-PR for JSON-driven indoor data (and follow-up fixes)
-Replaced mock-heavy data flow with normalized JSON source of truth.
-Introduced/strengthened adapter + facade layers in indoorFloorData.
-Improved consistency across Hall/JMSB/Loyola mappings.
-PR #259 – Tag edge accessibility and add accessible routing mode
-Added accessibility tagging support and routing filter behavior.
-Extended graph builder + pathfinding strategy instead of creating separate duplicated logic.
-Added targeted tests for graph building and accessible-only routing.
-Updated IndoorDirections UI to expose accessibility mode.
-Why this design held up
-New requirements were handled by extending existing pattern boundaries (normalization, graph builder, routing options), not by patching random screen logic.
-This lowered regression risk and kept feature work incremental.
-Test coverage grew alongside pattern extensions, especially in pathfinding and graph construction.
+**What we did**
+- Built **adjacency graphs** from normalized floor data.
+- Separated **node merging and edge construction** from routing algorithms.
+
+**How it evolved**
+- Initially handled **connectivity and weights**.
+- Later extended to support **accessibility edge handling** (e.g., stair/escalator logic) without redesigning the routing pipeline.
+
+---
+
+### 4) Strategy Pattern (Routing Behavior)
+
+**Implemented in:**
+- `frontend/src/utils/pathfinding/pathfinding.js`
+- `frontend/src/routing/routeStrategy.js`
+
+**What we did**
+- Routing algorithms were kept **strategy-based** (A* / Dijkstra behavior).
+- Added **accessible-only routing** as a mode option instead of creating a separate routing engine.
+
+**How it evolved**
+- Base routing supported **standard indoor walking navigation**.
+- Accessibility requirements were integrated using **strategy options and edge filtering**.
+
+---
+
+### 5) Stateful UI Orchestration Pattern (Screen Layer)
+
+**Implemented in:**  
+`frontend/src/screens/IndoorDirectionsScreen.js`
+
+**What we did**
+- Screen state coordinates:
+  - user start/destination selection
+  - map tapping
+  - routing mode toggles
+- The screen **orchestrates the data facade and routing strategy**, rather than performing data transformations itself.
+
+**How it evolved**
+- Added **accessibility mode** alongside standard walking UI.
+- Maintained existing behavior while introducing the **new routing option**.
+
+---
+
+## Sprint 4 PR Evolution
+
+### JSON-Driven Indoor Data and Follow-Up Fixes
+- Replaced mock-based indoor data paths with **normalized JSON sources**.
+- Strengthened **adapter and facade boundaries** in the indoor data layer.
+- Improved consistency across **Hall, JMSB, and Loyola** floor data.
+
+### PR #259 — Tag Edge Accessibility and Add Accessible Routing Mode
+- Added **accessibility attributes to graph edges**.
+- Extended **graph builder and pathfinding strategy** in a backward-compatible way.
+- Added **targeted tests** for graph and routing behavior.
+- Updated **Indoor Directions UI** to expose accessibility mode.
+
+---
+
+## Validation
+
+- Added and executed **targeted tests** for:
+  - graph building
+  - pathfinding behavior
+- Verified **indoor directions flow** after introducing accessibility routing.
+- Ensured **standard walking routing remains unchanged** when accessibility mode is disabled.
+
+---
+
+## Summary
+
+Sprint 4 remained maintainable because new requirements were implemented by **extending existing patterns**:
+
+- normalization layer
+- graph builder
+- routing strategy
+
+Instead of patching unrelated UI logic.
+
+This approach **reduced regressions**, **kept architecture clean**, and allowed **incremental feature growth**.
