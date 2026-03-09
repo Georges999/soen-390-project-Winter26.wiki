@@ -89,7 +89,7 @@ These issues were addressed within their respective pull requests and resolved b
 - **Status:** Open
 
 **Bug 3 – Calendar Authentication Bug**
-- **Issue:** 
+- **Issue:** [https://github.com/Georges999/soen-390-project-Winter26/issues/266]
 - **Description:** When attempting to connect a calendar, the authentication process fails with an “Access Blocked” error when running the app through Expo Go. This prevents users from completing the calendar connection.  
 - **Strategy:** Fix Later  
 - **Status:** Open
