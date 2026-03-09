@@ -261,6 +261,10 @@ Based on the project's tracking data, the sprint started with 150 story points. 
 
 Infrastructure work this sprint focused on building the graph data structures necessary for indoor routing and expanding the CI pipeline to include E2E UI tests for the new indoor screens. A total of 34 story points were completed during this sprint, with several complex multi-floor and accessibility tasks moving into Sprint 5 as planned.
 
+**Sprint 4 - Burndown Chart**
+
+<img width="1000" height="600" alt="burndown_sprint4" src="https://github.com/user-attachments/assets/023697a0-9c79-4225-946e-ef4ba56c541b" />
+
 
 ## Sprint 5 Planning
 
