@@ -44,7 +44,7 @@ We selected a Client-Centric architecture where the mobile application handles a
 
 #### Design Patterns used in Sprint 4 
 
-Composite (Structural) — screens composed from independent, reusable view components. Related to the PR #217 & #268
+Composite (Structural) — screens composed from independent, reusable view components. Related to the PR #217 & PR #268
 
 Strategy (Behavioral): runtime selection between A* and Dijkstra through a single pathfinding interface. Related to PR #219
 
