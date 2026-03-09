@@ -44,12 +44,12 @@ We selected a Client-Centric architecture where the mobile application handles a
 
 #### Design Patterns used in Sprint 4 
 
-Composite (Structural) — screens composed from independent, reusable view components. Related to the PR #217 & PR #268
+Composite (Structural) — screens composed from independent, reusable view components. Related to the PR [#217](https://github.com/Georges999/soen-390-project-Winter26/pull/217) & PR [#268](https://github.com/Georges999/soen-390-project-Winter26/pull/268)
 
 The indoor navigation screens (IndoorMapScreen, IndoorDirectionsScreen) are composed from independent, reusable child components — search boxes, floor selectors, SVG route overlays, stats bars, accessibility toggles, step-by-step direction lists, and "not found" feedback views. Each child is a self-contained UI unit with its own rendering logic and styles. The parent screen assembles them into a tree, treating individual elements (a Switch, a Pressable) and composite groups (the stats bar containing multiple stat items + the ♿ button) uniformly through React's component model. This lets us add, remove, or rearrange parts of the screen (like inserting the accessibility toggle row) without modifying sibling components.
 
 
-Strategy (Behavioral): runtime selection between A* and Dijkstra through a single pathfinding interface. Related to PR #219
+Strategy (Behavioral): runtime selection between A* and Dijkstra through a single pathfinding interface. Related to PR [#219](https://github.com/Georges999/soen-390-project-Winter26/pull/219)
 
 findShortestPath exposes a single interface that accepts an algorithm parameter ('astar' or 'dijkstra'). Both algorithms implement the same contract — take a graph, start node, end node, and return { pathNodeIds, totalWeight } — but use different strategies internally (A* uses a heuristic for faster goal-directed search; Dijkstra explores exhaustively for guaranteed shortest path). The caller doesn't know or care which algorithm runs; it just passes the strategy name and gets a result. This makes it trivial to swap algorithms at runtime (e.g., fall back to Dijkstra if node coordinates are missing for A*'s heuristic) without changing any calling code.
 
