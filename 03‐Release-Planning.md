@@ -37,7 +37,6 @@ Sprint 1 focused on foundational and infrastructure work required to prepare the
 
 Note: No functional stories were completed this sprint
 
---add user stories table with status --
 
 Project velocity after 1 sprint: 0
 
@@ -48,9 +47,6 @@ Project velocity after 1 sprint: 0
 **Features Implemented**
 - Explore Campus Map
 - Outdoor Directions 
-
-**Unit Testing**
------FIll in --------
 
 **Pull Requests and Code Reviews**
 - A single PR was done for all of sprint 2 branch instead of creating a PR for each feature implemented (this will be improved next sprint)
@@ -67,9 +63,6 @@ Project velocity after 1 sprint: 0
 **Automated testing** 
 
 Used Jest to create a Testing Pyramid where we used bottom unit tests to test pure functions, data validation, and isolated components, then Middle integration tests for hooks and testing component interactions, used react native testing library for that, which made us achieve around 43% test coverage, with 100% success rate, the coverage is low since the UI component, MapScreen.js, is large and complex, and will need E2E testing, which will bring us to a coverage rate close to 100%.
-
-**SonarQube Analysis**
-----Fill in-----
 
 ### Sprint2 - Burndown Chart
  
