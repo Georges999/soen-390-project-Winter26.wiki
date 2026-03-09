@@ -44,6 +44,9 @@ Unit tests verify that individual components and functions work correctly in iso
 | utils | 100% | 95.55% | 100% | 100% |
 | utils/pathfinding | 98.91% | 92.15% | 100% | 100% |
 
+<img width="900" height="1000" alt="Screenshot 2026-03-08 at 20-03-53 Code Coverage Report - All Files" src="https://github.com/user-attachments/assets/170f8dd1-9d8a-4dde-a5f0-73c17d98504a" />
+
+
 ## Changes Made
 
 ### 12 new test files added
