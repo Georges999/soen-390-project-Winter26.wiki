@@ -248,14 +248,14 @@ Based on the project's tracking data, the sprint started with 150 story points. 
 | Story ID | Description | SP | Status |
 | :--- | :--- | :--- | :--- |
 | [US 4.1](https://github.com/Georges999/soen-390-project-Winter26/issues/95) | Indoor Maps & Room Locator (building + floor) | 8 | Done |
-| [US 4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/96) | Indoor Shortest Path Directions (same floor MVP) | 8 | Done |
-| [US 4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/97) | Accessible Indoor Routing + Indoor POIs | 5 | Done |
-| [US 4.4](https://github.com/Georges999/soen-390-project-Winter26/issues/21) | Multi-floor Indoor Routing | 8 | Done |
-| [US 4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/22) | Multi-floor Indoor Routing | 8 | Done |
-| [US 4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/23) | Multi-floor Indoor Routing | 8 | Done |
-| [US 4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/24) | Multi-floor Indoor Routing | 8 | Done |
-| [US 4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/25) | Multi-floor Indoor Routing | 8 | Done |
-| [US 4.9](https://github.com/Georges999/soen-390-project-Winter26/issues/26) | Multi-floor Indoor Routing | 8 | Done |
+| [US 4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/96) | Indoor Shortest Path Routing (same floor MVP) | 8 | Done |
+| [US 4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/97) | Accessibility & Indoor POIs | 5 | Done |
+| [US 4.4](https://github.com/Georges999/soen-390-project-Winter26/issues/21) | Define indoor map data format (floor plans) | 8 | Done |
+| [US 4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/22) | Build indoor map viewer | 8 | Done |
+| [US 4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/23) | Implement building and floor selector UI + state | 8 | Done |
+| [US 4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/24) | Implement room search and suggestion list | 8 | Done |
+| [US 4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/25) | Highlight selected room on indoor map | 8 | Done |
+| [US 4.9](https://github.com/Georges999/soen-390-project-Winter26/issues/26) | Create initial indoor room dataset | 8 | Done |
 
 **Sprint 4 - Infra Summary**
 
