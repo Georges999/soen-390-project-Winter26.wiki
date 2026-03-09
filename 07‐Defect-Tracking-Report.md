@@ -75,17 +75,27 @@ Examples:
 These issues were addressed within their respective pull requests and resolved before merging.
 
 ## Sprint 4
+
 **Bug 1 – Invalid Building Bug**
 - **Issue:** Refer to GitHub Issue [#216](https://github.com/Georges999/soen-390-project-Winter26/issues/216)
 - **Description:** The system does not validate building names, allowing users to search for buildings that do not exist without receiving any feedback.  
 - **Strategy:** Fix Later  
 - **Status:** Open
 
-**Bug 2 - UI overflow Bug**
+**Bug 2 - UI Overflow Bug**
 - **Issue:** Refer to GitHub Issue [#260](https://github.com/Georges999/soen-390-project-Winter26/issues/260)
-- **Description:** When viewing indoor maps, the amenities bar is clipped on both sides of the screen, causing some icons and labels to be partially hidden. 
+- **Description:** When viewing indoor maps, the amenities bar is clipped on both sides of the screen, causing some icons and labels to be partially hidden.  
 - **Strategy:** Fix Later  
 - **Status:** Open
 
-**Bug 3**
-_TBD_
+**Bug 3 – Calendar Authentication Bug**
+- **Issue:** 
+- **Description:** When attempting to connect a calendar, the authentication process fails with an “Access Blocked” error when running the app through Expo Go. This prevents users from completing the calendar connection.  
+- **Strategy:** Fix Later  
+- **Status:** Open
+
+**Bug 4 – Room Highlight Persistence Bug**
+- **Issue:** TBD
+- **Description:** When a room is selected in the Indoor Maps view, the highlight persists when switching floors within the same building. However, the highlight disappears when switching to a different building or campus, resulting in inconsistent selection behavior.  
+- **Strategy:** Fix Later  
+- **Status:** Open
