@@ -96,12 +96,6 @@ During **Sprint 4**, we moved indoor navigation from a mostly static/mock setup 
 - Strengthened **adapter and facade boundaries** in the indoor data layer.
 - Improved consistency across **Hall, JMSB, and Loyola** floor data.
 
-### PR #259 — Tag Edge Accessibility and Add Accessible Routing Mode
-- Added **accessibility attributes to graph edges**.
-- Extended **graph builder and pathfinding strategy** in a backward-compatible way.
-- Added **targeted tests** for graph and routing behavior.
-- Updated **Indoor Directions UI** to expose accessibility mode.
-
 ---
 
 ## Validation
