@@ -99,3 +99,12 @@ These issues were addressed within their respective pull requests and resolved b
 - **Description:** When a room is selected in the Indoor Maps view, the highlight persists when switching floors within the same building. However, the highlight disappears when switching to a different building or campus, resulting in inconsistent selection behavior.  
 - **Strategy:** Fix Later  
 - **Status:** Open
+
+
+## Sprint 5
+
+**Bug 5 – Room Tap Not Working**
+- **Issue:** Refer to GitHub issue [#275](https://github.com/Georges999/soen-390-project-Winter26/issues/275)
+- **Description:** In the Indoor Maps feature, tapping a room does not work on the first interaction unless "Get Directions" is selected first and the user is navigated to a different page.
+- **Strategy:** Fix Later
+- **Status:** Open
