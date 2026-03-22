@@ -267,7 +267,59 @@ Participants rated their experience using a google form after finishing their ta
 Overall, the results indicate that users were able to complete most tasks successfully, but improvements can be made to increase the visibility of certain features such as the **Next Class navigation option**.
 
 ## Analysis and actions
-To be Implemented in Sprint 5,6
+To be Implemented in Sprint 5,6             
+For sprint 5 which the main portion of the usability test was taken place. During this sprint the user size was expanded to 15 people. the characteristics of the users remain the same as sprint 3 and 4.        
+- **Age:** 18-25 years old
+- **Gender:** Mixed
+- **Technical Expertise:** Moderate familiarity with smartphones and mobile applications
+- **Experience with the Campus Guide app:** No prior experience with app.
+The participants are not necessarily from Concordia University, however their characteristics closely match the intended end-user of the application (Students who rely on mobile apps to navigate through campus).          
+The Analysis of Usability Testing results show that the Campus Guide application performs well in terms of `Explore the Campus Map`, `Navigate to another building (outdoor)`, and `Find nearby outdoor points of interest`, but still presents several challenges in `Find directions to the next class` and `Locate a room using indoor directions`.      
+
+### Learnability 
+The new rating of the learnability of the Campus Guide application is ``. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own. However there is some inconsistencies for some features. After careful review of the tests performed by **Lookback** and the notes taken while the users where performing different tasks, the results show the following:       
+
+1. Explore the campus map ->
+ 2. Navigate to another building (outdoor) ->
+ 3. Find directions to the next class ->
+ 4. Locate a room using indoor directions ->
+ 5. Find nearby outdoor points of interest ->
+
+The observations suggest that:  
+- Tasks involving outdoor navigation and finding point of interest are easy for users to learn and complete on their own. The layout is user friendly and not challenging.           
+- Tasks that advanced indoor features had lower success rates. Users struggles to learn the UI layout of the indoor navigation of the app. There were multiple issues with completing the task regarding finding the class with the two layer search layout. 
+
+### Efficiency
+
+During the tests the time taken to complete each task was calculated using **Lookback** we considered tasks that would take longer for a user to complete, has a difficult layout for the users and needs adjustment in order for the app to be more successful and adopt to more users and their needs.   
+
+ 1. Explore the campus map ->
+ 2. Navigate to another building (outdoor) ->
+ 3. Find directions to the next class ->
+ 4. Locate a room using indoor directions ->
+ 5. Find nearby outdoor points of interest ->
+
+The observations suggest that:   
+- Users find it easy to navigate through the map and the outdoor direction they are looking for. It indicated that the layout of these features help the users to finish their intended tasks faster.
+- For indoor navigation and class routing features, the high task completion time for the relevant features show that users were struggling using the app.
+
+### Error Frequency
+During the observations, we considered how many time users would make a mistake before they are able to complete the task correctly. That is how frequent it is for a user to click on wrong buttons before they find the correct button for the functionality they're looking for.     
+
+ 1. Explore the campus map ->
+ 2. Navigate to another building (outdoor) ->
+ 3. Find directions to the next class ->
+ 4. Locate a room using indoor directions ->
+ 5. Find nearby outdoor points of interest ->
+
+The observations suggest that: 
+- Users would tap on incorrect buttons before reaching the `get navigation` button for the indoor navigation. 
+- Users were confused about the `i` button on the main map about the point of interests 
+- Users would tap on most of the button on the indoor navigation page after choosing classes that are on different floors and struggles with finding the path using stairs and elevators. 
+
+### Help requests
+
+
 ***
 
 # Metrics
