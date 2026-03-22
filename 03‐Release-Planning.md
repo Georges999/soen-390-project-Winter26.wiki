@@ -312,6 +312,7 @@ Total story points completed: 87
 The goal of the next sprint is to address usability issues and refine the overall application now that all core features have been completed. The focus will be on improving user experience, ensuring consistency across components, and resolving any remaining friction points, with particular attention given to enhancing the indoor navigation feature.
 
 **Focus Areas**
+
 -Improve UI accessibility (e.g., POI button placement)
 -Simplify indoor navigation instructions
 -Fix multi-floor navigation logic
