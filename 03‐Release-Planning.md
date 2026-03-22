@@ -289,19 +289,19 @@ Deliver the **Indoor Routing Engine** and **Nearest POIs**, covering building-to
 
 | Story ID | Description | SP | Status |
 |---|---|---:|---|
-| [US 5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/29) | Multi-Floor Indoor Routing | 8 | Planned |
-| [US 5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/250) | Indoor directions from SGW to Loyola and vice versa. | 8 | Planned |
+| [US 5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/29) | Multi-Floor Indoor Routing | 8 | Done |
+| [US 5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/250) | Indoor directions from SGW to Loyola and vice versa. | 8 | Done |
 | [US 6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/240) | Discover Nearby Outdoor POIs | 8 | Done |
 | [US 6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/241) | Get Directions to a POI | 5 | Done |
 
 **Sprint 5 - Infra Summary**
 
-Infrastructure work this sprint focused on addressing critical bugs and improving overall system stability across the application. Key fixes included resolving authentication issues in the calendar integration, correcting inconsistencies in room node highlighting across buildings and floors, and implementing proper error handling for invalid building searches. Additional UI improvements addressed layout overflow issues that caused amenities to be partially hidden. The sprint also included code refactoring efforts to separate UI logic from business logic, improving maintainability and testability of the codebase. A total of 10 story points were completed during this sprint for infrastructure tasks.
+Infrastructure work this sprint focused on addressing critical bugs and improving overall system stability across the application. Key fixes included resolving authentication issues in the calendar integration, correcting inconsistencies in room node highlighting across buildings and floors, and implementing proper error handling for invalid building searches. Additional UI improvements addressed layout overflow issues that caused amenities to be partially hidden. The sprint also included code refactoring efforts to separate UI logic from business logic, improving maintainability and testability of the codebase. A total of 8 story points were completed during this sprint for infrastructure tasks.
 
 
 
 **Sprint 5 - Burndown Chart**
-Total story points completed: 87
+Total story points completed: 85
 
 ## Sprint 6 Planning 
 
