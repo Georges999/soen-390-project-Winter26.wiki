@@ -318,6 +318,26 @@ The observations suggest that:
 - Users would tap on most of the button on the indoor navigation page after choosing classes that are on different floors and struggles with finding the path using stairs and elevators. 
 
 ### Help requests
+During the observations and using the `think-aloud` method, the questions of the users were recorded and then used as a metric to evaluate if the layout is difficult for the users to navigate through that feature. 
+
+ 1. Explore the campus map ->
+ 2. Navigate to another building (outdoor) ->
+ 3. Find directions to the next class ->
+ 4. Locate a room using indoor directions ->
+ 5. Find nearby outdoor points of interest ->
+
+The observations suggest that:    
+- Users find it natural to use the campus navigation and outdoor directions.   
+- Users find it less natural to use the indoor navigation related features. The number of questions the users asked while performing indoor navigation related tasks was noticeably higher than other tasks. The questions they asked were mostly **What should I do next?**, **How can I find what I was looking for?**, and **How does the hierarchy work?**.         
+
+### User satisfaction 
+This part was evaluated based on the post test google form that was filled by the users. 
+
+ 1. Explore the campus map ->
+ 2. Navigate to another building (outdoor) ->
+ 3. Find directions to the next class ->
+ 4. Locate a room using indoor directions ->
+ 5. Find nearby outdoor points of interest ->
 
 
 ***
