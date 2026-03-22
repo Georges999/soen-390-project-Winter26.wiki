@@ -314,14 +314,23 @@ The goal of the next sprint is to address usability issues and refine the overal
 **Focus Areas**
 
 -Improve UI accessibility (e.g., POI button placement)
+
 -Simplify indoor navigation instructions
+
 -Fix multi-floor navigation logic
+
 -Improve floor transition guidance
+
 -Align indoor and outdoor navigation flows
+
 -Standardize icons and visual elements
+
 -Streamline search and navigation flow
+
 -Fix room tap interaction issues
+
 -Reduce cognitive load in the UI
+
 -Improve overall system consistency
 
 **Planned User Stories / Tasks**
