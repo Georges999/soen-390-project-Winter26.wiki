@@ -482,7 +482,7 @@ These are coding errors that may lead to unexpected behavior at runtime.
 - Potential race conditions in state updates
 
 **Action Plan:**
-- **Sprint 5:** Fix remaining reliability issues in secondary components, most issues were prop validation issues, which are simple to fix.
+- **Sprint 6:** Fix remaining reliability issues in secondary components, most issues were prop validation issues, which are simple to fix.
 
 ---
 
@@ -497,7 +497,7 @@ These are issues that make the code harder to understand and maintain.
 
 **Action Plan:**
 - **Ongoing:** Address code smells during regular code reviews
-- **Sprint 5:** Refactor complex functions identified by SonarQube
+- **Sprint 6:** Refactor complex functions identified by SonarQube
 - Add documentation to public functions and components.
 
 ---
@@ -513,9 +513,8 @@ These are issues that make the code harder to understand and maintain.
 
 | Priority | Issue Type | Count | Target Sprint |
 |----------|-----------|-------|---------------|
-| High | Test Coverage | 90%+ | Sprint 5 |
+| High | Test Coverage | 90%+ | Sprint 6 |
 | Medium| Code Smells | 59| Ongoing |
-| Medium| Address Security Hotspot| 1 | Sprint 5|
 
 ---
 
