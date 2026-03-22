@@ -291,8 +291,8 @@ Deliver the **Indoor Routing Engine** and **Nearest POIs**, covering building-to
 |---|---|---:|---|
 | [US 5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/29) | Multi-Floor Indoor Routing | 8 | Planned |
 | [US 5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/250) | Indoor directions from SGW to Loyola and vice versa. | 8 | Planned |
-| [US 6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/240) | Discover Nearby Outdoor POIs | 8 | Planned |
-| [US 6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/241) | Get Directions to a POI | 5 | Planned |
+| [US 6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/240) | Discover Nearby Outdoor POIs | 8 | Done |
+| [US 6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/241) | Get Directions to a POI | 5 | Done |
 
 **Sprint 5 - Infra Summary**
 
