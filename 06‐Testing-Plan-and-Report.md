@@ -348,8 +348,12 @@ After evaluating the usability testing, the team decided to improve some layouts
 We added the parts that can be improved during sprint 6 as new issues and planned them to be done as final touch ups to make our app more user-friendly and efficient.     
 These changes are crucial for our app usability and efficiency for users to encourage them to actually use the application. 
 The new issues are: 
-
-
+[USABILITY-Improvement for indoor search layout](https://github.com/Georges999/soen-390-project-Winter26/issues/281)
+[USABILITY-Improving the map instructions for icons shown on the indoor feature](https://github.com/Georges999/soen-390-project-Winter26/issues/282)
+[USABILITY-Improving integration between indoor and outdoor navigation flows](https://github.com/Georges999/soen-390-project-Winter26/issues/283)
+[USABILITY-Fix incorrect multi-floor navigation behavior and improve floor transition guidance](https://github.com/Georges999/soen-390-project-Winter26/issues/284)
+[USABILITY-Reduce redundant step-by-step instructions in indoor navigation](https://github.com/Georges999/soen-390-project-Winter26/issues/285)
+[USABILITY-Improve placement of POI button for better accessibility](https://github.com/Georges999/soen-390-project-Winter26/issues/286)
 ***
 
 # Metrics
