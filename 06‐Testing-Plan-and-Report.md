@@ -347,7 +347,8 @@ The observations suggest that:
 After evaluating the usability testing, the team decided to improve some layouts regarding the application. These changes are mostly related to the indoor navigation page. 
 We added the parts that can be improved during sprint 6 as new issues and planned them to be done as final touch ups to make our app more user-friendly and efficient.     
 These changes are crucial for our app usability and efficiency for users to encourage them to actually use the application. 
-The new issues are: 
+The new issues are:         
+
 [USABILITY-Improvement for indoor search layout](https://github.com/Georges999/soen-390-project-Winter26/issues/281)          
 
 [USABILITY-Improving the map instructions for icons shown on the indoor feature](https://github.com/Georges999/soen-390-project-Winter26/issues/282)        
