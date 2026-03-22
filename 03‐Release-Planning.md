@@ -266,7 +266,7 @@ Infrastructure work this sprint focused on building the graph data structures ne
 <img width="1000" height="600" alt="burndown_sprint4" src="https://github.com/user-attachments/assets/023697a0-9c79-4225-946e-ef4ba56c541b" />
 
 
-## Sprint 5 Planning
+## Sprint 5 
 
 **Sprint Duration** Mar 9 – Mar 22
 
@@ -302,3 +302,35 @@ Infrastructure work this sprint focused on addressing critical bugs and improvin
 
 **Sprint 5 - Burndown Chart**
 Total story points completed: 87
+
+## Sprint 6 Planning 
+
+**Sprint Duration** Mar 23 – Apr 5
+
+**Sprint Goal**
+
+The goal of the next sprint is to address usability issues and refine the overall application now that all core features have been completed. The focus will be on improving user experience, ensuring consistency across components, and resolving any remaining friction points, with particular attention given to enhancing the indoor navigation feature.
+
+**Focus Areas**
+-Improve UI accessibility (e.g., POI button placement)
+-Simplify indoor navigation instructions
+-Fix multi-floor navigation logic
+-Improve floor transition guidance
+-Align indoor and outdoor navigation flows
+-Standardize icons and visual elements
+-Streamline search and navigation flow
+-Fix room tap interaction issues
+-Reduce cognitive load in the UI
+-Improve overall system consistency
+
+**Planned User Stories / Tasks**
+All planned user stories have been completed in previous sprints. This sprint is focused entirely on infrastructure work, including bug fixes, usability improvements, and code refactoring.
+
+
+**Sprint 6 - Infra Summary**
+
+
+
+
+**Sprint 6 - Burndown Chart**
+Total story points completed: X
