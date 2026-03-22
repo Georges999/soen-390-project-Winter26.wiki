@@ -339,6 +339,16 @@ This part was evaluated based on the post test google form that was filled by th
  4. Locate a room using indoor directions ->
  5. Find nearby outdoor points of interest ->
 
+The observations suggest that:
+- Users are satisfied with most of the features and only struggled with some UI layout.
+
+--- 
+
+After evaluating the usability testing, the team decided to improve some layouts regarding the application. These changes are mostly related to the indoor navigation page. 
+We added the parts that can be improved during sprint 6 as new issues and planned them to be done as final touch ups to make our app more user-friendly and efficient.     
+These changes are crucial for our app usability and efficiency for users to encourage them to actually use the application. 
+The new issues are: 
+
 
 ***
 
