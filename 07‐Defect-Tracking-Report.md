@@ -103,6 +103,8 @@ These issues were addressed within their respective pull requests and resolved b
 
 ## Sprint 5
 
+Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and Ana Rostam
+
 **Bug 5 – Room Tap Not Working**
 - **Issue:** Refer to GitHub issue [#275](https://github.com/Georges999/soen-390-project-Winter26/issues/275)
 - **Description:** In the Indoor Maps feature, tapping a room does not work on the first interaction unless "Get Directions" is selected first and the user is navigated to a different page.
