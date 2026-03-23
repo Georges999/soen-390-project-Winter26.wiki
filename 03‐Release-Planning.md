@@ -296,12 +296,12 @@ Deliver the **Indoor Routing Engine** and **Nearest POIs**, covering building-to
 
 **Sprint 5 - Infra Summary**
 
-Infrastructure work this sprint focused on addressing critical bugs and improving overall system stability across the application. Key fixes included resolving authentication issues in the calendar integration, correcting inconsistencies in room node highlighting across buildings and floors, and implementing proper error handling for invalid building searches. Additional UI improvements addressed layout overflow issues that caused amenities to be partially hidden. The sprint also included code refactoring efforts to separate UI logic from business logic, improving maintainability and testability of the codebase. A total of 8 story points were completed during this sprint for infrastructure tasks.
+Infrastructure work this sprint focused on addressing critical bugs and improving overall system stability across the application. Key fixes included resolving authentication issues in the calendar integration, correcting inconsistencies in room node highlighting across buildings and floors, and implementing proper error handling for invalid building searches. Additional UI improvements addressed layout overflow issues that caused amenities to be partially hidden. The sprint also included code refactoring efforts to separate UI logic from business logic, improving maintainability and testability of the codebase. A total of 7 story points were completed during this sprint for infrastructure tasks.
 
 
 
 **Sprint 5 - Burndown Chart**
-Total story points completed: 85
+Total story points completed: 84
 
 ## Sprint 6 Planning 
 
