@@ -117,8 +117,8 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Strategy:** Fix Later
 - **Status:** Open
 
-**Bug 6 – No Default Location for Indoor Navigation**
+**Bug 7 – No Default Location for Indoor Navigation**
 - **Issue:** Refer to GitHub issue [#293](https://github.com/Georges999/soen-390-project-Winter26/issues/293)
-- **Description:** In the Indoor Maps feature, when a user opens Indoor Navigation without a previously set location, no default start location is provided and the user is given no guidance on how to set one, leaving navigation in an incomplete state.
+- **Description:** In the Indoor Maps feature, when a user opens Indoor Navigation and selects a room, no default start location is provided and the user is given no guidance on setting one.
 - **Strategy:** Fix Later
 - **Status:** Open
