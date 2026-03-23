@@ -15,7 +15,7 @@ For **Sprint 2**, no refactoring activity was recorded.
 
 # Sprint 3 Refactoring Report - MapScreen Refactor
 
-**Overview** : The MapScreen component was refactored from a large, multi-responsibility screen into a modular and maintainable architecture composed of utility modules, UI components, custom hooks, and routing strategies.
+**Overview**: The MapScreen component was refactored from a large, multi-responsibility screen into a modular and maintainable architecture composed of utility modules, UI components, custom hooks, and routing strategies.
 
 **Goals**
 * Improve readability and separation of concerns
@@ -133,7 +133,7 @@ The codebase is now:
 
 # Sprint 4 Refactoring Report 
 
-**Overview** : This sprint's refactoring activity focused on improving code maintainability and increasing automated test coverage without altering runtime behaviour. It included extracting presentation logic from MapScreen, removing a duplicated conditional code smell in the routing strategy layer, and expanding unit test coverage for both routing strategies and Google OAuth authentication flows.
+**Overview**: This sprint's refactoring activity focused on improving code maintainability and increasing automated test coverage without altering runtime behaviour. It included extracting presentation logic from MapScreen, removing a duplicated conditional code smell in the routing strategy layer, and expanding unit test coverage for both routing strategies and Google OAuth authentication flows.
 
 **Goals**
 * Reduce component complexity and improve readability
@@ -241,3 +241,126 @@ This sprint improved both code structure and automated testing reliability. Auto
 |Component Extraction|[Commit 2](https://github.com/Georges999/soen-390-project-Winter26/pull/215/changes/dd2f64f9bd7105df7a0ce85c0482508388c23ffe)|
 |Remove Duplicate Conditional (Code Smell Cleanup)|[Commit 3](https://github.com/Georges999/soen-390-project-Winter26/pull/221/changes/9950911e5ed68aead8086aa9b010e8f9f98bc6a5)|
 |Test Coverage Expansion|[Commit 4](https://github.com/Georges999/soen-390-project-Winter26/pull/221/changes/6b8a39c7f4a033d7353ef03296b28e25f2260d16)|
+
+
+# Sprint 5 Refactoring Report — MapScreen Decomposition into Routing Hooks
+
+**Overview**: MapScreen component refactoring was applied by extracting routing-related logic into a dedicated hook module. The goal was to eliminate the “God Class” pattern of the class that held too many responsibilities by separating UI rendering from routing domain logic, side effects, and action handlers.
+
+**Goals**
+* Reduce complexity/responsibility of MapScreen
+* Improve separation between UI, domain logic, and side effects
+* Increase testability of routing behavior
+* Reduce coupling and overall regression risks
+
+**Result**: MapScreen was transformed into a presentation-focused component/screen class, while routing logic was centralized into a modular hook.
+
+
+_**Phase 1 — Extract Hook Scaffold**_
+- Commit: [useMapRoutingController for derived routing value](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/2c71cd36b70f5a3c52df521a73920ec21ff7055e)
+- Related Pull Request: [Refactoring sprint 5 - route logic, side-effects, and actions moved into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/271)
+
+**Description**: A new hook useMapRoutingController was introduced to begin separating routing logic from MapScreen.
+
+**Extracted Logic**: _isCrossCampusTrip, directionsMode, shuttleRouting_
+
+**Refactoring Types**
+* Hook extraction
+* Separated Concerns
+* Behaviour preserving code refactor
+
+**Impact**
+* Introduced clear boundary between UI and routing logic
+* Low risk code change
+
+_**Phase 2 — Extract Routing Strategy & Computation**_
+- Commit:￼[move routing strategy calculation into routing controller](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/8763b9b0435dd686e29669b5ad1f2ec26b33f51b)
+- Related Pull Request: [Refactoring sprint 5 - route logic, side-effects, and actions moved into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/271)
+
+**Description**: Routing strategy selection and route computation (getRoutingStrategy, getRoute) were moved out of MapScreen.
+
+**Extracted Logic**: strategy selection, route computation & output normalization
+
+**Refactoring Types**
+* Function Extraction
+* Separate Domain Logic from UI
+
+**Impact**
+* Removed routing decision logic out of MapScreen
+* Simplified the screen class by reducing the amount of inlined computation
+* Centralized routing behaviour -> The rules and logic route selection, processing, and actions are managed in a single routing controller module instead of being distributed across the UI component
+
+**_Phase 3 — Extract Routing Side Effects_**
+- Commit: [routing side effects moved out of mapscreen into map routing controller hook](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/0f4fdda6b3754675c8afa5eb4df839151dea5a41)
+- Related Pull Request: [Refactoring sprint 5 - route logic, side-effects, and actions moved into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/271)
+
+**Description**: multiple useEffect blocks were removed from MapScreen and centralized in a controller hook.
+
+**Extracted Effects**:
+_* Directions panel visibility/reset_
+_* Simulation-based transit menu collapse_
+_* Travel mode fallback logic_
+_* Follow-user/center map camera behaviourr_
+_* Auto-fit route (fitToCoordinates)_
+
+**Refactoring Types**
+* Logic extraction
+* Separation & grouping of side effects
+
+**Impact**
+* Reduced # of useEffect blocks in MapScreen
+* Clearer structure for handling side effects -> Easier to understand when and how they are triggered
+
+_**Phase 4 — Extract Routing Actions (Handlers)**_
+- Commit: [routing action handlers moved into hook](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/305f23f90d5ef111bcd13c8b34c44caaf8645500)
+- Related Pull Request: [Refactoring sprint 5 - route logic, side-effects, and actions moved into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/271)
+
+**Description**: Routing-related handlers were moved into useMapRoutingActions, including navigation and simulation controls.
+
+**Extracted Handlers:** _handleGoPress (navigation start, speech, map fit/center), handleSimulatePress (simulation toggle)_
+
+**Refactoring Types**
+* Extracted routing action handlers
+* Decoupled UI event handling from routing logic -> therefore keeping MapScreen focused on rendering
+* Modularization: grouped actions into reusable module with a clear interface for the screen to consume
+
+**Impact**
+* Removed routing business logic from UI event handlers
+* Centralized actions within a reusable hook module
+* Simplified MapScreen & improved maintainability
+
+_**Phase 5 — Parameter Object Refactor After PR Review**_
+
+- Commit: [refactor group routing side-effect hook params](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/51af7cb9d97242b69f6a8c390e7fecc3f6745067)
+- Related Pull Request: [Refactoring sprint 5 - route logic, side-effects, and actions moved into hooks](https://github.com/Georges999/soen-390-project-Winter26/pull/271)
+
+**Description:**
+After a reviewer's feedback, the hook call interface was simplified by replacing a long flat parameter list with grouped/bundled parameter objects. This helped reduce call-site noise and made the API easier to read and extend.
+
+**Refactoring Types**
+* Introduce Parameter Object
+* Improve API readability
+* Maintainability refactor while preserving behaviour
+
+**Impact**
+* Lower cognitive load when reading hook calls
+* Easier to add new inputs without expanding redundant long argument lists
+* Clear separation of related data passed to hooks
+
+**Overall Result**
+
+The MapScreen component effectively refactored from a multi-responsibility “God component” into a modular architecture composed of:
+* Routing controller hook (_useMapRoutingController_)
+* Side-effect hook (_useMapRoutingSideEffects_)
+* Action handler hook (_useMapRoutingActions_)
+-> **Resulting in a UI-focused MapScreen**
+
+|Refactoring Type|Commit|
+|----------------|------|
+|Hook Foundation/skeleton|[Commit 1](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/2c71cd36b70f5a3c52df521a73920ec21ff7055e)|
+|Routing Strategy + Route Computation extracted|[Commit 2](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/8763b9b0435dd686e29669b5ad1f2ec26b33f51b)|
+|Routing Side Effects|[Commit 3](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/0f4fdda6b3754675c8afa5eb4df839151dea5a41)|
+|Routing Action Handlers|[Commit 4](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/305f23f90d5ef111bcd13c8b34c44caaf8645500)|
+|Testability Improvement: useMapRoutingController unit tests|[Commit 5](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/65a8bbce9503680f4550f39d50d4458299c7ca64)|
+|Parameter Objects instead of long parameter args|[Commit 5](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/51af7cb9d97242b69f6a8c390e7fecc3f6745067)|
+
