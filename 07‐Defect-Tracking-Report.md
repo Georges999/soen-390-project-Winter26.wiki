@@ -140,3 +140,9 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Description:** In the Map view, when the directions panel is open and the user taps the POI button, the Outdoor POIs panel renders on top of the directions panel, causing both to overlap simultaneously.
 - **Strategy:** Fix Later
 - **Status:** Open
+
+**Bug 10 – Sunday Missing from Calendar Week View**
+- **Issue:** Refer to GitHub issue [#298](https://github.com/Georges999/soen-390-project-Winter26/issues/298)
+- **Description:** In the Calendar view, Sunday is not rendered in the week day strip, leaving users unable to view or select events scheduled on Sundays.
+- **Strategy:** Fix Later
+- **Status:** Open
