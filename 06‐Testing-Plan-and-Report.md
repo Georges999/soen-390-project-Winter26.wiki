@@ -397,7 +397,12 @@ These improvements aim to:
 - enhance interaction efficiency  
 - increase overall user satisfaction  
 
-Ultimately, these changes are critical to delivering a more intuitive and reliable user experience.
+Ult
+<img width="1429" height="3400" alt="combined" src="https://github.com/user-attachments/assets/63334a01-28eb-4852-990e-7b9bac988f19" />
+imately, these changes are critical to delivering a more intuitive and reliable user experience.
+
+### Index 
+
 ***
 
 # Metrics
