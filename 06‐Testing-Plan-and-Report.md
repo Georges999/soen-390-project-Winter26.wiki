@@ -119,8 +119,8 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * [US 4.6 - Implement building & floor selector UI + state](https://github.com/Georges999/soen-390-project-Winter26/issues/23)
 * [US 4.7 - Implement room search + suggestion list](https://github.com/Georges999/soen-390-project-Winter26/issues/24)
 * [US 4.8 - Highlight selected room on indoor map](https://github.com/Georges999/soen-390-project-Winter26/issues/25)
-* [US 6.1 - Outdoor POIs Panel Display](https://github.com/Georges999/soen-390-project-Winter26/issues/247)
-* [US 6.2 - POI Directions Flow](https://github.com/Georges999/soen-390-project-Winter26/issues/235)
+* [US 6.1 - Discover Nearby Outdoor POIs](https://github.com/Georges999/soen-390-project-Winter26/issues/240)
+* [US 6.2 - Get Directions to a POI](https://github.com/Georges999/soen-390-project-Winter26/issues/241)
 
 Links to [AT1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)     
 
@@ -189,6 +189,13 @@ Links to [AT4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/
 
 Links to [AT4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/179)
 ![AT4 8](https://github.com/user-attachments/assets/f62cd2d7-14f2-449f-be3f-0e7cede1c397)
+
+Links to [AT6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/247)
+![at6 1-ezgif com-optimize](https://github.com/user-attachments/assets/7280c761-b3fb-4346-be19-46db622d8da5)
+
+Links to [AT6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/235)
+![6 2-ezgif com-optimize](https://github.com/user-attachments/assets/de57d074-3487-46a6-97c1-73bfa1bff22f)
+
 
 ***
 # Usability Testing    
