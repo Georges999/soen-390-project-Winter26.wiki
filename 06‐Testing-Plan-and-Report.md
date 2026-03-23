@@ -139,6 +139,10 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * **+5.00% line coverage** (91.77% → 96.77%)
 * All tests passing (839/839)
 
+<img width="867" height="715" alt="image" src="https://github.com/user-attachments/assets/296620b1-3d95-4d6b-8667-57ffcccb7710" />
+<img width="925" height="253" alt="image" src="https://github.com/user-attachments/assets/9d085bc4-1d6a-4b3d-92ff-8af610e08615" />
+
+
 ***
 
 # Acceptance Testing Gifs
