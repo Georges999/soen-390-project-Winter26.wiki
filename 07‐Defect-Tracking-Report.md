@@ -113,8 +113,12 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 
 **Bug 6 – Cannot unselect room**
 - **Issue:** Refer to GitHub issue [#291](https://github.com/Georges999/soen-390-project-Winter26/issues/291)
-- **Description:** In the Indoor Maps feature, at first when a user selects a room, they cannot unselect it unless they switch to a different page/view then it is unselected by default.. So there is no accurate way to delete one's choice.
+- **Description:** In the Indoor Maps feature, at first when a user selects a room, they cannot unselect it unless they switch to a different page/view then it is unselected by default. So there is no accurate way to delete one's choice.
 - **Strategy:** Fix Later
 - **Status:** Open
 
-
+**Bug 6 – No Default Location for Indoor Navigation**
+- **Issue:** Refer to GitHub issue [#293](https://github.com/Georges999/soen-390-project-Winter26/issues/293)
+- **Description:** In the Indoor Maps feature, when a user opens Indoor Navigation without a previously set location, no default start location is provided and the user is given no guidance on how to set one, leaving navigation in an incomplete state.
+- **Strategy:** Fix Later
+- **Status:** Open
