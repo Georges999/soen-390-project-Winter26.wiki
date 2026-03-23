@@ -110,3 +110,11 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Description:** In the Indoor Maps feature, tapping a room does not work on the first interaction unless "Get Directions" is selected first and the user is navigated to a different page.
 - **Strategy:** Fix Later
 - **Status:** Open
+
+**Bug 6 – Cannot unselect room**
+- **Issue:** Refer to GitHub issue [#291](https://github.com/Georges999/soen-390-project-Winter26/issues/291)
+- **Description:** In the Indoor Maps feature, at first when a user selects a room, they cannot unselect it unless they switch to a different page/view then it is unselected by default.. So there is no accurate way to delete one's choice.
+- **Strategy:** Fix Later
+- **Status:** Open
+
+
