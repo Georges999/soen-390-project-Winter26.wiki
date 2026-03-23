@@ -69,3 +69,14 @@ Working together on more difficult tasks helped us find solutions faster and red
 Do less of: Waiting too long to ask for clarification.
 Sometimes tasks were delayed because clarification was not requested early enough. Asking questions sooner will help avoid misunderstandings and keep work moving smoothly.
 
+# Sprint 5 Retrospective
+
+Keep doing: Maintaining consistent progress updates. Regular check-ins helped keep everyone aligned and made it easier to catch issues early before they became bigger problems.
+
+Start doing: Writing more targeted and actionable PR feedback. More specific comments (e.g., on structure, duplication, or edge cases) will improve code quality and make reviews more valuable.
+
+Stop doing: Overcomplicating test setups. Some tests chain multiple behaviors together, making them harder to read and maintain. Tests should stay focused on a single responsibility.
+
+Do more of: Refactoring for clarity and reuse. Extracting repeated patterns (like shared setup in tests) into helpers will reduce duplication and improve maintainability.
+
+Do less of: Relying on repeated manual setups across files. Rewriting the same logic (e.g., rendering components with similar props) increases noise and makes updates harder.
