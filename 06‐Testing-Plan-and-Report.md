@@ -365,11 +365,11 @@ This suggests that indoor navigation lacks **clear guidance, intuitive flow, and
 ### User satisfaction 
 This part was evaluated based on the post test google form that was filled by the users. 
 
- 1. Explore the campus map ->
- 2. Navigate to another building (outdoor) ->
- 3. Find directions to the next class ->
- 4. Locate a room using indoor directions ->
- 5. Find nearby outdoor points of interest ->
+ 1. Explore the campus map -> 4.8
+ 2. Navigate to another building (outdoor) -> 4.8
+ 3. Find directions to the next class -> 3.3
+ 4. Locate a room using indoor directions -> 2.8
+ 5. Find nearby outdoor points of interest -> 4.6
 
 The observations suggest that:
 - Users expressed high satisfaction with core features such as map exploration and outdoor navigation.  
