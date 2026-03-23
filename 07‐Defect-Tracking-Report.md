@@ -124,7 +124,13 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Status:** Open
 
 **Bug 8 – No Room Dropdown During Active Indoor Navigation**
-- **Issue:** Refer to GitHub issue [#TBD]
+- **Issue:** Refer to GitHub issue [#295](https://github.com/Georges999/soen-390-project-Winter26/issues/295)
 - **Description:** In the Indoor Maps feature, when a user is in an active indoor navigation session and searches for a different room, no dropdown with room options appears, making it impossible to change the destination without exiting navigation.
 - **Strategy:** Fix Later
+- **Status:** Open
+
+**Bug 9 – Walking Button Overlaps Room Search Dropdown**
+- **Issue:** Refer to GitHub issue [#296](https://github.com/Georges999/soen-390-project-Winter26/issues/296)
+- **Description:** In the Indoor Directions view, the "Walking" mode button overlaps the room search dropdown, obscuring some results and making them hard to select.
+- **Strategy:** Fix Now
 - **Status:** Open
