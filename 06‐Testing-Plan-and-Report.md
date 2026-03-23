@@ -119,6 +119,8 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * [US 4.6 - Implement building & floor selector UI + state](https://github.com/Georges999/soen-390-project-Winter26/issues/23)
 * [US 4.7 - Implement room search + suggestion list](https://github.com/Georges999/soen-390-project-Winter26/issues/24)
 * [US 4.8 - Highlight selected room on indoor map](https://github.com/Georges999/soen-390-project-Winter26/issues/25)
+* [US 6.1 - Outdoor POIs Panel Display](https://github.com/Georges999/soen-390-project-Winter26/issues/247)
+* [US 6.2 - POI Directions Flow](https://github.com/Georges999/soen-390-project-Winter26/issues/235)
 
 Links to [AT1.1](https://github.com/Georges999/soen-390-project-Winter26/issues/98)     
 
