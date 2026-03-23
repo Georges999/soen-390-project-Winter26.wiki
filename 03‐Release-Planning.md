@@ -303,6 +303,9 @@ Infrastructure work this sprint focused on addressing critical bugs and improvin
 **Sprint 5 - Burndown Chart**
 Total story points completed: 86
 
+![](https://raw.githubusercontent.com/Georges999/soen-390-project-Winter26/89b7c4ac9b24f4954a53c112b11f9ad5d3c6ab7b/data/burndown_sprint5.png)
+
+
 ## Sprint 6 Planning 
 
 **Sprint Duration** Mar 23 – Apr 5
