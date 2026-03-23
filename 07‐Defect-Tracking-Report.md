@@ -134,3 +134,9 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Description:** In the Indoor Directions view, the "Walking" mode button overlaps the room search dropdown, obscuring some results and making them hard to select.
 - **Strategy:** Fix Now
 - **Status:** Open
+
+**Bug 10 – POI Panel Overlaps Directions Panel**
+- **Issue:** Refer to GitHub issue [#297](https://github.com/Georges999/soen-390-project-Winter26/issues/297)
+- **Description:** In the Map view, when the directions panel is open and the user taps the POI button, the Outdoor POIs panel renders on top of the directions panel, causing both to overlap simultaneously.
+- **Strategy:** Fix Later
+- **Status:** Open
