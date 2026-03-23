@@ -337,7 +337,7 @@ However, it presents several challenges in:
 - **Locate a room using indoor directions**     
 
 ### Learnability 
-The new rating of the learnability of the Campus Guide application is **4.0/5**. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
+The new rating of the learnability of the Campus Guide application is **4.3/5**. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
 However there is some inconsistencies for some features. After careful review of the tests performed by **Lookback** and the notes taken while the users where performing different tasks, the results show the following:       
 
  1. Explore the campus map -> Very easy to learn
@@ -349,7 +349,9 @@ However there is some inconsistencies for some features. After careful review of
 The observations suggest that:  
 - Outdoor navigation and POI features are intuitive and require minimal learning effort.     
 - Indoor navigation features exhibit lower learnability due to unclear UI structure and interaction flow.      
-- The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
+- 
+<img width="1429" height="680" alt="github_combined" src="https://github.com/user-attachments/assets/2f8814ee-1b9b-48e0-9249-ef07598e522c" />
+The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
 
 
 ### Efficiency
