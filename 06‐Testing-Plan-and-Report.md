@@ -485,11 +485,22 @@ imately, these changes are critical to delivering a more intuitive and reliable 
 | Code Duplication | 1.0% | <5% | ✅ |
 
 
+***
+**Code Quality Metrics (Sprint 5)**
 
-**Lines of Code (Sprint 4)**
-- **Total Lines:** ~8,560
-- **Lines to Cover:** 1,800
-- **Files Analyzed:** 40
+| Metric | Current Value | Target | Status |
+|--------|--------------|--------|--------|
+| Quality Gate | Passed | Pass | ✅ |
+| Security Rating | A | A | ✅ |
+| Reliability Rating | A | B | ✅ |
+| Maintainability Rating | A | A | ✅ |
+| Test Coverage | 90.4% | 80% | ✅ |
+| Code Duplication | 0.3% | <5% | ✅ |
+
+***
+
+**Lines of Code (Sprint 5)**
+- **Total Lines:** ~14,000
 
 # Tools
 **Static Code Analysis**
@@ -559,6 +570,32 @@ imately, these changes are critical to delivering a more intuitive and reliable 
 - **Total Issues Found:** 76(17 bugs + 59 code smells)
 - 1 **Security Hotspot** detected.
 - **Test Coverage** improved from sprevious sprint up to 85.2% from 76.8%.
+
+***
+
+**SonarQube Analysis Results (Sprint 4)**
+
+
+**Analysis Date:** March 08, 2026  
+**Quality Gate Status:**  Passed
+
+| Metric | Value | Rating |
+|--------|-------|--------|
+| Security Issues | 0 | A |
+| Reliability Issues (Bugs) | 2| A |
+| Maintainability Issues (Code Smells) | 38| A |
+| Security Hotspots | 0 | A |
+| Test Coverage | 90.3 % | - |
+| Code Duplications | 0.3% | A |
+| Lines of Code Analyzed | 14,000+ | - |
+| Files Analyzed | 40 | - |
+
+**Summary**
+
+- **Total Issues Found:** 40(2 bugs + 38 code smells)
+- 0 **Security Hotspots** detected.
+- **Test Coverage** improved from sprevious sprint up to 90.3% from 85.2%.
+
 # Analysis and actions
 
 **Issues Summary**
@@ -569,8 +606,7 @@ These are coding errors that may lead to unexpected behavior at runtime.
 **Common Issues Identified:**
 - Unused variables and imports
 - Missing null/undefined checks
-- Improper error handling in async functions
-- Potential race conditions in state updates
+
 
 **Action Plan:**
 - **Sprint 6:** Fix remaining reliability issues in secondary components, most issues were prop validation issues, which are simple to fix.
@@ -589,14 +625,13 @@ These are issues that make the code harder to understand and maintain.
 **Action Plan:**
 - **Ongoing:** Address code smells during regular code reviews
 - **Sprint 6:** Refactor complex functions identified by SonarQube
-- Add documentation to public functions and components.
 
 ---
 
 **3.Test Coverage**
 
 **Action Plan:**
-- **Sprint 5:** Keep 80%+ test coverage for quality gate compliance, and try to increase to over 90%.
+- **Sprint 6:** Keep 90%+ test coverage for quality gate compliance.
 
 ---
 
@@ -605,7 +640,7 @@ These are issues that make the code harder to understand and maintain.
 | Priority | Issue Type | Count | Target Sprint |
 |----------|-----------|-------|---------------|
 | High | Test Coverage | 90%+ | Sprint 6 |
-| Medium| Code Smells | 59| Ongoing |
+| Medium| Code Smells | 38| Ongoing |
 
 ---
 
