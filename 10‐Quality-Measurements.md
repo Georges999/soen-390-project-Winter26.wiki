@@ -111,11 +111,11 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 
 
 ## Sprint 5:
-<img width="1378" height="508" alt="image" src="https://github.com/user-attachments/assets/0fe41dde-827b-4688-8d6d-21b4dc9350bb" />
+<img width="1374" height="537" alt="image" src="https://github.com/user-attachments/assets/346e1b2c-a382-4f6b-8df9-686d1a715266" />
 
-•	code size: 8.2k lines of code total.
+•	code size: 14k lines of code total.
 
-•	duplication: 0.9%
+•	duplication: 0.3%
 
 •	documentation coverage: 2.1% comments
 
@@ -123,16 +123,15 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 
 
 
-•       technical debt: Our debt is measured around 2h 49min according to the SonarCloud report, and we were able to reduce this debt from 3d previously by addressing the Maintainability and Reliability issues in this [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/204),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/205), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/207)
+•       technical debt: Our debt is measured around 4h 47min according to the SonarCloud report, and we were able to reduce this debt  by addressing the Maintainability and Reliability issues in this [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/299),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/290), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/289)
 
-<img width="297" height="305" alt="image" src="https://github.com/user-attachments/assets/1e603fac-46af-4a9d-9d8c-9649f695692f" />
-
+<img width="305" height="304" alt="image" src="https://github.com/user-attachments/assets/4fe4c1c4-93b5-4d91-b42a-860c1bfca201" />
 
 * Security hotspot: There is currently no outstanding security hotspots. The previous security hotspot of DOS regex was reviewed and addressed in this sprint.
 
 
 
-* code convention violations: We observed 37 convention violations, due to objects missing in props validation. These issues are simple, and will be addressed in the upcoming sprint to reduce most violations where possible.
+* code convention violations: We observed 38 convention violations. These issues are simple, and will be addressed in the upcoming sprint to reduce most violations where possible.
 
 A link to a SonarCloud report completed at the end of sprint 5, can be found here: 
 https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
