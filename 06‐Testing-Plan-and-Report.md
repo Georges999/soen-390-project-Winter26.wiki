@@ -15,7 +15,7 @@ Unit tests verify that individual components and functions work correctly in iso
 
 ## Test Coverage Report — Sprint 4
 
-## Summary
+**Summary**
 
 | Metric | Sprint 2 | Sprint 3 | Sprint 4 |
 |--------|----------|----------|----------|
@@ -23,13 +23,13 @@ Unit tests verify that individual components and functions work correctly in iso
 | Tests | 2 passed | 319 passed | **529 passed** |
 | Line Coverage | 29% (276/930) | 83% (778/930) | **91.77% (1484/1617)** |
 
-## Test Results (Sprint 4)
+**Test Results (Sprint 4)**
 
 - **Test Suites:** 38 passed, 38 total
 - **Tests:** 529 passed, 529 total
 - **Time:** ~4.5s
 
-## Coverage by Module
+**Coverage by Module**
 
 | Module | Statements | Branch | Functions | Lines |
 |--------|-----------|--------|-----------|-------|
@@ -47,9 +47,9 @@ Unit tests verify that individual components and functions work correctly in iso
 <img width="900" height="1000" alt="Screenshot 2026-03-08 at 20-03-53 Code Coverage Report - All Files" src="https://github.com/user-attachments/assets/170f8dd1-9d8a-4dde-a5f0-73c17d98504a" />
 
 
-## Changes Made
+**Changes Made**
 
-### 12 new test files added
+**12 new test files added**
 
 - `RouteOverlay.test.js` — Route overlay component tests
 - `indoorFloorData.test.js` — Indoor floor data module tests
@@ -66,7 +66,7 @@ Unit tests verify that individual components and functions work correctly in iso
 
 6 existing test files updated with additional assertions and alignment fixes.
 
-### 13 new source files added
+**13 new source files added**
 
 - `IndoorMapScreen.js` — Full indoor map viewer with search, campus toggle, building/floor selectors, room highlight
 - `IndoorDirectionsScreen.js` — Walking directions with A* pathfinding, SVG route overlay, step-by-step navigation
@@ -78,7 +78,7 @@ Unit tests verify that individual components and functions work correctly in iso
 - `RouteOverlay.js` — Extracted route drawing component
 - `MapScreen.styles.js` — Extracted MapScreen styles
 
-## Key improvements and test coverage over Sprint 3
+**Key improvements and test coverage over Sprint 3**
 
 - **+12 test suites** (26 → 38)
 - **+210 tests** (319 → 529)
