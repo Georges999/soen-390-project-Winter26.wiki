@@ -2,7 +2,7 @@
 
 When submitting a bug, make sure the report includes all relevant details (steps to reproduce, expected behavior, actual behavior, and screenshots or logs if available).
 
----
+--- 
 
 # Bug Handling Approaches
 
