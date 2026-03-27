@@ -25,29 +25,6 @@ Going forward in the next sprint, we will focus on making our PRs smaller in siz
 | PR [#220](https://github.com/Georges999/soen-390-project-Winter26/pull/220) | Implement Room Highlight logic on IndoorMap | During the review, discussions focused on the code structure and maintainability of the indoor navigation implementation. Reviewers examined the organization of the routing logic and suggested improving readability by separating responsibilities across smaller modules. Potential risks related to complex logic and long functions were highlighted. | The author updated the implementation by cleaning up the structure of the affected files and improving code organization to make the routing logic easier ti maintain and extend. After these improvements were addressed, the pull request was approved and merged. |
 
 
-
-
-
-
-
-
-
-### Sprint 3
-
-[Fix: Map shows route when opening directions from Calendar or Next Class](https://github.com/Georges999/soen-390-project-Winter26/pull/184)
-
-[extracted useEffects and design pattern from MapScreen
-](https://github.com/Georges999/soen-390-project-Winter26/pull/115)
-
-[Ci pipeline changes](https://github.com/Georges999/soen-390-project-Winter26/pull/110)
-
-[UI tests](https://github.com/Georges999/soen-390-project-Winter26/pull/116)
-
-[PR for the Google Calendar Authentication Integration](https://github.com/Georges999/soen-390-project-Winter26/pull/112)
-
-
-
-
 # Release 3  
 
 | Pull Request | Description / Feature | Issues Discussed During Review | Resolution |
