@@ -13,7 +13,7 @@ Unit tests verify that individual components and functions work correctly in iso
 
 **Test Coverage**
 
-## Test Coverage Report — Sprint 4
+## Test Coverage Report - Sprint 4
 
 **Summary**
 
