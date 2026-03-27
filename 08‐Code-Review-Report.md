@@ -49,4 +49,6 @@ Going forward in the next sprint, we will focus on making our PRs smaller in siz
 
 
 # Release 3  
-..
+
+| Pull Request | Description / Feature | Issues Discussed During Review | Resolution |
+|---------------|----------------------|--------------------------------|------------|
