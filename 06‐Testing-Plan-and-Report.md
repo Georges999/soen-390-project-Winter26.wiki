@@ -245,7 +245,8 @@ Links to [AT6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/
 
 ***
 # Usability Testing    
-## Metrics
+**Metrics**
+
 The objective of this usability testing is to evaluate:
 - **Learnability**: Can new users complete tasks easily?
 - **Efficiency**: How long does it take a user to complete a task?
@@ -261,7 +262,7 @@ The testing focuses on core features of the Campus Guide application:
 5. Indoor directions 
 6. Outdoor Points of interest 
 
-## Tools
+**Tools**
 | Tool | Primary Research Type | Data Collected | Mobile Support (iOS/Android) | In-Person Testing Suitability | Subscription | Setup & Technical Effort | Strengths for Campus Guide | Limitations | 
 |------|----------------------|----------------|-----------------------------------------|------------------------------|-------------------|-------------------------|----------------------------|----------------|
 | **Maze** | Unmoderated task-based usability testing | Task success rate, time-on-task, misclicks, navigation paths, drop-off points | iOS & Android | ⭐⭐ Moderate (users follow shared tasks while observed) | Free Tier (1 active study at a time, limited responses) | Low | Provides quantitative task metrics for search and navigation flows | No audio/video capture, limited qualitative feedback | 
@@ -279,7 +280,8 @@ This combination provides both behavioral data and subjective user feedback, and
 For using Lookback this link is required for participants to start the session [Lookback-participate-Link](https://participate.lookback.io/Vpj6MC)          
 This is the Link to our Google Questionnaire: [GoogleForm-CampusGuide](https://docs.google.com/forms/d/e/1FAIpQLSc7BxlYChrg-j8rX7lD_X7hEMEpF3HwVlYQhs0FK5R3L5zlRA/viewform?usp=publish-editor)    
 
-## User Group Characteristics
+**User Group Characteristics**
+
 The usability test for sprint 3 and 4 involved **5 participants**. We chose university students who are familiar with mobile apps and frequently use them. The participant had no prior experience with the Campus Guide App, which ensured the test measured first-time usability and learnability.
 The characteristics of the participants are:
 - **Age:** 18-25 years old
@@ -297,7 +299,7 @@ Screen recordings and think aloud comments were used to analyze user behavior du
 ## Test Results
 A set of predefined tasks was given to users to perform while using the Campus Guide app. Each session was recorded using **Lookback**, allowing observation of user interactions and think-aloud comments. After completing the tasks, participants filled out a Google Forms questionnaire to provide feedback on usability and satisfaction.
 
-### Task Completion Results
+**Task Completion Results**
 
 | Task | Description | Success Rate | Average Completion Time | Observed Issues |
 |-----|-------------|-------------|------------------------|----------------|
@@ -307,7 +309,7 @@ A set of predefined tasks was given to users to perform while using the Campus G
 | Task 4 | Locate a room using indoor directions | 3/5 | 50 seconds | Some users found it difficult to find the indoor search interface |
 | Task 5 | Find nearby outdoor points of interest (Planned for sprint5)| - | - | - |
 
-### User Satisfaction Results
+**User Satisfaction Results**
 
 Participants rated their experience using a google form after finishing their tasks. The results are summarized below.
 
@@ -336,7 +338,8 @@ However, it presents several challenges in:
 - **Find directions to the next class**  
 - **Locate a room using indoor directions**     
 
-### Learnability 
+**Learnability**
+
 The new rating of the learnability of the Campus Guide application is **4.3/5**. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
 However there is some inconsistencies for some features. After careful review of the tests performed by **Lookback** and the notes taken while the users where performing different tasks, the results show the following:       
 
@@ -349,12 +352,12 @@ However there is some inconsistencies for some features. After careful review of
 The observations suggest that:  
 - Outdoor navigation and POI features are intuitive and require minimal learning effort.     
 - Indoor navigation features exhibit lower learnability due to unclear UI structure and interaction flow.      
-- 
+- The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
+
 <img width="1429" height="680" alt="github_combined" src="https://github.com/user-attachments/assets/2f8814ee-1b9b-48e0-9249-ef07598e522c" />
-The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
 
 
-### Efficiency
+**Efficiency**
 
 During the tests the time taken to complete each task was calculated using **Lookback** we considered tasks that would take longer for a user to complete, has a difficult layout for the users and needs adjustment in order for the app to be more successful and adopt to more users and their needs.   
 
@@ -372,7 +375,8 @@ The observations suggest that:
   - repeated input requirements  
   - lack of guidance during task progression  
 
-### Error Frequency
+**Error Frequency**
+
 During the observations, we assessed how many times users would make a mistake before they are able to complete the task correctly. That is how frequent it is for a user to click on wrong buttons before they find the correct button for the functionality they're looking for.     
 
  1. Explore the campus map -> Very low error rate (1/15)
@@ -391,7 +395,8 @@ The observations suggest that:
 These findings indicate issues with **interface clarity, control functionality, and feedback consistency**.
 
 
-### Help requests
+**Help requests**
+
 During the observations and using the `think-aloud` method, the questions of the users were recorded and then used as a metric to evaluate if the layout is difficult for the users to navigate through that feature. 
 
  1. Explore the campus map -> No help required (0/15)
@@ -410,7 +415,8 @@ The observations suggest that:
 
 This suggests that indoor navigation lacks **clear guidance, intuitive flow, and user feedback**.    
 
-### User satisfaction 
+**User satisfaction**
+
 This part was evaluated based on the post test google form that was filled by the users. 
 
  1. Explore the campus map -> 4.8
