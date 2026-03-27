@@ -86,13 +86,13 @@ These issues were addressed within their respective pull requests and resolved b
 - **Issue:** Refer to GitHub Issue [#260](https://github.com/Georges999/soen-390-project-Winter26/issues/260)
 - **Description:** When viewing indoor maps, the amenities bar is clipped on both sides of the screen, causing some icons and labels to be partially hidden.  
 - **Strategy:** Fix Later  
-- **Status:** Open
+- **Status:** Closed/Fixed
 
 **Bug 3 – Calendar Authentication Bug**
 - **Issue:** Refer to GitHub issue [#266](https://github.com/Georges999/soen-390-project-Winter26/issues/266)
 - **Description:** When attempting to connect a calendar, the authentication process fails with an “Access Blocked” error when running the app through Expo Go. This prevents users from completing the calendar connection.  
 - **Strategy:** Fix Later  
-- **Status:** Open
+- **Status:** Closed/Fixed
 
 **Bug 4 – Room Highlight Persistence Bug**
 - **Issue:** Refer to GitHub issue [#267](https://github.com/Georges999/soen-390-project-Winter26/issues/267)
