@@ -333,7 +333,8 @@ The participants are not necessarily from Concordia University, however their ch
 The Analysis of Usability Testing results show that the Campus Guide application performs well in terms of:          
 - **Explore the Campus Map**  
 - **Navigate to another building (outdoor)**  
-- **Find nearby outdoor points of interest** 
+- **Find nearby outdoor points of interest**         
+
 However, it presents several challenges in:       
 - **Find directions to the next class**  
 - **Locate a room using indoor directions**     
@@ -453,7 +454,6 @@ Total number of help requests:
 
 Average number of help requests: 
 <img width="600" height="371" alt="AVG Number of Questions Asked" src="https://github.com/user-attachments/assets/0194bd4b-6987-47a5-959d-917201692ae0" />
-Find nearby outdoor points of interest -> Minimal help required (2/15)
 
 
 The observations suggest that:    
