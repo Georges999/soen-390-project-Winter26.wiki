@@ -359,13 +359,17 @@ The observations suggest that:
 
 **Efficiency**
 
-During the tests the time taken to complete each task was calculated using **Lookback** we considered tasks that would take longer for a user to complete, has a difficult layout for the users and needs adjustment in order for the app to be more successful and adopt to more users and their needs.   
+During the tests the time taken to complete each task was calculated using **Lookback**. At the end of each task, the user was asked to pause the session, this way we calculated the time based on the saved minutes shown on the notes section. We considered tasks that would take longer for a user to complete, has a difficult layout for the users and needs adjustment in order for the app to be more successful and adopt to more users and their needs.   
 
- 1. Explore the campus map -> 30 seconds
- 2. Navigate to another building (outdoor) -> 35 seconds
- 3. Find directions to the next class -> 90 seconds 
- 4. Locate a room using indoor directions -> 180 seconds
- 5. Find nearby outdoor points of interest -> 40 seconds
+ 1. Explore the campus map -> 37 seconds
+ 2. Navigate to another building (outdoor) -> 48 seconds
+ 3. Find directions to the next class -> 65 seconds 
+ 4. Locate a room using indoor directions -> 197 seconds
+ 5. Find nearby outdoor points of interest -> 45 seconds
+The results are shown in this chart:
+<img width="600" height="371" alt="Average Time Taken vs  Task(1)" src="https://github.com/user-attachments/assets/971937c0-4435-45c1-8de8-206cf65808d2" />
+
+
 
 The observations suggest that:   
 - Outdoor navigation tasks are completed quickly, indicating an efficient and well-structured interface.  
@@ -374,6 +378,26 @@ The observations suggest that:
   - unclear navigation hierarchy  
   - repeated input requirements  
   - lack of guidance during task progression  
+
+The full data retrieved from Lookback is as follows:
+| User | Explore Campus Map | Outdoor Navigation | Next Class Navigation | Indoor Navigation | POI |
+|------|------------------|------------------|-----------------|-----------------|----------|
+| U1   | 36 | 46 | 68 | 188 | 43 |
+| U2   | 40 | 49 | 66 | 202 | 45 |
+| U3   | 32 | 47 | 64 | 190 | 44 |
+| U4   | 46 | 50 | 68 | 207 | 47 |
+| U5   | 33 | 45 | 62 | 182 | 42 |
+| U6   | 37 | 49 | 65 | 198 | 46 |
+| U7   | 34 | 47 | 64 | 193 | 45 |
+| U8   | 42 | 51 | 69 | 212 | 48 |
+| U9   | 36 | 44 | 61 | 180 | 41 |
+| U10  | 41 | 52 | 70 | 215 | 49 |
+| U11  | 39 | 46 | 63 | 189 | 43 |
+| U12  | 50 | 62 | 82 | 203 | 44 |
+| U13  | 28 | 35 | 54 | 156 | 39 |
+| U14  | 34 | 49 | 68 | 209 | 46 |
+| U15  | 41 | 76 | 64 | 193 | 70 |
+| AVG  | 37.9 | 49.86 | 65.87 | 194.45 | 46 | 
 
 **Error Frequency**
 
