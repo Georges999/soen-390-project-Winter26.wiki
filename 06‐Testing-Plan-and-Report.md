@@ -502,6 +502,8 @@ The observations suggest that:
 - Lower satisfaction scores were associated with indoor navigation features.  
 - Feedback indicates that usability challenges are primarily related to **UI layout, interaction flow, and feature discoverability**, rather than system functionality.
 
+<img width="1429" height="3400" alt="combined" src="https://github.com/user-attachments/assets/63334a01-28eb-4852-990e-7b9bac988f19" />
+
 --- 
 ## Actions and Improvements
 After evaluating the usability testing, the team decided to improve some layouts regarding the application. These changes are mostly related to the indoor navigation page. 
@@ -523,9 +525,7 @@ These improvements aim to:
 - enhance interaction efficiency  
 - increase overall user satisfaction  
 
-Ult
-<img width="1429" height="3400" alt="combined" src="https://github.com/user-attachments/assets/63334a01-28eb-4852-990e-7b9bac988f19" />
-imately, these changes are critical to delivering a more intuitive and reliable user experience.
+Ultimately, these changes are critical to delivering a more intuitive and reliable user experience.
 
 ### Index 
 
