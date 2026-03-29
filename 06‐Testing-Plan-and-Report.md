@@ -362,11 +362,11 @@ The observations suggest that:
 
 During the tests the time taken to complete each task was calculated using **Lookback**. At the end of each task, the user was asked to pause the session, this way we calculated the time based on the saved minutes shown on the notes section. We considered tasks that would take longer for a user to complete, has a difficult layout for the users and needs adjustment in order for the app to be more successful and adopt to more users and their needs.   
 
- 1. Explore the campus map -> 37 seconds
- 2. Navigate to another building (outdoor) -> 48 seconds
- 3. Find directions to the next class -> 65 seconds 
- 4. Locate a room using indoor directions -> 197 seconds
- 5. Find nearby outdoor points of interest -> 45 seconds
+ 1. Explore the campus map -> 38 seconds
+ 2. Navigate to another building (outdoor) -> 50 seconds
+ 3. Find directions to the next class -> 66 seconds 
+ 4. Locate a room using indoor directions -> 194 seconds
+ 5. Find nearby outdoor points of interest -> 46 seconds
 The results are shown in this chart:
 <img width="600" height="371" alt="Average Time Taken vs  Task(2)" src="https://github.com/user-attachments/assets/ddf52a21-f02f-4ace-af4c-0c2ff5799a81" />
 
