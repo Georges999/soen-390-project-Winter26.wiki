@@ -368,8 +368,8 @@ During the tests the time taken to complete each task was calculated using **Loo
  4. Locate a room using indoor directions -> 194 seconds
  5. Find nearby outdoor points of interest -> 46 seconds       
 
+The results are shown in this chart:      
 
-The results are shown in this chart:
 <img width="600" height="371" alt="Average Time Taken vs  Task(2)" src="https://github.com/user-attachments/assets/ddf52a21-f02f-4ace-af4c-0c2ff5799a81" />
 
 
