@@ -341,7 +341,7 @@ However, it presents several challenges in:
 
 This is an example of how the usability test was conducted and evaluated:      
 
-<img width="2988" height="1580" alt="Screenshot 2026-03-29 at 01-17-11 SelfTest with Julie" src="https://github.com/user-attachments/assets/b7aefbd0-268e-404d-814d-ac972e3f85c0" /> 
+<img width="1000" height="900" alt="Screenshot 2026-03-29 at 01-17-11 SelfTest with Julie" src="https://github.com/user-attachments/assets/b7aefbd0-268e-404d-814d-ac972e3f85c0" /> 
 
 **Learnability**
 
