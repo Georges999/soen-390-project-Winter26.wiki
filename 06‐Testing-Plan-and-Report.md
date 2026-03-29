@@ -409,7 +409,7 @@ During the observations, we assessed how many times users would make a mistake b
  4. Locate a room using indoor directions -> High error rate = 33
  5. Find nearby outdoor points of interest -> Low error rate = 3
 
-<img width="600" height="371" alt="Total Number of Misclicks vs  Task" src="https://github.com/user-attachments/assets/cd183998-1690-4794-9d9b-4eb44e915b6a" />
+<img width="600" height="371" alt="Total Number of Misclicks vs  Task(1)" src="https://github.com/user-attachments/assets/d607508e-3728-459d-9484-48c372db60c3" />
 
 The observations suggest that: 
 - Users frequently interacted with incorrect buttons before accessing the correct navigation functionality in indoor features.  
@@ -437,19 +437,24 @@ The full data retrieved from Lookback is as follows:
 | U12  | 0 | 0 | 1 | 2 | 0 |
 | U13  | 0 | 0 | 0 | 1 | 1 |
 | U14  | 0 | 0 | 1 | 2 | 0 |
-| U15  | 1 | 0 | 0 | 5 | 0 |
-| Total | 1 | 4 | 9 | 33 | 3 |
+| U15  | 0 | 0 | 0 | 5 | 0 |
+| Total | 0 | 4 | 9 | 33 | 3 |
 
 
 **Help requests**
 
 During the observations and using the `think-aloud` method, the questions of the users were recorded and then used as a metric to evaluate if the layout is difficult for the users to navigate through that feature. 
+Total number of help requests:
+ 1. Explore the campus map -> No help required = 0
+ 2. Navigate to another building (outdoor) -> Minimal help required = 2
+ 3. Find directions to the next class -> Moderate help required = 6
+ 4. Locate a room using indoor directions -> High help required = 28
+ 5. Find nearby outdoor points of interest -> Minimal help required = 2
 
- 1. Explore the campus map -> No help required (0/15)
- 2. Navigate to another building (outdoor) -> Minimal help required (1/15)
- 3. Find directions to the next class -> Moderate help required (6/15)
- 4. Locate a room using indoor directions -> High help required (13/15)
- 5. Find nearby outdoor points of interest -> Minimal help required (2/15)
+Average number of help requests: 
+<img width="600" height="371" alt="AVG Number of Questions Asked" src="https://github.com/user-attachments/assets/0194bd4b-6987-47a5-959d-917201692ae0" />
+Find nearby outdoor points of interest -> Minimal help required (2/15)
+
 
 The observations suggest that:    
 - Outdoor navigation features required little to no assistance, indicating intuitive design.  
@@ -459,7 +464,28 @@ The observations suggest that:
   - *“Where should I click?”*  
   - *“How does this feature work?”*  
 
-This suggests that indoor navigation lacks **clear guidance, intuitive flow, and user feedback**.    
+This suggests that indoor navigation lacks **clear guidance, intuitive flow, and user feedback**.  
+
+
+The full data retrieved from Lookback is as follows:
+| User | Explore Campus Map | Outdoor Navigation | Next Class Navigation | Indoor Navigation | POI |
+|------|------------------|------------------|-----------------|-----------------|----------|
+| U1   | 0 | 0 | 1 | 2 | 0 |
+| U2   | 0 | 0 | 0 | 1 | 0 |
+| U3   | 0 | 0 | 1 | 2 | 0 |
+| U4   | 0 | 1 | 1 | 3 | 1 |
+| U5   | 0 | 0 | 0 | 1 | 0 |
+| U6   | 0 | 0 | 0 | 2 | 0 |
+| U7   | 0 | 0 | 0 | 2 | 0 |
+| U8   | 0 | 0 | 1 | 3 | 0 |
+| U9   | 0 | 0 | 0 | 1 | 0 |
+| U10  | 0 | 1 | 1 | 2 | 1 |
+| U11  | 0 | 0 | 0 | 1 | 0 |
+| U12  | 0 | 0 | 0 | 2 | 0 |
+| U13  | 0 | 0 | 0 | 1 | 0 |
+| U14  | 0 | 0 | 1 | 2 | 0 |
+| U15  | 0 | 0 | 0 | 3 | 0 | 
+| AVG  | 0 | 0.13 |  0.4 | 1.86 | 0.13 | 
 
 **User satisfaction**
 
