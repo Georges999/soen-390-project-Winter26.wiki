@@ -367,7 +367,7 @@ During the tests the time taken to complete each task was calculated using **Loo
  4. Locate a room using indoor directions -> 197 seconds
  5. Find nearby outdoor points of interest -> 45 seconds
 The results are shown in this chart:
-<img width="600" height="371" alt="Average Time Taken vs  Task(1)" src="https://github.com/user-attachments/assets/971937c0-4435-45c1-8de8-206cf65808d2" />
+<img width="600" height="371" alt="Average Time Taken vs  Task(2)" src="https://github.com/user-attachments/assets/ddf52a21-f02f-4ace-af4c-0c2ff5799a81" />
 
 
 
@@ -401,13 +401,15 @@ The full data retrieved from Lookback is as follows:
 
 **Error Frequency**
 
-During the observations, we assessed how many times users would make a mistake before they are able to complete the task correctly. That is how frequent it is for a user to click on wrong buttons before they find the correct button for the functionality they're looking for.     
+During the observations, we assessed how many times users would make a mistake before they are able to complete the task correctly. The observations were counted based on the video recorded of the user's screen and the teammate who was present with the potential users at the moment of testing. That is how frequent it is for a user to click on wrong buttons before they find the correct button for the functionality they're looking for.     
 
- 1. Explore the campus map -> Very low error rate (1/15)
- 2. Navigate to another building (outdoor) -> Low error rate (2/15)
- 3. Find directions to the next class -> Moderate error rate (7/15)
- 4. Locate a room using indoor directions -> High error rate (12/15)
- 5. Find nearby outdoor points of interest -> Low error rate (2/15)
+ 1. Explore the campus map -> Very low error rate = 1
+ 2. Navigate to another building (outdoor) -> Low error rate = 4
+ 3. Find directions to the next class -> Moderate error rate = 9
+ 4. Locate a room using indoor directions -> High error rate = 33
+ 5. Find nearby outdoor points of interest -> Low error rate = 3
+
+<img width="600" height="371" alt="Total Number of Misclicks vs  Task" src="https://github.com/user-attachments/assets/cd183998-1690-4794-9d9b-4eb44e915b6a" />
 
 The observations suggest that: 
 - Users frequently interacted with incorrect buttons before accessing the correct navigation functionality in indoor features.  
@@ -417,6 +419,26 @@ The observations suggest that:
   - Several buttons appeared non-functional or redundant  
 
 These findings indicate issues with **interface clarity, control functionality, and feedback consistency**.
+
+The full data retrieved from Lookback is as follows:
+| User | Explore Campus Map | Outdoor Navigation | Next Class Navigation | Indoor Navigation | POI |
+|------|------------------|------------------|-----------------|-----------------|----------|
+| U1   | 0 | 0 | 1 | 2 | 0 |
+| U2   | 0 | 1 | 0 | 1 | 0 |
+| U3   | 0 | 0 | 2 | 3 | 0 |
+| U4   | 0 | 1 | 1 | 1 | 1 |
+| U5   | 0 | 0 | 1 | 2 | 0 |
+| U6   | 0 | 0 | 0 | 2 | 0 |
+| U7   | 0 | 0 | 1 | 2 | 0 |
+| U8   | 0 | 1 | 0 | 4 | 0 |
+| U9   | 0 | 0 | 1 | 1 | 0 |
+| U10  | 0 | 1 | 0 | 2 | 1 |
+| U11  | 0 | 0 | 0 | 3 | 0 |
+| U12  | 0 | 0 | 1 | 2 | 0 |
+| U13  | 0 | 0 | 0 | 1 | 1 |
+| U14  | 0 | 0 | 1 | 2 | 0 |
+| U15  | 1 | 0 | 0 | 5 | 0 |
+| Total | 1 | 4 | 9 | 33 | 3 |
 
 
 **Help requests**
