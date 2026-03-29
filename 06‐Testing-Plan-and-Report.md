@@ -366,7 +366,9 @@ During the tests the time taken to complete each task was calculated using **Loo
  2. Navigate to another building (outdoor) -> 50 seconds
  3. Find directions to the next class -> 66 seconds 
  4. Locate a room using indoor directions -> 194 seconds
- 5. Find nearby outdoor points of interest -> 46 seconds
+ 5. Find nearby outdoor points of interest -> 46 seconds       
+
+
 The results are shown in this chart:
 <img width="600" height="371" alt="Average Time Taken vs  Task(2)" src="https://github.com/user-attachments/assets/ddf52a21-f02f-4ace-af4c-0c2ff5799a81" />
 
