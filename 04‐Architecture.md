@@ -46,9 +46,19 @@ We selected a Client-Centric architecture where the mobile application handles a
 
 Strategy: used for outdoor transport routing. Related to PR [#115](https://github.com/Georges999/soen-390-project-Winter26/pull/115)
 
+For outdoor routing, the strategy design pattern was used to remove mode-specific conditional logic from the map screen and centralize routing behaviour by transport mode. The concrete strategies are found in "_routeStrategy.js_" (WalkingRouteStrategy, DrivingRouteStrategy, BikingRouteStrategy, PublicTransitRouteStrategy, ShuttleRouteStrategy), and each provides the same method signature -> "_getRoute(params)_" 
 
+Strategy selection happens in _"getRoutingStrategy(...)"_, which chooses a strategy at runtime using _travelMode, transitSubMode, and cross-campus_ status. Execution is unified through _getRoute(params)_, which delegates to each of the strategies and returns a normalized output (routeCoords, routeInfo, routeOptions, render).
 
+The Context for this pattern is the outdoor controller hook, useMapRoutingController. The hook computes routing context (e.g., isCrossCampusTrip), it dynamically resolves the active strategy, executes it, and exposes normalized render data which later is consumed by MapScreen/RouteOverlay. Before refactor, MapScreen held large branching logic for walking/transit/shuttle route construction and rendering decisions; & after refactor, behaviour variation became encapsulated inside strategy objects, improving maintainability, readability, and testability.
 
+**Before MapScreen Refactor:** logic was similar to the following ->
+* if walking -> build walking dots
+* else if transit + shuttle active -> snap/merge 3 segments + mixed render
+* else if transit public -> split transit steps into ride/walk segments
+* else solid polyline
+
+**After:** behaviour variation moved from if/else branching in screen logic to strategy-specific implementations, this is good because it enforces the open/closed principle since now adding a new transport mode can be done by adding one strategy object + selector branch, with minimal changes in code
 
 #### Design Patterns used in Sprint 4 
 
