@@ -42,6 +42,14 @@ We selected a Client-Centric architecture where the mobile application handles a
 | **Composite (Structural)** | Building UI component trees and nested layouts. | Build the UI from small pieces so people can work in parallel. |
 | **Facade (Structural)** | Simplified interfaces for complex subsystems or third-party SDKs. | Hides complex API stuff behind simple function calls. |
 
+#### Design Patterns used in Sprint 3
+
+Strategy: used for outdoor transport routing. Related to PR [#115](https://github.com/Georges999/soen-390-project-Winter26/pull/115)
+
+
+
+
+
 #### Design Patterns used in Sprint 4 
 
 Composite (Structural) — screens composed from independent, reusable view components. Related to the PR [#217](https://github.com/Georges999/soen-390-project-Winter26/pull/217) & PR [#268](https://github.com/Georges999/soen-390-project-Winter26/pull/268)
