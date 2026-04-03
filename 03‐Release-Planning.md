@@ -341,7 +341,20 @@ All planned user stories have been completed in previous sprints. This sprint is
 
 
 **Sprint 6 - Infra Summary**
+Sprint 6 focused on stabilizing and refining the application following the completion of core features in earlier sprints. The team prioritized improving usability, fixing critical bugs, and ensuring consistency across indoor navigation workflows.
 
+Key accomplishments include:
+	•	Successful implementation and validation of multi-floor indoor routing (AT5.1)
+	•	Implementation of cross-building indoor navigation within the same campus (AT5.2)
+	•	Resolution of multiple UI and interaction bugs, including room selection, dropdown behavior, and POI panel overlaps
+	•	Improvements to indoor navigation flow and instructions, reducing redundancy and enhancing clarity
+	•	Enhancements to integration between indoor and outdoor navigation systems
+	•	Ongoing efforts to improve code quality and maintainability, including addressing SonarQube issues and refactoring components
+
+Additionally, infrastructure and testing reliability were strengthened through:
+	•	Debugging and stabilizing Maestro end-to-end tests
+	•	Fixing CI/CD pipeline issues related to Android Gradle builds and dependency resolution
+	•	Improving overall test coverage and consistency across navigation features
 
 
 
