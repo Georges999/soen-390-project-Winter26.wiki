@@ -525,7 +525,6 @@ After evaluating the usability testing, the team decided to improve some layouts
 We added the parts that can be improved during sprint 6 as new issues and planned them to be done as final touch ups to make our app more user-friendly and efficient.     
 These changes are crucial for our app usability and efficiency for users to encourage them to actually use the application.  
   
-The identified issues include:
 ---
 **Improvement of indoor search layout**  [issue1](https://github.com/Georges999/soen-390-project-Winter26/issues/281)      
 
