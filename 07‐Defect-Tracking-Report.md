@@ -141,8 +141,29 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Strategy:** Fix Later
 - **Status:** Open
 
-**Bug 10 – Sunday Missing from Calendar Week View**
+**Bug 11 – Sunday Missing from Calendar Week View**
 - **Issue:** Refer to GitHub issue [#298](https://github.com/Georges999/soen-390-project-Winter26/issues/298)
 - **Description:** In the Calendar view, Sunday is not rendered in the week day strip, leaving users unable to view or select events scheduled on Sundays.
 - **Strategy:** Fix Later
 - **Status:** Open
+
+## Sprint 6
+
+**Bug 12 – POI Button Too Large, Needs to Be Rearranged**
+- **Issue:** Refer to GitHub issue [#300](https://github.com/Georges999/soen-390-project-Winter26/issues/300)
+- **Description:** The POI info button is too large and takes up too much of the screen, and the background of the POI panel is not well fitted, needing rearranging.
+- **Strategy:** Fix Now
+- **Status:** Closed
+
+**Bug 13 – App Crash Due to POI Category Selection**
+- **Issue:** Refer to GitHub issue [#302](https://github.com/Georges999/soen-390-project-Winter26/issues/302)
+- **Description:** After selecting a POI category, picking a place, and opening the POI panel while directions are active, tapping a category inside the panel causes the app to crash.
+- **Strategy:** Fix Now
+- **Status:** Closed
+
+**Bug 14 – Indoor Interchange Switch Covers the Clear Button**
+- **Issue:** Refer to GitHub issue [#307](https://github.com/Georges999/soen-390-project-Winter26/issues/307)
+- **Description:** In the Indoor navigation view, the start and end room swap button overlaps and covers the bottom clear button, making it inaccessible.
+- **Strategy:** Fix Now
+- **Status:** Closed
+
