@@ -527,36 +527,80 @@ These changes are crucial for our app usability and efficiency for users to enco
   
 The identified issues include:
 ---
-Improvement of indoor search layout  [issue1](https://github.com/Georges999/soen-390-project-Winter26/issues/281)
-The layout of the indoor navigation is planned through two layer of search, where the user has to search the destination room once and then continue to another page and search for the starting point. This layout increased error rate and cognitive load while users were performing the tasks.
-The proposed solution by the team was to remove the first layer and keep only one layer to help with the app flow and user experience.
+**Improvement of indoor search layout**  [issue1](https://github.com/Georges999/soen-390-project-Winter26/issues/281)      
+
+The layout of the indoor navigation is planned through two layer of search, where the user has to search the destination room once and then continue to another page and search for the starting point. This layout increased error rate and cognitive load while users were performing the tasks.            
+
+The proposed solution by the team was to remove the first layer and keep only one layer to help with the app flow and user experience.           
+
 **The previous Layout:**
 
-<img width="379" height="802" alt="Screenshot 2026-03-29 at 11 27 10 AM" src="https://github.com/user-attachments/assets/f23ba24d-df3b-42aa-8aa9-985c0078fd11" />
+<img width="379" height="802" alt="Screenshot 2026-03-29 at 11 27 10 AM" src="https://github.com/user-attachments/assets/f23ba24d-df3b-42aa-8aa9-985c0078fd11" />     
+
+
+**The new Layout after changes from usability testing:**       
+  
+
+
+<img width="387" height="802" alt="Screenshot 2026-04-03 at 3 22 53 PM" src="https://github.com/user-attachments/assets/38ba4461-f6fa-401c-b7e6-ced981d148d3" />        
+
+
+---
+**Improving consistency between map icons and instructions** [issue2](https://github.com/Georges999/soen-390-project-Winter26/issues/282)        
+
+The indoor map had apple icon emojis for the amenities on the map. This caused a lot of confusion for the users because the amenities bar shown under the map uses vector icons. This increased the number of questions about the map.           
+
+The solution proposed by the team for this problem was to change the icon and match them with the ones shown in the amenities bar. This change helped the users to feel less confused while using the map.            
+
+
+**The old layout:**        
+
+ 
+<img width="375" height="781" alt="Screenshot 2026-03-29 at 11 27 27 AM" src="https://github.com/user-attachments/assets/d2a95eac-86b6-4637-a506-00da785448ab" />      
+
+
+**The new Layout after changes from usability testing:**       
+
+
+<img width="376" height="806" alt="Screenshot 2026-03-29 at 4 59 38 PM" src="https://github.com/user-attachments/assets/f4a10045-f4f4-4791-980b-a2c587bee110" />       
+
+---     
+
+**Improving integration between indoor and outdoor navigation flows** [issue3](https://github.com/Georges999/soen-390-project-Winter26/issues/283)                 
+During the usability the team discovered that the flow between outdoor and indoor navigation is not smooth. The layout increased the time a user took to complete an indoor navigation task. The questions that were asked during the usability testing was "Where should I click now?", "How can I switch?", and some other comments regarding "I don't know what to do!". The layout increased the the errors by the user where they would click on the wrong button and couldn't find the correct button to click.      
+The proposed solution by the team was to improve the flow and redesign the code. The previous code was not considering any default location for the user or any fall-backs if the user misses a required input. The new design of the code considers fall-backs so if the user decides to complete the task in a non conventional way (not have start point or destination point) the application wouldn't fail.       
+
+This task is considered in the design of the code and its functionalities and not the style (No before and after picture).
+
+---
+
+**Fixing multi-floor navigation behavior and transition guidance**  [issue4](https://github.com/Georges999/soen-390-project-Winter26/issues/284)        
+
+
+---
+**Reducing redundant navigation instructions** [issue5](https://github.com/Georges999/soen-390-project-Winter26/issues/285)         
+During the usability testing it was observed that the instructions in the indoor section can be redundant at some point and confuse the user with repetitive steps that are not changing. This increases cognitive load and overhead for the user while completing the tasks.        
+
+**The old layout:**     
+
+<img width="376" height="780" alt="Screenshot 2026-03-29 at 11 28 13 AM" src="https://github.com/user-attachments/assets/6d08061f-787e-493f-8be0-9c987d54cbb0" />
 
 **The new Layout after changes from usability testing:**     
 
+<img width="370" height="789" alt="Screenshot 2026-03-29 at 10 21 25 PM" src="https://github.com/user-attachments/assets/6375d565-0869-4272-998f-f3b872f24b7d" />     
 
-<img width="387" height="802" alt="Screenshot 2026-04-03 at 3 22 53 PM" src="https://github.com/user-attachments/assets/38ba4461-f6fa-401c-b7e6-ced981d148d3" />
 
 ---
-Improving consistency between map icons and instructions [issue2](https://github.com/Georges999/soen-390-project-Winter26/issues/282)
-The indoor map had apple icon emojis for the amenities on the map. This caused a lot of confusion for the users because the amenities bar shown under the map uses vector icons. This increased the number of questions about the map. 
-The solution proposed by the team for this problem was to change the icon and match them with the ones shown in the amenities bar. This change helped the users to feel less confused while using the map.
+**Improving placement of POI button** [issue6](https://github.com/Georges999/soen-390-project-Winter26/issues/286)         
 
-**The old layout:**    
+The POI button was relatively small and it made users confused where to click. They felt confused while looking for the button and they asked "Where can I find this functionality?", "Is the functionality for this task in the app?". This made the flow to be less smooth and cause friction.         
+The proposed solution for this problem was to increase the size of the button and a different color so it doesn't blend in with the other parts of the map. This change makes it easier for the user to find the button and not feel confused.     
+
+**The old layout:**     
+
+<img width="363" height="788" alt="Screenshot 2026-03-29 at 11 29 54 AM" src="https://github.com/user-attachments/assets/e35f9f62-b123-4381-aaef-8b9b03cda153" />
  
-<img width="375" height="781" alt="Screenshot 2026-03-29 at 11 27 27 AM" src="https://github.com/user-attachments/assets/d2a95eac-86b6-4637-a506-00da785448ab" />
-
 **The new Layout after changes from usability testing:**
-
-<img width="376" height="806" alt="Screenshot 2026-03-29 at 4 59 38 PM" src="https://github.com/user-attachments/assets/f4a10045-f4f4-4791-980b-a2c587bee110" />
----     
-
-- Improving integration between indoor and outdoor navigation flows [issue3](https://github.com/Georges999/soen-390-project-Winter26/issues/283) 
-- Fixing multi-floor navigation behavior and transition guidance  [issue4](https://github.com/Georges999/soen-390-project-Winter26/issues/284)
-- Reducing redundant navigation instructions [issue5](https://github.com/Georges999/soen-390-project-Winter26/issues/285)
-- Improving placement of POI button [issue6](https://github.com/Georges999/soen-390-project-Winter26/issues/286)
 
 These improvements aim to:
 - reduce cognitive load  
