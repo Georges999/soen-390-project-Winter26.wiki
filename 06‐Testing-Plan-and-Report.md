@@ -420,11 +420,10 @@ During the observations, we assessed how many times users would make a mistake b
  3. Find directions to the next class -> Moderate error rate = 9
  4. Locate a room using indoor directions -> High error rate = 33
  5. Find nearby outdoor points of interest -> Low error rate = 3
-
-<img width="600" height="371" alt="Total Number of Misclicks vs  Task(1)" src="https://github.com/user-attachments/assets/d6075
+<img width="600" height="371" alt="Total Number of Misclicks vs  Task(2)" src="https://github.com/user-attachments/assets/34a44bf6-7707-45fb-b3bd-cd9235442ef1" />
 
 <img width="600" height="371" alt="Lowest Error and Highest Error" src="https://github.com/user-attachments/assets/58925648-46bc-41f0-a7c0-90f5110915af" />
-08e-3728-459d-9484-48c372db60c3" />
+
 
 
 
