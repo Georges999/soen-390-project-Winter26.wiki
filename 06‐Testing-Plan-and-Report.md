@@ -526,9 +526,33 @@ We added the parts that can be improved during sprint 6 as new issues and planne
 These changes are crucial for our app usability and efficiency for users to encourage them to actually use the application.  
   
 The identified issues include:
+---
+Improvement of indoor search layout  [issue1](https://github.com/Georges999/soen-390-project-Winter26/issues/281)
+The layout of the indoor navigation is planned through two layer of search, where the user has to search the destination room once and then continue to another page and search for the starting point. This layout increased error rate and cognitive load while users were performing the tasks.
+The proposed solution by the team was to remove the first layer and keep only one layer to help with the app flow and user experience.
+**The previous Layout:**
 
-- Improvement of indoor search layout  [issue1](https://github.com/Georges999/soen-390-project-Winter26/issues/281)
-- Improving consistency between map icons and instructions [issue2](https://github.com/Georges999/soen-390-project-Winter26/issues/282)
+<img width="379" height="802" alt="Screenshot 2026-03-29 at 11 27 10 AM" src="https://github.com/user-attachments/assets/f23ba24d-df3b-42aa-8aa9-985c0078fd11" />
+
+**The new Layout after changes from usability testing:**     
+
+
+<img width="387" height="802" alt="Screenshot 2026-04-03 at 3 22 53 PM" src="https://github.com/user-attachments/assets/38ba4461-f6fa-401c-b7e6-ced981d148d3" />
+
+---
+Improving consistency between map icons and instructions [issue2](https://github.com/Georges999/soen-390-project-Winter26/issues/282)
+The indoor map had apple icon emojis for the amenities on the map. This caused a lot of confusion for the users because the amenities bar shown under the map uses vector icons. This increased the number of questions about the map. 
+The solution proposed by the team for this problem was to change the icon and match them with the ones shown in the amenities bar. This change helped the users to feel less confused while using the map.
+
+**The old layout:**    
+ 
+<img width="375" height="781" alt="Screenshot 2026-03-29 at 11 27 27 AM" src="https://github.com/user-attachments/assets/d2a95eac-86b6-4637-a506-00da785448ab" />
+
+**The new Layout after changes from usability testing:**
+
+<img width="376" height="806" alt="Screenshot 2026-03-29 at 4 59 38 PM" src="https://github.com/user-attachments/assets/f4a10045-f4f4-4791-980b-a2c587bee110" />
+---     
+
 - Improving integration between indoor and outdoor navigation flows [issue3](https://github.com/Georges999/soen-390-project-Winter26/issues/283) 
 - Fixing multi-floor navigation behavior and transition guidance  [issue4](https://github.com/Georges999/soen-390-project-Winter26/issues/284)
 - Reducing redundant navigation instructions [issue5](https://github.com/Georges999/soen-390-project-Winter26/issues/285)
