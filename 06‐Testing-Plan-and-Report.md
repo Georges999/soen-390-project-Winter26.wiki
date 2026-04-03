@@ -376,6 +376,11 @@ The results are shown in this chart:
 
 <img width="600" height="371" alt="Average Time Taken vs  Task(2)" src="https://github.com/user-attachments/assets/ddf52a21-f02f-4ace-af4c-0c2ff5799a81" />
 
+This is a comparison between the lowest & highest time taken to finish a task by the user:
+
+<img width="600" height="371" alt="Minimum Time (Seconds) and Maximum Time (Seconds)" src="https://github.com/user-attachments/assets/a2adc98b-34a8-4aa6-af52-49115b7fcc36" />
+
+
 
 
 The observations suggest that:   
