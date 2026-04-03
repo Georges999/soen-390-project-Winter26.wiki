@@ -574,7 +574,20 @@ This task is considered in the design of the code and its functionalities and no
 
 ---
 
-**Fixing multi-floor navigation behavior and transition guidance**  [issue4](https://github.com/Georges999/soen-390-project-Winter26/issues/284)        
+**Fixing multi-floor navigation behavior and transition guidance**  [issue4](https://github.com/Georges999/soen-390-project-Winter26/issues/284)      
+
+The layout for moving between floor was not clear. There was a separate layout to ask the user which transition method they want to use but it wasn't clear for the user where to click and the buttons for changing the map were not clear and looked like text only. This confused the users and caused extra question "What should I do?", "Where is the next step?", "Is it working?".         
+The proposed solution for this was to make the buttons more clear and mark them with step numbers. This would reduce cognitive load and the users can intuitively find the correct path. 
+
+ **The old layout:**      
+<img width="372" height="781" alt="Screenshot 2026-03-29 at 11 28 30 AM" src="https://github.com/user-attachments/assets/bf379f70-15af-4df9-972d-4c25471db2b2" />
+
+
+
+ **The new Layout after changes from usability testing:**   
+<img width="375" height="804" alt="Screenshot 2026-04-03 at 4 50 26 PM" src="https://github.com/user-attachments/assets/a4ecea28-0784-4384-b06d-5bbed3f68653" />
+
+  
 
 
 ---
