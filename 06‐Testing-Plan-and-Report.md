@@ -841,22 +841,22 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 
 ***
 
-**SonarQube Analysis Results (Sprint 5)**
+**SonarQube Analysis Results (Sprint 6)**
 
 
-**Analysis Date:** March 08, 2026  
+**Analysis Date:** April 04, 2026  
 **Quality Gate Status:**  Passed
 
 | Metric | Value | Rating |
 |--------|-------|--------|
 | Security Issues | 0 | A |
-| Reliability Issues (Bugs) | 2| A |
-| Maintainability Issues (Code Smells) | 38| A |
+| Reliability Issues (Bugs) | 0| A |
+| Maintainability Issues (Code Smells) | 3| A |
 | Security Hotspots | 0 | A |
-| Test Coverage | 90.3 % | - |
-| Code Duplications | 0.3% | A |
-| Lines of Code Analyzed | 14,000+ | - |
-| Files Analyzed | 40 | - |
+| Test Coverage | 92.8 % | - |
+| Code Duplications | 0.0% | A |
+| Lines of Code Analyzed | 17,000+ | - |
+| Files Analyzed | 68 | - |
 
 **Summary** 
 
