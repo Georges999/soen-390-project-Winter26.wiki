@@ -461,6 +461,6 @@ The codebase is now:
 
 | Refactoring Type | PR |
 |-----------------|--------|
-| Calendar Logic Extraction |  |
-| Auth Flow Simplification |  |
-| UI Component Extraction from Screens | |
+| Calendar Logic Extraction | [Refactoring sprint 6 - Calendar Logic](https://github.com/Georges999/soen-390-project-Winter26/pull/330/changes) |
+| Auth Flow Simplification | [refactor googleCalendarAuth](https://github.com/Georges999/soen-390-project-Winter26/pull/334) |
+| UI Component Extraction from Screens | [Refactoring of screens into ui components](https://github.com/Georges999/soen-390-project-Winter26/pull/340) |
