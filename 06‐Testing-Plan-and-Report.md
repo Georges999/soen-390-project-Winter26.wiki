@@ -293,13 +293,13 @@ Links to [AT6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/
 Links to [AT5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/182)
 
 
-https://github.com/user-attachments/assets/b2ddbb7b-eda0-4651-842a-821b81b04760
+
 
 
 
 Links to [AT5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/257)
 
-https://github.com/user-attachments/assets/50c9d407-7938-4b8d-b2a5-341446d8bff0
+
 
 
 
