@@ -389,6 +389,8 @@ The refactor significantly improved code structure by:
 
 _**Phase 1 — Calendar Domain Extraction**_
 
+- Related Pull Request: [Refactoring sprint 6 - Calendar Logic](https://github.com/Georges999/soen-390-project-Winter26/pull/330/changes)
+
 **Description:**
 Duplicated calendar logic was removed from presentation layers and moved into a centralized domain module responsible for recurrence, date handling, and event computations.
 
@@ -404,6 +406,8 @@ Duplicated calendar logic was removed from presentation layers and moved into a 
 
 
 _**Phase 2 — Google Authentication Flow Refactor**_
+
+- Related Pull Request: [refactor googleCalendarAuth](https://github.com/Georges999/soen-390-project-Winter26/pull/334)
 
 **Description:**
 The _authenticateWithGoogle_ function was refactored by extracting heavy logic into helper functions and replacing nested conditionals with early returns -> a refactoring technique where invalid, special, or edge-case conditions are checked at the beginning of a function and return or exit immediately
@@ -424,6 +428,8 @@ _runAuthRequest, getAuthFailureResult_
 * Achieved higher test coverage of authentication flows
 
 _**Phase 3 — MapScreen & IndoorMapScreen UI Decomposition**_
+
+- Related Pull Request: [Refactoring of screens into ui components](https://github.com/Georges999/soen-390-project-Winter26/pull/340)
 
 **Description:**
 Large inline JSX sections were extracted into pure presentational components, separating rendering logic from state and business logic.
@@ -453,7 +459,7 @@ The codebase is now:
 * Better structured in case for future feature expansions
 
 
-| Refactoring Type | Commit |
+| Refactoring Type | PR |
 |-----------------|--------|
 | Calendar Logic Extraction |  |
 | Auth Flow Simplification |  |
