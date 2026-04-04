@@ -860,9 +860,11 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 
 **Summary** 
 
-- **Total Issues Found:** 40(2 bugs + 38 code smells)
+- **Total Issues Found:** 3
 - 0 **Security Hotspots** detected.
-- **Test Coverage** improved from sprevious sprint up to 90.3% from 85.2%. 
+- **Test Coverage** improved from sprevious sprint up to 92.8% from 90.3%. 
+
+
 # Analysis and actions
 
 **Issues Summary**
