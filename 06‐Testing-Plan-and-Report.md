@@ -816,7 +816,7 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 
 ***
 
-**SonarQube Analysis Results (Sprint 4)**
+**SonarQube Analysis Results (Sprint 5)**
 
 
 **Analysis Date:** March 08, 2026  
@@ -833,7 +833,7 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 | Lines of Code Analyzed | 14,000+ | - |
 | Files Analyzed | 40 | - |
 
-**Summary**
+**Summary** 
 
 - **Total Issues Found:** 40(2 bugs + 38 code smells)
 - 0 **Security Hotspots** detected.
