@@ -741,7 +741,7 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 | Code Duplication | 0.0% | <5% | ✅ |
 
 ***
-
+ 
 **Lines of Code (Sprint 5)**
 - **Total Lines:** ~14,000
 
