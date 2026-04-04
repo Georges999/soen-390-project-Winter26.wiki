@@ -839,6 +839,30 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 - 0 **Security Hotspots** detected.
 - **Test Coverage** improved from sprevious sprint up to 90.3% from 85.2%.
 
+***
+
+**SonarQube Analysis Results (Sprint 5)**
+
+
+**Analysis Date:** March 08, 2026  
+**Quality Gate Status:**  Passed
+
+| Metric | Value | Rating |
+|--------|-------|--------|
+| Security Issues | 0 | A |
+| Reliability Issues (Bugs) | 2| A |
+| Maintainability Issues (Code Smells) | 38| A |
+| Security Hotspots | 0 | A |
+| Test Coverage | 90.3 % | - |
+| Code Duplications | 0.3% | A |
+| Lines of Code Analyzed | 14,000+ | - |
+| Files Analyzed | 40 | - |
+
+**Summary** 
+
+- **Total Issues Found:** 40(2 bugs + 38 code smells)
+- 0 **Security Hotspots** detected.
+- **Test Coverage** improved from sprevious sprint up to 90.3% from 85.2%. 
 # Analysis and actions
 
 **Issues Summary**
