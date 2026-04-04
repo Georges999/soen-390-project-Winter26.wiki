@@ -142,42 +142,44 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 <img width="867" height="715" alt="image" src="https://github.com/user-attachments/assets/296620b1-3d95-4d6b-8667-57ffcccb7710" />
 <img width="925" height="253" alt="image" src="https://github.com/user-attachments/assets/9d085bc4-1d6a-4b3d-92ff-8af610e08615" />
 
-# Test Coverage Report - Sprint 5 
+# Test Coverage Report - Sprint 6
 
 **Summary**
 
-|Metric|Sprint 2|Sprint 3|Sprint 4|Sprint 5|
-|------|--------|--------|--------|--------|
-|Test Suites|2 passed|26 passed|38 passed|54 passed|
-|Tests|2 passed|319 passed|529 passed|839 passed|
-|Line Coverage|29% (276/930)|83% (778/930)|91.77% (1484/1617)|**96.77%**|
+|Metric|Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|
+|------|--------|--------|--------|--------|--------|
+|Test Suites|2 passed|26 passed|38 passed|54 passed|67 passed|
+|Tests|2 passed|319 passed|529 passed|839 passed|998 passed|
+|Line Coverage|29% (276/930)|83% (778/930)|91.77% (1484/1617)|96.77%|98.25% (2984/3037)|
 
 **Test Results**
-**Test Suites**: 54 passed, 54 total
-**Tests**: 839 passed, 839 total
-**Time**: ~7.34s
 
-**Overall Coverage**: 
-* Statements 95.48%
-* Branches 82.69 
-* Functions 96.37%
-* Lines 96.77%
+**Test Suites**: 67 passed, 68 total  
+**Tests**: 998 passed, 1005 total  
+**Time**: ~28.29s
+
+**Overall Coverage**
+
+- Statements: 97.09%
+- Branches: 86.61%
+- Functions: 98.27%
+- Lines: 98.25%
 
 **Coverage by Module**
+
 |Metric|Statements|Branch|Functions|Lines|
 |------|----------|------|---------|-----|
-| components | 97.22% | 93.52% | 93.33% | 97.82% |
-| config | 100% | 100% | 100% | 100% |
-| data | 92.48% | 71.66% | 91.66% | 97.68% |
-| hooks | 97.00% | 78.33% | 98.30% | 98.49% |
-| navigation | 100% | 100% | 100% | 100% |
-| routing |100% | 92.30% | 100% | 100% |
-| screens | 95.24% | 83.02% | 96.76% | 96.46% |
-| services | 89.57% | 74.18% | 95.91% | 89.86% |
-| shims | 100% | 100% | 66.66% | 100% |
-| utils | 100% | 98.36% | 100% | 100% |
-| utils/pathfinding | 98.47% | 87.39% | 100% | 100% |
-
+|components|96.73%|90.71%|96.91%|98.84%|
+|config|100.00%|100.00%|100.00%|100.00%|
+|data|95.03%|79.69%|93.94%|99.27%|
+|hooks|98.69%|83.61%|100.00%|100.00%|
+|navigation|100.00%|100.00%|100.00%|100.00%|
+|routing|98.46%|87.69%|100.00%|100.00%|
+|screens|97.85%|86.04%|99.64%|99.82%|
+|services|84.79%|70.34%|94.12%|84.90%|
+|shims|100.00%|100.00%|66.67%|100.00%|
+|utils|99.50%|91.28%|100.00%|99.40%|
+|utils/pathfinding|99.12%|89.59%|100.00%|100.00%|
 **Key Improvements Over Sprint 4**
 * +16 test suites (38 → 54)
 * +310 tests (529 → 839)
