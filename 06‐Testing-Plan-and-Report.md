@@ -292,11 +292,15 @@ Links to [AT6.2](https://github.com/Georges999/soen-390-project-Winter26/issues/
 
 Links to [AT5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/182)
 
-![ScreenRecording2026-04-03at3 34 21PM1-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/4fd15bd4-8a75-4ab2-8276-db85f1ad1422)
+
+https://github.com/user-attachments/assets/b2ddbb7b-eda0-4651-842a-821b81b04760
+
+
 
 Links to [AT5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/257)
 
-![ScreenRecording2026-04-03at4 06 08PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/bcbafab7-fe4d-4241-9671-d10ae3a717bc)
+https://github.com/user-attachments/assets/50c9d407-7938-4b8d-b2a5-341446d8bff0
+
 
 
 ***
