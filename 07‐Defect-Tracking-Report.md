@@ -80,25 +80,25 @@ These issues were addressed within their respective pull requests and resolved b
 - **Issue:** Refer to GitHub Issue [#216](https://github.com/Georges999/soen-390-project-Winter26/issues/216)
 - **Description:** The system does not validate building names, allowing users to search for buildings that do not exist without receiving any feedback.  
 - **Strategy:** Fix Later  
-- **Status:** Open
+- **Status:** closed
 
 **Bug 2 - UI Overflow Bug**
 - **Issue:** Refer to GitHub Issue [#260](https://github.com/Georges999/soen-390-project-Winter26/issues/260)
 - **Description:** When viewing indoor maps, the amenities bar is clipped on both sides of the screen, causing some icons and labels to be partially hidden.  
 - **Strategy:** Fix Later  
-- **Status:** Closed/Fixed
+- **Status:** Closed
 
 **Bug 3 – Calendar Authentication Bug**
 - **Issue:** Refer to GitHub issue [#266](https://github.com/Georges999/soen-390-project-Winter26/issues/266)
 - **Description:** When attempting to connect a calendar, the authentication process fails with an “Access Blocked” error when running the app through Expo Go. This prevents users from completing the calendar connection.  
 - **Strategy:** Fix Later  
-- **Status:** Closed/Fixed
+- **Status:** Closed
 
 **Bug 4 – Room Highlight Persistence Bug**
 - **Issue:** Refer to GitHub issue [#267](https://github.com/Georges999/soen-390-project-Winter26/issues/267)
 - **Description:** When a room is selected in the Indoor Maps view, the highlight persists when switching floors within the same building. However, the highlight disappears when switching to a different building or campus, resulting in inconsistent selection behavior.  
 - **Strategy:** Fix Later  
-- **Status:** Open
+- **Status:** closed
 
 
 ## Sprint 5
@@ -109,43 +109,43 @@ Bug 2 and Bug 3 from **Sprint 4** were fixed in this sprint by Ahmed Eskaff and 
 - **Issue:** Refer to GitHub issue [#275](https://github.com/Georges999/soen-390-project-Winter26/issues/275)
 - **Description:** In the Indoor Maps feature, tapping a room does not work on the first interaction unless "Get Directions" is selected first and the user is navigated to a different page.
 - **Strategy:** Fix Later
-- **Status:** Open
+- **Status:** closed
 
 **Bug 6 – Cannot unselect room**
 - **Issue:** Refer to GitHub issue [#291](https://github.com/Georges999/soen-390-project-Winter26/issues/291)
 - **Description:** In the Indoor Maps feature, at first when a user selects a room, they cannot unselect it unless they switch to a different page/view then it is unselected by default. So there is no accurate way to delete one's choice.
 - **Strategy:** Fix Later
-- **Status:** Open
+- **Status:** closed
 
 **Bug 7 – No Default Location for Indoor Navigation**
 - **Issue:** Refer to GitHub issue [#293](https://github.com/Georges999/soen-390-project-Winter26/issues/293)
 - **Description:** In the Indoor Maps feature, when a user opens Indoor Navigation and selects a room, no default start location is provided and the user is given no guidance on setting one.
 - **Strategy:** Fix Later
-- **Status:** Open
+- **Status:** closed
 
 **Bug 8 – No Room Dropdown During Active Indoor Navigation**
 - **Issue:** Refer to GitHub issue [#295](https://github.com/Georges999/soen-390-project-Winter26/issues/295)
 - **Description:** In the Indoor Maps feature, when a user is in an active indoor navigation session and searches for a different room, no dropdown with room options appears, making it impossible to change the destination without exiting navigation.
 - **Strategy:** Fix Later
-- **Status:** Open
+- **Status:** closed
 
 **Bug 9 – Walking Button Overlaps Room Search Dropdown**
 - **Issue:** Refer to GitHub issue [#296](https://github.com/Georges999/soen-390-project-Winter26/issues/296)
 - **Description:** In the Indoor Directions view, the "Walking" mode button overlaps the room search dropdown, obscuring some results and making them hard to select.
 - **Strategy:** Fix Now
-- **Status:** Open
+- **Status:** closed
 
 **Bug 10 – POI Panel Overlaps Directions Panel**
 - **Issue:** Refer to GitHub issue [#297](https://github.com/Georges999/soen-390-project-Winter26/issues/297)
 - **Description:** In the Map view, when the directions panel is open and the user taps the POI button, the Outdoor POIs panel renders on top of the directions panel, causing both to overlap simultaneously.
 - **Strategy:** Fix Later
-- **Status:** Open
+- **Status:** closed
 
 **Bug 11 – Sunday Missing from Calendar Week View**
 - **Issue:** Refer to GitHub issue [#298](https://github.com/Georges999/soen-390-project-Winter26/issues/298)
 - **Description:** In the Calendar view, Sunday is not rendered in the week day strip, leaving users unable to view or select events scheduled on Sundays.
 - **Strategy:** Fix Later
-- **Status:** Open
+- **Status:** closed
 
 ## Sprint 6
 
