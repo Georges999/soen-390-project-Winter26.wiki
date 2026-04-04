@@ -155,7 +155,7 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 
 
 
-•       technical debt: Our debt is measured around 1h 5min according to the SonarCloud report, and we were able to reduce this debt  by addressing the Maintainability and Reliability issues in this [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/342),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/310),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/311),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/309), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/312)
+•       technical debt: Our debt is measured around 1h 5min according to the SonarCloud report, and we were able to reduce this debt by addressing the Maintainability and Reliability issues in these pull requests: [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/342),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/310),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/311),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/309), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/312)
 
 <img width="230" height="295" alt="image" src="https://github.com/user-attachments/assets/45c611cd-42ee-4032-b967-759270d0d262" />
 
