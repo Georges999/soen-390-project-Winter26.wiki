@@ -136,3 +136,34 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 A link to a SonarCloud report completed at the end of sprint 5, can be found here: 
 https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
 
+
+
+
+***
+
+
+## Sprint 6:
+<img width="1081" height="272" alt="image" src="https://github.com/user-attachments/assets/f4757526-44fb-4409-b830-89621988d3f9" />
+
+•	code size: 17k lines of code total.
+
+•	duplication: 0.0%
+
+•	documentation coverage: 3.5% comments
+
+•	complexity: Average Cyclomatic Complexity : Majority of files had a CC between 5 and 15, some files like MapScreen.js and Indoor floor plans files had a much higher CC due to the complex calculations inside, which is what brought up our CC in SonarQube.
+
+
+
+•       technical debt: Our debt is measured around 1h 5min according to the SonarCloud report, and we were able to reduce this debt  by addressing the Maintainability and Reliability issues in this [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/342),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/310),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/311),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/309), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/312)
+
+<img width="230" height="295" alt="image" src="https://github.com/user-attachments/assets/45c611cd-42ee-4032-b967-759270d0d262" />
+
+* Security hotspot: There is currently no outstanding security hotspots. 
+
+
+
+* code convention violations: We observed 3 convention violations.
+
+A link to a SonarCloud report completed at the end of sprint 6, can be found here: 
+https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
