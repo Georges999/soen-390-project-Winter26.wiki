@@ -730,7 +730,7 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 ***
 
 
-***
+
 **Code Quality Metrics (Sprint 6)**
 
 | Metric | Current Value | Target | Status |
@@ -744,8 +744,6 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 
 ***
  
-**Lines of Code (Sprint 5)**
-- **Total Lines:** ~14,000
 
 # Tools
 **Static Code Analysis**
