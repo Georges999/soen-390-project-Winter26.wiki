@@ -727,6 +727,21 @@ Ultimately, these changes are critical to delivering a more intuitive and reliab
 
 ***
 
+
+***
+**Code Quality Metrics (Sprint 6)**
+
+| Metric | Current Value | Target | Status |
+|--------|--------------|--------|--------|
+| Quality Gate | Passed | Pass | ✅ |
+| Security Rating | A | A | ✅ |
+| Reliability Rating | A | B | ✅ |
+| Maintainability Rating | A | A | ✅ |
+| Test Coverage | 92.8% | 80% | ✅ |
+| Code Duplication | 0.0% | <5% | ✅ |
+
+***
+
 **Lines of Code (Sprint 5)**
 - **Total Lines:** ~14,000
 
