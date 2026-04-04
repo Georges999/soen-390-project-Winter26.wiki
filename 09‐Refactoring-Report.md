@@ -364,3 +364,97 @@ The MapScreen component effectively refactored from a multi-responsibility “Go
 |Testability Improvement: useMapRoutingController unit tests|[Commit 5](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/65a8bbce9503680f4550f39d50d4458299c7ca64)|
 |Parameter Objects instead of long parameter args|[Commit 5](https://github.com/Georges999/soen-390-project-Winter26/pull/271/changes/51af7cb9d97242b69f6a8c390e7fecc3f6745067)|
 
+
+#  Sprint 6 Refactoring Report — Domain Extraction & UI Decomposition
+
+**Overview**
+
+This sprint focused on improving maintainability, reducing cognitive complexity, and strengthening domain separation by extracting calendar logic into a centralized module, simplifying authentication flow orchestration, and further decomposing large UI screens into pure presentational components.
+
+**Goals**
+
+* Centralize duplicated domain logic (calendar/event processing)
+* Reduce cognitive complexity in authentication flow
+* Improve separation between UI and business logic
+* Increase testability and code coverage
+* Reduce large component size and complexity
+
+**Result**
+The refactor significantly improved code structure by:
+* establishing a single source of truth for calendar logic
+* simplifying complex authentication flows
+* reducing screens sizes and extracting reusable UI components
+* improving overall readability, maintainability, and testability
+
+
+_**Phase 1 — Calendar Domain Extraction**_
+
+**Description:**
+Duplicated calendar logic was removed from presentation layers and moved into a centralized domain module responsible for recurrence, date handling, and event computations.
+
+**Refactoring Types**
+* Extracted Module
+* Consolidate Duplicate Logic
+* Domain Layer Separation
+
+**Impact**
+* Improved consistency across calendar views and next-class feature
+* Enabled direct unit testing of pure domain functions
+* Reduced duplication and future maintenance effort
+
+
+_**Phase 2 — Google Authentication Flow Refactor**_
+
+**Description:**
+The _authenticateWithGoogle_ function was refactored by extracting heavy logic into helper functions and replacing nested conditionals with early returns -> a refactoring technique where invalid, special, or edge-case conditions are checked at the beginning of a function and return or exit immediately
+
+
+**Extracted Helpers**: 
+_runAuthRequest, getAuthFailureResult_
+
+**Refactoring Types**
+* Function extraction
+* Replaced nested Conditionals
+* Reduce Cognitive Complexity
+
+**Impact**
+* Simplified authentication flow orchestration
+* success and failure paths easier to follow
+* Improved maintainability of auth logic
+* Achieved higher test coverage of authentication flows
+
+_**Phase 3 — MapScreen & IndoorMapScreen UI Decomposition**_
+
+**Description:**
+Large inline JSX sections were extracted into pure presentational components, separating rendering logic from state and business logic.
+
+**Metrics**
+MapScreen reduced ~14% 
+Components created: 11 total (7 MapScreen, 4 IndoorMapScreen)
+
+**Refactoring Types**
+* Component extraction
+* Separated Presentation UI from Container
+* Component Decomposition
+
+**Impact**
+* Reduced cognitive load in large screen components
+* Improved testability through smaller, focused units
+* Increased UI reusability across screens
+* Maintained full behaviour (no functional changes)
+
+
+**Overall Result**
+
+The codebase is now:
+* More modular with clearer domain boundaries
+* Easier to test due to smaller, isolated units
+* Less complex and safer to modify
+* Better structured in case for future feature expansions
+
+
+| Refactoring Type | Commit |
+|-----------------|--------|
+| Calendar Logic Extraction |  |
+| Auth Flow Simplification |  |
+| UI Component Extraction from Screens | |
