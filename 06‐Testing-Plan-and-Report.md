@@ -557,7 +557,9 @@ The observations suggest that:
 - Indoor navigation features exhibit lower learnability due to unclear UI structure and interaction flow.      
 - The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
 
-<img width="1429" height="680" alt="github_combined" src="https://github.com/user-attachments/assets/2f8814ee-1b9b-48e0-9249-ef07598e522c" />.  
+
+<img width="600" height="371" alt="Difficulty and Learnability _" src="https://github.com/user-attachments/assets/e70dd89b-2839-4a7f-bc86-a3d8a70f76b6" />
+
 
 The score of learnability was calculated with the logic:
 - Efficiency Score = Task Time / Max Time   
