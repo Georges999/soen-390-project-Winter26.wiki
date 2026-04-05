@@ -157,13 +157,12 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 
 •       technical debt: Our debt is measured around 1h 5min according to the SonarCloud report, and we were able to reduce this debt by addressing the Maintainability and Reliability issues in these pull requests: [PR](https://github.com/Georges999/soen-390-project-Winter26/pull/342),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/310),[PR](https://github.com/Georges999/soen-390-project-Winter26/pull/311),  and by reviewing the remaining outstanding issues, and addressing the accepted issues, or any false-positives. (Related issues: [Reliability](https://github.com/Georges999/soen-390-project-Winter26/issues/309), [Maintainability](https://github.com/Georges999/soen-390-project-Winter26/issues/312)
 
-<img width="230" height="295" alt="image" src="https://github.com/user-attachments/assets/45c611cd-42ee-4032-b967-759270d0d262" />
+<img width="182" height="219" alt="Screenshot 2026-04-04 at 10 28 46 PM" src="https://github.com/user-attachments/assets/1055a2e2-d99d-49f8-a73e-51094a5435cd" />
 
 * Security hotspot: There is currently no outstanding security hotspots. 
 
 
-
-* code convention violations: We observed 3 convention violations.
+* code convention violations: There are no code convention violations.
 
 A link to a SonarCloud report completed at the end of sprint 6, can be found here: 
 https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&branch=main
