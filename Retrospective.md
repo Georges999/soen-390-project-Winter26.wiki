@@ -80,3 +80,11 @@ Stop doing: Overcomplicating test setups. Some tests chain multiple behaviors to
 Do more of: Refactoring for clarity and reuse. Extracting repeated patterns (like shared setup in tests) into helpers will reduce duplication and improve maintainability.
 
 Do less of: Relying on repeated manual setups across files. Rewriting the same logic (e.g., rendering components with similar props) increases noise and makes updates harder.
+
+# Sprint 6 Retrospective
+
+Kept doing: Strong collaboration. Working together on debugging and coverage issues was key to finishing the project. 
+
+Did more of: Aligning tests with real user behaviour instead of creating multiple tests without actually increasing coverage. 
+
+This sprint highlighted the importance of collaboration, early testing, and clean workflows. As the final sprint, it reinforced that even small details can impact the overall success of the project, and that consistent communication and structured practices are essential for delivering a complete and polished product.
