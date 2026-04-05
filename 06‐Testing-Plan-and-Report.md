@@ -404,6 +404,11 @@ This is an example of how the usability test was conducted and evaluated:
 
 <img width="2000" height="600" alt="Screenshot 2026-03-29 at 01-17-11 SelfTest with Julie" src="https://github.com/user-attachments/assets/b7aefbd0-268e-404d-814d-ac972e3f85c0" />      
 
+This video is a short example of how the recordings work and shows a user trying one of one the given tasks:       
+
+![ScreenRecording2026-04-05at3 41 52PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/567a3d80-01ed-4252-8580-e3ce4b6289f6)
+
+
 
 **Efficiency**
 
