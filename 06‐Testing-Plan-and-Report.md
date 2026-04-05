@@ -214,6 +214,7 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * [US 4.6 - Implement building & floor selector UI + state](https://github.com/Georges999/soen-390-project-Winter26/issues/23)
 * [US 4.7 - Implement room search + suggestion list](https://github.com/Georges999/soen-390-project-Winter26/issues/24)
 * [US 4.8 - Highlight selected room on indoor map](https://github.com/Georges999/soen-390-project-Winter26/issues/25)
+* [US 4.9 - Create initial indoor room dataset (minimum demo set)](https://github.com/Georges999/soen-390-project-Winter26/issues/26)
 * [US 5.1 - Multi-Floor Indoor Routing](https://github.com/Georges999/soen-390-project-Winter26/issues/29)
 * [US 5.2 - Indoor directions from SGW to Loyola and vice versa](https://github.com/Georges999/soen-390-project-Winter26/issues/250)
 * [US 6.1 - Discover Nearby Outdoor POIs](https://github.com/Georges999/soen-390-project-Winter26/issues/240)
@@ -269,11 +270,12 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![DirectionsToClass](https://github.com/user-attachments/assets/f596f4b5-6e1c-4f2b-a607-8b424f4422d6)
 ![InvalidInput](https://github.com/user-attachments/assets/68bd5c33-3ffa-4e66-9b67-856cc96061ce)
 
+Links to [AT4.1](https://github.com/Georges999/soen-390-project-Winter26/issues/95?issue=Georges999%7Csoen-390-project-Winter26%7C169)[AT4.9](https://github.com/Georges999/soen-390-project-Winter26/issues/26?issue=Georges999%7Csoen-390-project-Winter26%7C180)
+![ScreenRecording2026-04-05at1 21 38PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f05f4d73-39bc-44bf-8b3f-682a01a3f4b0)       
+
+
 Links to [AT4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/170)
 ![Untitled-ezgif com-optimize](https://github.com/user-attachments/assets/0a0d2797-dbb7-4c31-96f3-7bfc27f6a78f)
-
-Links to [AT4.1](https://github.com/Georges999/soen-390-project-Winter26/issues/95?issue=Georges999%7Csoen-390-project-Winter26%7C169)[AT4.9](https://github.com/Georges999/soen-390-project-Winter26/issues/26?issue=Georges999%7Csoen-390-project-Winter26%7C180)
-![ScreenRecording2026-04-05at1 21 38PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f05f4d73-39bc-44bf-8b3f-682a01a3f4b0)
 
 Links to [AT4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/174)
 ![4 3-ezgif com-optimize](https://github.com/user-attachments/assets/b39ddbdd-03be-458c-8446-91d8dc946ece)
