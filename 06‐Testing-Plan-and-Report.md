@@ -272,10 +272,13 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 Links to [AT4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/170)
 ![Untitled-ezgif com-optimize](https://github.com/user-attachments/assets/0a0d2797-dbb7-4c31-96f3-7bfc27f6a78f)
 
+Links to [AT4.1](https://github.com/Georges999/soen-390-project-Winter26/issues/95?issue=Georges999%7Csoen-390-project-Winter26%7C169)[AT4.9](https://github.com/Georges999/soen-390-project-Winter26/issues/26?issue=Georges999%7Csoen-390-project-Winter26%7C180)
+![ScreenRecording2026-04-05at1 21 38PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f05f4d73-39bc-44bf-8b3f-682a01a3f4b0)
+
 Links to [AT4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/174)
 ![4 3-ezgif com-optimize](https://github.com/user-attachments/assets/b39ddbdd-03be-458c-8446-91d8dc946ece)
 
-Links to [AT4.1&4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
+Links to [AT4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
 ![4 5-ezgif com-optimize](https://github.com/user-attachments/assets/c5c7c01b-a3af-4829-8dd4-c3e1393cea52)
 
 Links to [AT4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/177)
