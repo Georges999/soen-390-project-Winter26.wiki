@@ -558,7 +558,12 @@ The observations suggest that:
 - The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
 
 
-<img width="600" height="371" alt="Difficulty and Learnability _" src="https://github.com/user-attachments/assets/e70dd89b-2839-4a7f-bc86-a3d8a70f76b6" />
+<img width="600" height="371" alt="Difficulty and Learnability _" src="https://github.com/user-attachments/assets/e70dd89b-2839-4a7f-bc86-a3d8a70f76b6" />          
+
+
+<img width="600" height="371" alt="Difficulty and Learnability" src="https://github.com/user-attachments/assets/e2f9e02d-e622-4864-a90e-f4a279e60d7b" />
+
+
 
 
 The score of learnability was calculated with the logic:
