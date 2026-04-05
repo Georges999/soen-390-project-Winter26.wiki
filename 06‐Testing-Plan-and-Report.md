@@ -396,25 +396,7 @@ However, it presents several challenges in:
 
 This is an example of how the usability test was conducted and evaluated:      
 
-<img width="2000" height="600" alt="Screenshot 2026-03-29 at 01-17-11 SelfTest with Julie" src="https://github.com/user-attachments/assets/b7aefbd0-268e-404d-814d-ac972e3f85c0" /> 
-
-**Learnability**
-
-The new rating of the learnability of the Campus Guide application is **4.3/5**. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
-However there is some inconsistencies for some features. After careful review of the tests performed by **Lookback** and the notes taken while the users where performing different tasks, the results show the following:       
-
- 1. Explore the campus map -> Very easy to learn
- 2. Navigate to another building (outdoor) -> Easy and intuitive 
- 3. Find directions to the next class -> Moderate difficulty
- 4. Locate a room using indoor directions -> Difficult to learn
- 5. Find nearby outdoor points of interest -> Easy to adopt
-
-The observations suggest that:  
-- Outdoor navigation and POI features are intuitive and require minimal learning effort.     
-- Indoor navigation features exhibit lower learnability due to unclear UI structure and interaction flow.      
-- The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
-
-<img width="1429" height="680" alt="github_combined" src="https://github.com/user-attachments/assets/2f8814ee-1b9b-48e0-9249-ef07598e522c" />
+<img width="2000" height="600" alt="Screenshot 2026-03-29 at 01-17-11 SelfTest with Julie" src="https://github.com/user-attachments/assets/b7aefbd0-268e-404d-814d-ac972e3f85c0" />      
 
 
 **Efficiency**
@@ -557,6 +539,51 @@ The full data retrieved from Lookback is as follows:
 | U15  | 0 | 0 | 0 | 3 | 0 | 
 | AVG  | 0 | 0.13 |  0.4 | 1.86 | 0.13 | 
 
+
+**Learnability**
+
+The new rating of the learnability of the Campus Guide application is **4.3/5**. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
+However there is some inconsistencies for some features. The learnability metric was calculated based on the results from the previously scored metrics: Efficiency, Errors, Help requests. Each of the scores are summed and then the average is calculated to measure the learnability of each task. After careful review of the tests performed by **Lookback** and the notes taken while the users where performing different tasks, and as well as the calculations, the results show the following:       
+
+ 1. Explore the campus map -> Very easy to learn
+ 2. Navigate to another building (outdoor) -> Easy and intuitive 
+ 3. Find directions to the next class -> Moderate difficulty
+ 4. Locate a room using indoor directions -> Difficult to learn
+ 5. Find nearby outdoor points of interest -> Easy to adopt
+
+The observations suggest that:  
+- Outdoor navigation and POI features are intuitive and require minimal learning effort.     
+- Indoor navigation features exhibit lower learnability due to unclear UI structure and interaction flow.      
+- The two-layer search process for indoor navigation significantly reduces discoverability and increases confusion for first-time users.     
+
+<img width="1429" height="680" alt="github_combined" src="https://github.com/user-attachments/assets/2f8814ee-1b9b-48e0-9249-ef07598e522c" />.  
+
+The score of learnability was calculated with the logic:
+- Efficiency Score = Task Time / Max Time   
+- Error Score = Task Errors / Max Errors     
+- Help Score = Task Help / Max Help     
+
+
+| Task | Efficiency | Errors | Help Requests | AVG Score (Difficulty) | 
+|------|-------------|-----------|------------------| ----------- |
+| Explore Campus Map | 0.19 | 0.03 | 0.00 | 0.07 |
+| Outdoor Navigation | 0.26 | 0.12 | 0.07 | 0.15 |
+| Next Class Navigation | 0.34 | 0.27 | 0.21 | 0.27 |
+| Indoor Navigation | 1.00 | 1.00 | 1.00 | 1.00 |
+| POI | 0.24 | 0.09 | 0.07 | 0.13 |
+
+The next step of calculations is to measure learnability which is how easy it is to perform a task. The calculated Score from the previous step is the difficulty of the task.  
+- Learnability = 1 - Avg Score     
+
+| Task | Difficulty | Learnability% | Level | 
+|------| ---------- | ------------ | ------ | 
+| Explore Campus Map | 0.07 | 93% | High |
+| Outdoor Navigation | 0.15 | 85% | High | 
+| Next Class Navigation | 0.27 | 73% | Moderate | 
+| Indoor Navigation | 1.00 | 0% | Low | 
+| POI | 0.13 | 87% | High | 
+
+
 **User satisfaction**
 
 This part was evaluated based on the post test google form that was filled by the users. 
@@ -682,7 +709,7 @@ These improvements aim to:
 
 Ultimately, these changes are critical to delivering a more intuitive and reliable user experience.
 
-### Index 
+
 
 ***
 
