@@ -274,7 +274,7 @@ Links to [AT4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/
 Links to [AT4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/174)
 ![4 3-ezgif com-optimize](https://github.com/user-attachments/assets/b39ddbdd-03be-458c-8446-91d8dc946ece)
 
-Links to [AT4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
+Links to [AT4.1&4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
 ![4 5-ezgif com-optimize](https://github.com/user-attachments/assets/c5c7c01b-a3af-4829-8dd4-c3e1393cea52)
 
 Links to [AT4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/177)
