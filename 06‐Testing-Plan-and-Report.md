@@ -207,6 +207,7 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * [US 3.1 – Connect to Google Calendar](https://github.com/Georges999/soen-390-project-Winter26/issues/36)
 * [US 3.2 – Select Calendar & Detect Next Class](https://github.com/Georges999/soen-390-project-Winter26/issues/37)
 * [US 3.3 – Extract Classroom & Generate Directions](https://github.com/Georges999/soen-390-project-Winter26/issues/38)
+* [US 4.1 - Indoor Room Locator & Floor Maps](https://github.com/Georges999/soen-390-project-Winter26/issues/95)
 * [US 4.2 – Indoor Shortest Path Routing](https://github.com/Georges999/soen-390-project-Winter26/issues/96)
 * [US 4.3 – Accessibility & Indoor POIs](https://github.com/Georges999/soen-390-project-Winter26/issues/97)
 * [US 4.5 - Build indoor map viewer (render floor map)](https://github.com/Georges999/soen-390-project-Winter26/issues/22)
