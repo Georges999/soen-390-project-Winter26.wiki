@@ -216,7 +216,7 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 * [US 4.8 - Highlight selected room on indoor map](https://github.com/Georges999/soen-390-project-Winter26/issues/25)
 * [US 4.9 - Create initial indoor room dataset (minimum demo set)](https://github.com/Georges999/soen-390-project-Winter26/issues/26)
 * [US 5.1 - Multi-Floor Indoor Routing](https://github.com/Georges999/soen-390-project-Winter26/issues/29)
-* [US 5.2 - Indoor directions from SGW to Loyola and vice versa](https://github.com/Georges999/soen-390-project-Winter26/issues/250)
+* [US 5.2 - Indoor directions from SGW Hall to SGW JMSB](https://github.com/Georges999/soen-390-project-Winter26/issues/250)
 * [US 6.1 - Discover Nearby Outdoor POIs](https://github.com/Georges999/soen-390-project-Winter26/issues/240)
 * [US 6.2 - Get Directions to a POI](https://github.com/Georges999/soen-390-project-Winter26/issues/241)
 
