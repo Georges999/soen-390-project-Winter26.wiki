@@ -359,4 +359,4 @@ Additionally, infrastructure and testing reliability were strengthened through:
 
 
 **Sprint 6 - Burndown Chart**
-Total story points completed: X
+Total story points completed: 67
