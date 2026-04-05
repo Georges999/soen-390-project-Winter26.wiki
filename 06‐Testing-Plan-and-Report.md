@@ -542,14 +542,14 @@ The full data retrieved from Lookback is as follows:
 
 **Learnability**
 
-The new rating of the learnability of the Campus Guide application is **4.3/5**. This demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
+The results of the learnability of the Campus Guide application demonstrates that the overall Learnability of the application is high and users find it easy to complete tasks on their own.   
 However there is some inconsistencies for some features. The learnability metric was calculated based on the results from the previously scored metrics: Efficiency, Errors, Help requests. Each of the scores are summed and then the average is calculated to measure the learnability of each task. After careful review of the tests performed by **Lookback** and the notes taken while the users where performing different tasks, and as well as the calculations, the results show the following:       
 
- 1. Explore the campus map -> Very easy to learn
- 2. Navigate to another building (outdoor) -> Easy and intuitive 
- 3. Find directions to the next class -> Moderate difficulty
- 4. Locate a room using indoor directions -> Difficult to learn
- 5. Find nearby outdoor points of interest -> Easy to adopt
+ 1. Explore the campus map -> High
+ 2. Navigate to another building (outdoor) -> High 
+ 3. Find directions to the next class -> Moderate
+ 4. Locate a room using indoor directions -> Low
+ 5. Find nearby outdoor points of interest -> High
 
 The observations suggest that:  
 - Outdoor navigation and POI features are intuitive and require minimal learning effort.     
