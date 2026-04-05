@@ -561,8 +561,9 @@ The observations suggest that:
 <img width="600" height="371" alt="Difficulty and Learnability _" src="https://github.com/user-attachments/assets/e70dd89b-2839-4a7f-bc86-a3d8a70f76b6" />          
 
 
-<img width="600" height="371" alt="Difficulty and Learnability" src="https://github.com/user-attachments/assets/e2f9e02d-e622-4864-a90e-f4a279e60d7b" />
+<img width="600" height="371" alt="Difficulty and Learnability" src="https://github.com/user-attachments/assets/e2f9e02d-e622-4864-a90e-f4a279e60d7b" />      
 
+<img width="600" height="371" alt="Learnability Scaled vs  Task" src="https://github.com/user-attachments/assets/75da0232-c03a-4715-a1e3-204224cb527c" />
 
 
 
@@ -581,15 +582,16 @@ The score of learnability was calculated with the logic:
 | POI | 0.24 | 0.09 | 0.07 | 0.13 |
 
 The next step of calculations is to measure learnability which is how easy it is to perform a task. The calculated Score from the previous step is the difficulty of the task.  
-- Learnability = 1 - Avg Score     
+- Learnability = 1 - Avg Score   
+- LearnabilityScaled = L_min + (1 - Avg Score) × (L_max - L_min)  
 
-| Task | Difficulty | Learnability% | Level | 
-|------| ---------- | ------------ | ------ | 
-| Explore Campus Map | 0.07 | 93% | High |
-| Outdoor Navigation | 0.15 | 85% | High | 
-| Next Class Navigation | 0.27 | 73% | Moderate | 
-| Indoor Navigation | 1.00 | 0% | Low | 
-| POI | 0.13 | 87% | High | 
+| Task | Difficulty | Learnability | Learnability Scaled | Level | 
+|------| ---------- | ------------ | ------------------- | ------ | 
+| Explore Campus Map | 0.07 | 0.93 | 84% | High |
+| Outdoor Navigation | 0.15 | 0.85 | 77% | High | 
+| Next Class Navigation | 0.27 | 0.73 | 66% | Moderate | 
+| Indoor Navigation | 1.00 | 0.00 | 10% | Low | 
+| POI | 0.13 | 0.87 | 79% | High | 
 
 
 **User satisfaction**
