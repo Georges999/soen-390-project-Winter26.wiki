@@ -459,7 +459,8 @@ During the observations, we assessed how many times users would make a mistake b
  5. Find nearby outdoor points of interest -> Low error rate = 3
 <img width="600" height="371" alt="Total Number of Misclicks vs  Task(2)" src="https://github.com/user-attachments/assets/34a44bf6-7707-45fb-b3bd-cd9235442ef1" />
 
-<img width="600" height="371" alt="Lowest Error and Highest Error" src="https://github.com/user-attachments/assets/58925648-46bc-41f0-a7c0-90f5110915af" />
+
+<img width="600" height="371" alt="Lowest Error and Highest Error (Each user)" src="https://github.com/user-attachments/assets/fad96bbb-cf76-4cf5-8a14-1dd8b052412f" />
 
 
 
