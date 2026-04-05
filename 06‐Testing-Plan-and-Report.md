@@ -182,10 +182,10 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 |utils/pathfinding|99.12%|89.59%|100.00%|100.00%|
 
 **Key Improvements Over Sprint 5**
-* +13 test suites (54 → 67)
-* +159 tests (839 → 998)
+* +14 test suites (54 → 68)
+* +166 tests (839 → 1005)
 * **+1.48% line coverage** (96.77% → 98.25%)
-* Current pass rate: **99.30%** (998/1005)
+* Current pass rate: **100%%** (1005/1005)
 
 <img width="747" height="926" alt="image" src="https://github.com/user-attachments/assets/721b7d55-4e43-43f4-b42c-08733a67d36e" />
 <img width="779" height="461" alt="image" src="https://github.com/user-attachments/assets/1d43f461-1298-4b19-b06a-ca0d2048d2df" />
