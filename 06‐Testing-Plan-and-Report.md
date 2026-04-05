@@ -293,10 +293,10 @@ Links to [AT4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![4 8-ezgif com-optimize](https://github.com/user-attachments/assets/3c0038f9-1bc9-46f4-978c-f815705d4e4c)
 
 Links to [AT5.1](https://github.com/Georges999/soen-390-project-Winter26/issues/182)
-![Untitled-ezgif com-optimize (1)](https://github.com/user-attachments/assets/4774e53e-1b62-460a-9569-d07b503c8807)
+![5 1-ezgif com-optimize](https://github.com/user-attachments/assets/e291e757-e311-457c-a397-40729bd1b3cd)
 
 Links to [AT5.2](https://github.com/Georges999/soen-390-project-Winter26/issues/257)
-![5 2-ezgif com-optimize](https://github.com/user-attachments/assets/1d88b634-6e6a-4ce9-9272-760c2e8276e3)
+![5 2-ezgif com-optimize (1)](https://github.com/user-attachments/assets/6435884b-86ee-46c9-bba9-38cce7cbec36)
 
 Links to [AT6.1](https://github.com/Georges999/soen-390-project-Winter26/issues/247)
 ![at6 1-ezgif com-optimize](https://github.com/user-attachments/assets/7280c761-b3fb-4346-be19-46db622d8da5)
