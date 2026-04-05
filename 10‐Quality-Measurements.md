@@ -143,7 +143,7 @@ https://sonarcloud.io/summary/new_code?id=Georges999_soen-390-project-Winter26&b
 
 
 ## Sprint 6:
-<img width="1081" height="272" alt="image" src="https://github.com/user-attachments/assets/f4757526-44fb-4409-b830-89621988d3f9" />
+<img width="768" height="236" alt="Screenshot 2026-04-04 at 10 25 02 PM" src="https://github.com/user-attachments/assets/dd2be08d-7523-4e30-94bf-6d9630db33b7" />
 
 •	code size: 17k lines of code total.
 
