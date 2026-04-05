@@ -667,7 +667,12 @@ The proposed solution for this problem was to increase the size of the button an
 
 <img width="363" height="788" alt="Screenshot 2026-03-29 at 11 29 54 AM" src="https://github.com/user-attachments/assets/e35f9f62-b123-4381-aaef-8b9b03cda153" />
  
-**The new Layout after changes from usability testing:**
+**The new Layout after changes from usability testing:**     
+
+<img width="383" height="795" alt="Screenshot 2026-04-05 at 12 13 46 AM" src="https://github.com/user-attachments/assets/60ac5be8-786a-46d1-8a40-a5c397007bfd" />
+
+
+---
 
 These improvements aim to:
 - reduce cognitive load  
