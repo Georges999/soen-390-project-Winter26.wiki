@@ -266,20 +266,23 @@ Links to [AT3.3](https://github.com/Georges999/soen-390-project-Winter26/issues/
 ![DirectionsToClass](https://github.com/user-attachments/assets/f596f4b5-6e1c-4f2b-a607-8b424f4422d6)
 ![InvalidInput](https://github.com/user-attachments/assets/68bd5c33-3ffa-4e66-9b67-856cc96061ce)
 
-Links t0 [AT4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/170)
-![AT4 2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/e33fc6f1-c231-4fa3-9373-4b3b312c7acc)
+Links to [AT4.2](https://github.com/Georges999/soen-390-project-Winter26/issues/170)
+![Untitled-ezgif com-optimize](https://github.com/user-attachments/assets/0a0d2797-dbb7-4c31-96f3-7bfc27f6a78f)
 
 Links to [AT4.3](https://github.com/Georges999/soen-390-project-Winter26/issues/174)
-![AT4 3-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7e30f7ed-e8fc-4d2f-8fe5-e17bd1c6dbf0)
+![4 3-ezgif com-optimize](https://github.com/user-attachments/assets/b39ddbdd-03be-458c-8446-91d8dc946ece)
 
 Links to [AT4.5](https://github.com/Georges999/soen-390-project-Winter26/issues/176)
-![at4 5-ezgif com-gif-to-mp4-converter](https://github.com/user-attachments/assets/5dd85a6c-e274-4e66-952f-81da876db871)
+![4 5-ezgif com-optimize](https://github.com/user-attachments/assets/c5c7c01b-a3af-4829-8dd4-c3e1393cea52)
 
 Links to [AT4.6](https://github.com/Georges999/soen-390-project-Winter26/issues/177)
-![AT4 6-ezgif com-optimize](https://github.com/user-attachments/assets/838711e9-1914-48e0-a4b6-f5c855d52f94)
+![4 6-ezgif com-optimize](https://github.com/user-attachments/assets/a5f947ae-a868-45f3-b3cc-cb6d1763d9f5)
 
 Links to [AT4.7](https://github.com/Georges999/soen-390-project-Winter26/issues/178)
-![ezgif-559be9b6b47cde97](https://github.com/user-attachments/assets/42bcde01-3653-49f1-977b-190ff2be62c7)
+![4 7-ezgif com-optimize](https://github.com/user-attachments/assets/df16ce9d-7fed-474b-a6a3-bd864d8eefba)
+
+Links to [AT4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/179)
+![AT4 8](https://github.com/user-attachments/assets/f62cd2d7-14f2-449f-be3f-0e7cede1c397)
 
 Links to [AT4.8](https://github.com/Georges999/soen-390-project-Winter26/issues/179)
 ![AT4 8](https://github.com/user-attachments/assets/f62cd2d7-14f2-449f-be3f-0e7cede1c397)
