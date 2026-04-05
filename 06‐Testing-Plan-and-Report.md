@@ -357,7 +357,7 @@ The participants are not necessarily from Concordia University, however their ch
 Testing sessions were conducted remotely using **Lookback participate** application to observe and record the interaction of the user with the Campus Guide App. Participants accessed the application through the **Expo Go** application on their mobile devices.     
 Screen recordings and think aloud comments were used to analyze user behavior during task completion.
 
-## Test Results
+## Test Results (Sprint 4)
 A set of predefined tasks was given to users to perform while using the Campus Guide app. Each session was recorded using **Lookback**, allowing observation of user interactions and think-aloud comments. After completing the tasks, participants filled out a Google Forms questionnaire to provide feedback on usability and satisfaction.
 
 **Task Completion Results**
@@ -384,7 +384,7 @@ Participants rated their experience using a google form after finishing their ta
 
 Overall, the results indicate that users were able to complete most tasks successfully, but improvements can be made to increase the visibility of certain features such as the **Next Class navigation option**.
 
-## Analysis and actions            
+## Test Results & Analysis and actions (Sprint 5 and 6)                
 For sprint 5 which the main portion of the usability test was taken place. During this sprint the user size was expanded to 15 people. the characteristics of the users remain the same as sprint 3 and 4.        
 - **Age:** 18-25 years old
 - **Gender:** Mixed
