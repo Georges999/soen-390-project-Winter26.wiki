@@ -359,6 +359,7 @@ Additionally, infrastructure and testing reliability were strengthened through:
 
 
 **Sprint 6 - Burndown Chart**
-<img width="1000" height="600" alt="burndown_sprint6" src="https://github.com/user-attachments/assets/30df36d0-8215-446d-b46c-994d8d471791" />
+
+<img width="1000" height="600" alt="burndown_sprint6-2" src="https://github.com/user-attachments/assets/96caf60d-22b3-4087-b87c-4263bcddd1e2" />
 
 Total story points completed: 67
