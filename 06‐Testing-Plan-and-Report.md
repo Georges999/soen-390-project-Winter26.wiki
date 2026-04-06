@@ -631,7 +631,9 @@ These changes are crucial for our app usability and efficiency for users to enco
 ---
 **Improvement of indoor search layout**  [issue1](https://github.com/Georges999/soen-390-project-Winter26/issues/281)      
 
-The layout of the indoor navigation is planned through two layer of search, where the user has to search the destination room once and then continue to another page and search for the starting point. This layout increased error rate and cognitive load while users were performing the tasks.            
+The layout of the indoor navigation is planned through two layer of search, where the user has to search the destination room once and then continue to another page and search for the starting point. This layout increased error rate and cognitive load while users were performing the tasks. 
+This issue was found by the increased time taken by a user to find the correct path and the increase in number of questions during performing the task. Questions such as "What happened to the search?", "Why is there two different pages?"        
+           
 
 The proposed solution by the team was to remove the first layer and keep only one layer to help with the app flow and user experience.           
 
@@ -650,7 +652,9 @@ The proposed solution by the team was to remove the first layer and keep only on
 ---
 **Improving consistency between map icons and instructions** [issue2](https://github.com/Georges999/soen-390-project-Winter26/issues/282)        
 
-The indoor map had apple icon emojis for the amenities on the map. This caused a lot of confusion for the users because the amenities bar shown under the map uses vector icons. This increased the number of questions about the map.           
+The indoor map had apple icon emojis for the amenities on the map. This caused a lot of confusion for the users because the amenities bar shown under the map uses vector icons. This increased the number of questions about the map.  
+This issue was found when the users asked "What is this sign on the map?", "Why the icons are not the same on the bar and on the map?" during completing the task of indoor navigation.     
+         
 
 The solution proposed by the team for this problem was to change the icon and match them with the ones shown in the amenities bar. This change helped the users to feel less confused while using the map.            
 
@@ -694,7 +698,9 @@ The proposed solution for this was to make the buttons more clear and mark them 
 
 ---
 **Reducing redundant navigation instructions** [issue5](https://github.com/Georges999/soen-390-project-Winter26/issues/285)         
-During the usability testing it was observed that the instructions in the indoor section can be redundant at some point and confuse the user with repetitive steps that are not changing. This increases cognitive load and overhead for the user while completing the tasks.        
+During the usability testing it was observed that the instructions in the indoor section can be redundant at some point and confuse the user with repetitive steps that are not changing. This increases cognitive load and overhead for the user while completing the tasks.    
+The issue was found when the user asked "Why are there so many of the same instruction?"     
+    
 
 **The old layout:**     
 
