@@ -148,7 +148,7 @@ Test Suites: 26 passed, 26 total Tests: 319 passed, 319 total Time: ~8s
 
 |Metric|Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|
 |------|--------|--------|--------|--------|--------|
-|Test Suites|2 passed|26 passed|38 passed|54 passed|67 passed|
+|Test Suites|2 passed|26 passed|38 passed|54 passed|68 passed|
 |Tests|2 passed|319 passed|529 passed|839 passed|1005 passed|
 |Line Coverage|29% (276/930)|83% (778/930)|91.77% (1484/1617)|96.77%|98.25% (2984/3037)|
 
